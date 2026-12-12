@@ -18,7 +18,8 @@
 # repository's `derive-results` branch, and the library pulls from there (its
 # tools/derive-pull.sh; the owner, 2026-10-23). Nothing is pushed to the library.
 #
-# Needs one secret: LIBRARY_TOKEN, a fine-grained token that can READ
+# Needs one secret: LIBRARY_TOKEN, a fine-grained token that can READ the
+# library's catalogue (asset-catalog, named in its ops/catalogue-moved.json) too, and
 # codestiff/asset-generators and codestiff/asset-explorer (both private). The
 # workflow's own token cannot. Without it the run stops at its first step and
 # says so. Pages must be on with "GitHub Actions" as its source (Settings ->
@@ -72,9 +73,11 @@ jobs:
             echo "::error::stopped: no LIBRARY_TOKEN secret -- the library and the explorer are private, and this workflow's own token cannot read them. Add a fine-grained token with read access to codestiff/asset-generators and codestiff/asset-explorer as the repository secret LIBRARY_TOKEN."
             exit 1
           fi
-          # Only the two private repositories this run reads: the checkout and
-          # the push of this repository keep the workflow's own token.
-          for r in asset-generators asset-explorer; do
+          # Only the private repositories this run reads: the library, the
+          # catalogue it names in ops/catalogue-moved.json (every run from 11-16
+          # stopped at the catalogue's clone without it), and the explorer. The
+          # checkout and the push of this repository keep the workflow's own token.
+          for r in asset-generators asset-catalog asset-explorer; do
             git config --global url."https://x-access-token:${LIBRARY_TOKEN}@github.com/codestiff/$r".insteadOf "https://github.com/codestiff/$r"
           done
       - uses: actions/checkout@v4
@@ -377,8 +380,12 @@ jobs:
             echo "::error::stopped: no LIBRARY_TOKEN secret (read access to the library library.lock names)"
             exit 1
           fi
-          REPO="$(sed -n 's/^repo=//p' library.lock)"
-          git config --global url."https://x-access-token:${LIBRARY_TOKEN}@github.com/$REPO".insteadOf "https://github.com/$REPO"
+          # The library library.lock names, and the catalogue its main names in
+          # ops/catalogue-moved.json, which the sync clones beside it.
+          LIB="$(sed -n 's/^repo=//p' library.lock)"
+          for REPO in "$LIB" "${LIB%%/*}/asset-catalog"; do
+            git config --global url."https://x-access-token:${LIBRARY_TOKEN}@github.com/$REPO".insteadOf "https://github.com/$REPO"
+          done
       - name: the library at its main, on the library's own Godot
         id: pins
         run: |
