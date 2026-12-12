@@ -26,6 +26,10 @@ plan it executes is the library's
                                       at any pin
     PULSE_BAKE_BUDGET_S=2700 ./run.sh the cook's deadline: only items that fit are begun, the rest
                                       deferred by name, and the next run bakes only those
+    PULSE_RENDER_BUDGET_S=11400 ./run.sh
+                                      the renders' budget: past it, a subject not in the store is
+                                      deferred by name, so the bake and the catalog still run in the
+                                      runner's limit (row 953); tools/test_render_budget.sh its test
     PULSE_DERIVE=none ./run.sh        drawn today only: no derived column
     PULSE_ONLY="built/vase" ./run.sh  render one subject, for a manual look
     tools/shape-library.sh            the sculpt kit's body's shape library (MakeHuman's CC0 base

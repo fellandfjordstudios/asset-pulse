@@ -3,8 +3,9 @@
 deploy; an unreadable live catalog is kept. With the bake plan's step E, two
 more, each built by tools/catalog.py itself (test_catalog's fixture): a
 subject the bake did not finish keeps its download from its last good build,
-and the guard deploys; a download truly gone keeps the live page and the
-guard names it. `python3 tools/test_catalog_guard.py`"""
+and the guard deploys; a subject the build does not list or offer is carried
+from the live page by name, with its page and objects, and the build deploys
+(row 953) -- unless a live file cannot be fetched, which keeps the live page. `python3 tools/test_catalog_guard.py`"""
 import contextlib
 import functools
 import io
@@ -91,9 +92,19 @@ def last_good_cases(t):
         ("one subject not finished: its last good build keeps every live download, and the guard deploys", kept, live, 0 if marked else 9, "deploy"),
         ("the cook failed whole: every subject from its last good build keeps every live download, and the guard deploys", failed, live, 0, "deploy"),
         ("ABLATION -- the same failed cook with no reason given writes no catalog (the runs before row 712)", failed if refused else live, live, 0 if refused else 9, ""),
-        ("ABLATION -- with no last good build the same run keeps the live catalog and names built-vase", none, live, 1, "built-vase"),
-        ("a download truly gone (its card withdrawn) keeps the live catalog and names built-vase", gone, live, 1, "built-vase"),
+        ("with no last good build, built/vase's live card and page are carried into the build by name, and it deploys (row 953)", none, live, 0, "CARRIED built/vase"),
+        ("a subject this build does not list (its card withdrawn) is carried from the live page by name, and the build deploys (row 953)", gone, live, 0, "CARRIED built/vase"),
     ]
+
+
+def carried(new):
+    """The carried subject is really in the build: its card on the index, its
+    page and every object that page names."""
+    page = new / "subject/built/vase/index.html"
+    if 'data-asset="built/vase"' not in (new / "index.html").read_text() or not page.exists():
+        return False
+    import re
+    return all((new / rel).exists() for rel in re.findall(r'(?:\.\./)*((?:objects|attribution)/[^"\'#?\s)]+)', page.read_text()))
 
 
 def main():
@@ -125,9 +136,18 @@ def main():
             ("ABLATION -- a live catalog that cannot be reached is kept, never replaced", site(t / "e", 2), "http://127.0.0.1:9/", 1),
         ]
         cases = [c + ("",) for c in cases] + last_good_cases(t)
+        # Row 953's ablation: a live file that cannot be fetched cannot be
+        # carried, so the live catalog is kept whole and the line says which.
+        broken_live = shutil.copytree(cases[-1][2], t / "fixture-live-broken")
+        for page in (broken_live / "subject/built/vase").rglob("index.html"):
+            page.unlink()
+        cases.append(("ABLATION -- a live subject that cannot be fetched keeps the live catalog whole, naming it",
+                      shutil.copytree(cases[-1][1], t / "fixture-gone-2"), broken_live, 1, "could not carry built/vase"))
         for name, new, lv, want, word in cases:
             r = guard(new, lv)
             ok = r.returncode == want and word in r.stdout
+            if "CARRIED" in word:
+                ok = ok and carried(Path(new))
             failed += not ok
             print("%s  %s  (%s)" % ("ok  " if ok else "FAIL", name, (r.stdout.strip().splitlines() or [r.stderr.strip()])[-1]))
         srv.shutdown()

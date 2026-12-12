@@ -7,6 +7,7 @@
 #   ./run.sh --bump          first move the pin to the library's main
 #   ./run.sh --no-render     the scorecard and the row only
 #   PULSE_CAP_S=1800         the per-subject time cap for the renders
+#   PULSE_RENDER_BUDGET_S=N  past N s of renders, subjects not in the store are deferred by name
 #   PULSE_BACKLOG=0          skip the derivation backlog (tools/backlog.sh, on by default)
 #   PULSE_MEASURE=0          skip the library's measurement suites (tools/measure.sh, on by default)
 #   PULSE_DERIVE=none        drawn today only: no derived column
@@ -145,7 +146,7 @@ if [ "${PULSE_RENDER:-1}" = "1" ] && [ "${1:-}" != "--no-render" ] && [ "${2:-}"
   fi
   key_of() { python3 -c "import json,sys; print(json.load(open(sys.argv[1]))['renders'].get(sys.argv[2], ''))" "$KEYS" "$1"; }
   stored=0
-  echo "[" > "$MANIFEST"; first=1; n=0; failed=0; resumed=0; t0=$(date +%s)
+  echo "[" > "$MANIFEST"; first=1; n=0; failed=0; resumed=0; deferred=0; deferred_ids=""; t0=$(date +%s)
   for card in library/generators/*/*.card.json; do
     id="$(python3 -c "import json,sys; print(json.load(open(sys.argv[1]))['id'])" "$card" 2>/dev/null)" || continue
     [ -n "$id" ] || continue
@@ -178,6 +179,18 @@ if [ "${PULSE_RENDER:-1}" = "1" ] && [ "${1:-}" != "--no-render" ] && [ "${2:-}"
       printf '  {"id": "%s", "status": "%s", "seconds": 0, "images": %s}' "$id" "$prev" "$images" >> "$MANIFEST"
       echo "render $id: $prev ($how)"; continue
     fi
+    # THE RENDERS' BUDGET (row 953): past PULSE_RENDER_BUDGET_S from the first
+    # render, a subject not in the store is deferred by name, not drawn, so the
+    # bake and the catalog still run inside the runner's limit (11-15: 203
+    # subjects redrawn in 15270 s, none from the store, and a run cancelled at
+    # 350 minutes). No status is written: the next run draws it, or the store
+    # holds it by then.
+    if [ -n "${PULSE_RENDER_BUDGET_S:-}" ] && [ $(( $(date +%s) - t0 )) -ge "$PULSE_RENDER_BUDGET_S" ]; then
+      n=$((n+1)); deferred=$((deferred+1)); deferred_ids="$deferred_ids $id"
+      [ $first = 1 ] || echo "," >> "$MANIFEST"; first=0
+      printf '  {"id": "%s", "status": "deferred", "seconds": 0, "images": []}' "$id" >> "$MANIFEST"
+      echo "render $id: deferred (past the renders' budget of ${PULSE_RENDER_BUDGET_S}s)"; continue
+    fi
     ( cd library && timeout "$CAP" python3 tools/rung-sheet.py "$id" --out "$dir/sheet.jpg" "${SHEET_ARGS[@]}" ) > "$dir/sheet.log" 2>&1 || status="sheet-failed"
     if [ "$status" = "ok" ]; then
       ( cd library && SHOT_DIR="$dir" timeout "$CAP" tools/closeup.sh "$id" ) > "$dir/closeup.log" 2>&1 || status="closeup-failed"
@@ -195,7 +208,8 @@ if [ "${PULSE_RENDER:-1}" = "1" ] && [ "${1:-}" != "--no-render" ] && [ "${2:-}"
     echo "render $id: $status in ${secs}s"
   done
   echo "" >> "$MANIFEST"; echo "]" >> "$MANIFEST"
-  echo "run: rendered $n subjects ($resumed resumed, $stored of them from the store), $failed failed, in $(( $(date +%s) - t0 )) s; manifest $MANIFEST"
+  echo "run: rendered $n subjects ($resumed resumed, $stored of them from the store), $failed failed, $deferred deferred, in $(( $(date +%s) - t0 )) s; manifest $MANIFEST"
+  [ "$deferred" = 0 ] || echo "run: deferred past the renders' budget, drawn by the next run:$deferred_ids"
   # STEP 2, THE PAGE: static HTML from this run's output and the history.
   python3 tools/site.py "$OUT" || fail_row "site"
   # THE CATALOG, the pulse's public half: every rung cooked by the library's

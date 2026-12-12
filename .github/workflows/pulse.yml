@@ -204,6 +204,12 @@ jobs:
           # rest are deferred by name and the store keeps what finished, so the
           # next run bakes only those and what moved.
           PULSE_BAKE_BUDGET_S: "2700"
+          # THE RENDERS' BUDGET (row 953): 190 minutes. 11-15 redrew all 203
+          # subjects in 15270 s with none from the store, and the run before it
+          # was cancelled at 350 minutes, its bake and catalog never reached.
+          # Past it, a subject not in the store is deferred by name; the store
+          # keeps what was drawn, so the next run draws only those.
+          PULSE_RENDER_BUDGET_S: "11400"
           # THE LIMIT PER ITEM (--item-limit, --item-floor): an item past 3 times
           # its recorded cost, or 600 s, is stopped, put back once and failed by
           # name on a second overrun (five runs, 10-23 to 10-25, each spent its
@@ -236,6 +242,11 @@ jobs:
           elif guard="$(python3 tools/catalog_guard.py "out/$DATE/catalog" "${{ steps.pages.outputs.base_url }}/" 2>&1)"; then
             echo "$guard"
             echo "catalog=out/$DATE/catalog" >> "$GITHUB_OUTPUT"
+            # a subject this build dropped is served from the live page, by name
+            if echo "$guard" | grep -q "CARRIED"; then
+              echo "$guard" | grep "CARRIED" | sed 's/^/::warning title=subject carried from the live page::/'
+              { echo "### subjects carried from the live page"; echo; echo "$guard" | grep "CARRIED" | sed 's/^/- /'; } >> "$GITHUB_STEP_SUMMARY"
+            fi
           else
             echo "$guard"
             echo "::warning title=publish skipped::$(echo "$guard" | tail -1)"
