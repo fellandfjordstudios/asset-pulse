@@ -204,12 +204,18 @@ jobs:
           # rest are deferred by name and the store keeps what finished, so the
           # next run bakes only those and what moved.
           PULSE_BAKE_BUDGET_S: "2700"
-          # THE RENDERS' BUDGET (row 953): 190 minutes. 11-15 redrew all 203
+          # THE RENDERS' BUDGET (row 980): 110 minutes. 12-13's run spent 30 min
+          # before its renders, 190 on them (214 drawn, none from the store: the
+          # cache was empty), 59 on the impostor atlases and was cancelled at 350
+          # minutes 70 minutes into a cook with a 45-minute deadline, so nothing
+          # deployed. 30 + 110 + 59 + 70 + the catalog stays near 285. What is
+          # deferred is drawn by the next run, and what a run drew is in the store.
+          # (Row 953's: 190 minutes. 11-15 redrew all 203
           # subjects in 15270 s with none from the store, and the run before it
           # was cancelled at 350 minutes, its bake and catalog never reached.
           # Past it, a subject not in the store is deferred by name; the store
           # keeps what was drawn, so the next run draws only those.
-          PULSE_RENDER_BUDGET_S: "11400"
+          PULSE_RENDER_BUDGET_S: "6600"
           # THE LIMIT PER ITEM (--item-limit, --item-floor): an item past 3 times
           # its recorded cost, or 600 s, is stopped, put back once and failed by
           # name on a second overrun (five runs, 10-23 to 10-25, each spent its
