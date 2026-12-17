@@ -81,9 +81,21 @@ else
 fi
 rm -f "$COOKED/shape-library.log"
 
-echo "bake: impostor atlases (the library's tools/impostor.sh${IMPOSTOR_ARGS[*]:+ --cache})"
+# THE JOB'S END (row 980): PULSE_JOB_END_EPOCH is when the runner must be done
+# but for the catalog's last minutes. 12-14's two runs were cancelled at 350
+# minutes inside the impostor bake (104 min cold) and the cook (an item may run
+# 1500 s past the deadline). The atlases get what is left minus the cook's
+# margin (their --cache keeps what they finished), and the cook's deadline is
+# that margin before the end; what is not done is the next run's.
+LEFT=""; [ -n "${PULSE_JOB_END_EPOCH:-}" ] && LEFT=$(( PULSE_JOB_END_EPOCH - $(date +%s) ))
+IMP_T=""
+if [ -n "$LEFT" ]; then
+  IMP_T=$(( LEFT - 1800 - 600 ))
+  [ "$IMP_T" -ge 300 ] || IMP_T=1
+fi
+echo "bake: impostor atlases (the library's tools/impostor.sh${IMPOSTOR_ARGS[*]:+ --cache}${IMP_T:+, at most ${IMP_T}s})"
 read -r -a ONLY <<< "${PULSE_BAKE_ONLY:-}"
-( cd "$LIB" && AG_BAKE_CACHE="$STORE" tools/impostor.sh ${IMPOSTOR_ARGS[@]+"${IMPOSTOR_ARGS[@]}"} ${ONLY[@]+"${ONLY[@]}"} | tail -3; exit "${PIPESTATUS[0]}" ) \
+( cd "$LIB" && AG_BAKE_CACHE="$STORE" ${IMP_T:+timeout "$IMP_T"} tools/impostor.sh ${IMPOSTOR_ARGS[@]+"${IMPOSTOR_ARGS[@]}"} ${ONLY[@]+"${ONLY[@]}"} | tail -3; exit "${PIPESTATUS[0]}" ) \
   || echo "bake: NO IMPOSTOR ATLASES this run (the library's tools/impostor.sh failed; see its log); the cook goes on and the catalog names every far rung that lacks one"
 
 MANIFEST="$ROOT/out/cook-manifest.json"
@@ -104,7 +116,12 @@ ARGS=(--target=catalog --out "$COOKED" --write "$STORE"
   "--item-limit=${PULSE_BAKE_ITEM_LIMIT:-3}" "--item-floor=${PULSE_BAKE_SUBJECT_CAP_S:-600}")
 [ -n "${PULSE_BAKE_ORDER:-}" ] && ARGS+=("--order=$PULSE_BAKE_ORDER")
 if [ -n "${PULSE_BAKE_BUDGET_S:-}" ]; then
-  ARGS+=("--deadline=$(( $(date +%s) + PULSE_BAKE_BUDGET_S ))")
+  B="$PULSE_BAKE_BUDGET_S"
+  if [ -n "${PULSE_JOB_END_EPOCH:-}" ]; then
+    CAP=$(( PULSE_JOB_END_EPOCH - $(date +%s) - 1800 )); [ "$CAP" -ge 0 ] || CAP=0
+    [ "$B" -le "$CAP" ] || B="$CAP"
+  fi
+  ARGS+=("--deadline=$(( $(date +%s) + B ))")
   [ -n "${PULSE_BAKE_ORDER:-}" ] || ARGS+=("--order=fits+shuffle:${GITHUB_RUN_NUMBER:-$(date -u +%Y%m%d)}")
 fi
 python3 "$ROOT/tools/cook_hits.py" before "$STORE" "$ROOT/out/cook-store-before.txt"

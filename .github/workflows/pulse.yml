@@ -65,6 +65,10 @@ jobs:
     steps:
       - id: pages
         uses: actions/configure-pages@v5
+      # THE JOB'S END (row 980): 320 minutes from here, 30 before the limit; the
+      # bake's atlases and cook stop themselves against it (tools/bake.sh).
+      - name: the job's end
+        run: echo "PULSE_JOB_END_EPOCH=$(( $(date +%s) + 320 * 60 ))" >> "$GITHUB_ENV"
       - name: the library token
         env:
           LIBRARY_TOKEN: ${{ secrets.LIBRARY_TOKEN }}
