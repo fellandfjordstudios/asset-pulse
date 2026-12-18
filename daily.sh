@@ -25,8 +25,8 @@ if ! git diff --cached --quiet; then
   git commit -q -m "pulse $DATE" >>"$LOG" 2>&1
   for i in 1 2 3; do git pull -q --rebase --autostash origin main >>"$LOG" 2>&1 && git push -q origin HEAD:main >>"$LOG" 2>&1 && break; sleep 5; done
 fi
-# PUBLISH (the plan's step 3): the pulse behind Access, the catalog on the
-# explorer's hostname, the objects to R2. Exit 3 is "no Cloudflare token in
+# PUBLISH (the plan's step 3): the pulse behind Access, the catalog on its
+# Pages hostname, the objects to R2. Exit 3 is "no Cloudflare token in
 # this environment", and the report says so rather than failing the run.
 PUB="skipped (no run output)"
 if [ -f "$OUT/site/index.html" ]; then

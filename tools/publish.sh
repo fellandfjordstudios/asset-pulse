@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # PUBLISH ONE RUN (the plan's step 3): the private pulse behind Access, the
-# public catalog on the explorer's existing Pages hostname, the catalog's
+# public catalog on its Pages hostname, the catalog's
 # objects to the `catalog` R2 bucket by hash.
 #
 #   tools/publish.sh out/<date>
@@ -14,8 +14,8 @@
 #                         finer builds soon" without it)
 # Until every required one is set it stops before deploying anything, names what is
 # missing and exits 3: those values are the owner's to give (2026-10-03), and
-# this step never works around them. The catalog's hostname is the one the
-# explorer's Pages config names (explorer/wrangler.toml, `# hostname:`).
+# this step never works around them. The catalog's hostname is catalog.json's
+# `catalog_hostname`.
 #
 # With them, it refuses before uploading when no Access application covers
 # pulse.<zone> (the pulse is private or it is not published: the plan's step 3
@@ -42,20 +42,12 @@ WRANGLER="${WRANGLER:-npx --yes wrangler@3}"
 API="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID"
 auth=(-H "Authorization: Bearer $CLOUDFLARE_API_TOKEN")
 PULSE_HOSTNAME="pulse.$EDGE_ZONE"
-# THE EXPLORER AT ITS PIN, for its Pages config alone: the bake no longer reads
-# it (row 712), so publishing checks it out itself, clean and at explorer.lock.
-EXP="$ROOT/explorer"
-EXP_REPO="$(sed -n 's/^repo=//p' "$ROOT/explorer.lock")"; EXP_PIN="$(sed -n 's/^commit=//p' "$ROOT/explorer.lock")"
-if [ ! -d "$EXP/.git" ]; then
-  GIT_TERMINAL_PROMPT=0 git clone -q "https://github.com/$EXP_REPO" "$EXP" || { say "REFUSED: cannot clone $EXP_REPO for its Pages config"; exit 1; }
-fi
-if [ "$(git -C "$EXP" rev-parse HEAD)" != "$EXP_PIN" ]; then
-  { git -C "$EXP" fetch -q origin "$EXP_PIN" 2>/dev/null || git -C "$EXP" fetch -q origin; } && git -C "$EXP" checkout -q --detach "$EXP_PIN" \
-    || { say "REFUSED: the explorer pin $EXP_PIN is not on its remote"; exit 1; }
-fi
-[ -z "$(git -C "$EXP" status --porcelain)" ] || { say "REFUSED: explorer/ has local changes; the pulse never edits it"; exit 1; }
-CATALOG_HOSTNAME="$(sed -n 's/^# hostname: //p' "$EXP/wrangler.toml" 2>/dev/null | sed "s/<zone>/$EDGE_ZONE/")"
-[ -n "$CATALOG_HOSTNAME" ] || { say "REFUSED: no '# hostname:' in explorer/wrangler.toml at the explorer pin"; exit 1; }
+# THE CATALOG'S HOSTNAME is this repository's own setting (catalog.json,
+# `catalog_hostname`; `<zone>` is the owner's domain): the Pages project keeps
+# the hostname it had under the retired explorer app, and nothing of that
+# repository is read any more (row 1002).
+CATALOG_HOSTNAME="$(val catalog_hostname | sed "s/<zone>/$EDGE_ZONE/")"
+[ -n "$CATALOG_HOSTNAME" ] || { say "REFUSED: no catalog_hostname in catalog.json"; exit 1; }
 
 # 1. THE PULSE IS PRIVATE OR IT IS NOT PUBLISHED.
 apps="$(curl -fsS "${auth[@]}" "$API/access/apps?per_page=100")" || { say "REFUSED: cannot read the Access applications"; exit 1; }

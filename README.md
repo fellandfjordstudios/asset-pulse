@@ -79,8 +79,8 @@ goal table and take seconds each. Each subject's renders are capped by the run
    impostor atlases, then the library's `tools/cook.sh --deadline` over the
    library's own plan of what to bake, its `tools/bake-library.gd`, into
    `out/cooked/catalog/` through one content-keyed store; the bake plan's step
-   F; the explorer, pinned in `explorer.lock`, is read only by
-   `tools/publish.sh` for its hostname), then
+   F; no other repository is read: the catalog's hostname is
+   `catalog_hostname` in `catalog.json`), then
    `tools/catalog.py`: one static page per subject from the library's committed
    JSON (class, size, rungs, ladder end, taxon, use), its close-ups and a
    `<model-viewer>` of rung 0; two numbers from the scorecard (draw cost at the
@@ -113,8 +113,8 @@ goal table and take seconds each. Each subject's renders are capped by the run
    (`catalog: LAST GOOD`).
 4. publishing: `tools/publish.sh` -- objects to R2, the pulse to Pages behind
    Access on `pulse.<zone>`, the catalog to the `asset-explorer` Pages project
-   on its existing hostname (`asset-explorer.pages.dev`, from the explorer's
-   `wrangler.toml`, the only file of the retired app this touches). It reads
+   on its existing hostname (`asset-explorer.pages.dev`, `catalog_hostname` in
+   `catalog.json`; nothing of the retired app's repository is read). It reads
    CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID, EDGE_ZONE and
    CATALOG_PUBLIC_BASE from the environment (ITCH_URL optional) and, until
    they are set, stops before deploying with a message naming the missing
@@ -178,8 +178,8 @@ catalog on GitHub Pages, deployed by a GitHub Actions workflow
      settings** (at the bottom), then **Personal access tokens**, then
      **Fine-grained tokens**, then **Generate new token**.
    - Name it `asset-pulse library`. Under **Repository access** pick **Only
-     select repositories** and choose **asset-generators** and
-     **asset-explorer**.
+     select repositories** and choose **asset-generators** (and
+     **asset-catalog**, the library's catalogue).
    - Under **Permissions**, **Repository permissions**, set **Contents** to
      **Read-only**. Nothing else.
    - Tap **Generate token** and copy it.
@@ -229,7 +229,7 @@ above then shows the catalog.
   files: CLAUDE.md keeps images and geometry out of git, and an artifact serves
   the same site. Only history.csv and the pin are committed by the workflow.
 - The workflow needs the LIBRARY_TOKEN secret (read on the private library and
-  explorer) and Pages on with "GitHub Actions" as its source; run #1
+  its catalogue) and Pages on with "GitHub Actions" as its source; run #1
   (2026-10-03, by hand) stopped at the token with its message. The cloud
   Routine stays on until the workflow's first green run, so no day goes
   without a row; then the Routine is disabled.
@@ -316,7 +316,7 @@ appear under Rocks. Detail-level controls load each actual baked GLB; they do
 not resize a single illustration to simulate different levels.
 
 For a presentation-only rebuild, run the **pulse** workflow with
-`refresh_catalog=true`. It retains the committed library and explorer pins,
+`refresh_catalog=true`. It retains the committed library pin,
 requires matching render/bake caches, and skips rendering, baking, pin updates
 and history commits. Set `publish=false` first to review the `github-pages`
 artifact without deploying; publish the reviewed revision with `publish=true`.

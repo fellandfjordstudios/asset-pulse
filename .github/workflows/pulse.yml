@@ -2,7 +2,7 @@
 # (the owner, 2026-10-03: "If we don't have a license issue, sure, go public").
 #
 # One job: sync the library to its main, the scorecard and the history row,
-# every subject's sheet and close-up, the explorer's bake, the catalog; commit
+# every subject's sheet and close-up, the catalog's bake, the catalog; commit
 # history.csv and the pin; deploy the catalog to Pages, with the scorecard's
 # counts and read beside it at /scorecard.json. The private pulse page is built
 # too and never deployed here; it reads that file.
@@ -20,7 +20,7 @@
 #
 # Needs one secret: LIBRARY_TOKEN, a fine-grained token that can READ the
 # library's catalogue (asset-catalog, named in its ops/catalogue-moved.json) too, and
-# codestiff/asset-generators and codestiff/asset-explorer (both private). The
+# the asset library (private). The
 # workflow's own token cannot. Without it the run stops at its first step and
 # says so. Pages must be on with "GitHub Actions" as its source (Settings ->
 # Pages); the deploy job fails with that message otherwise.
@@ -74,14 +74,14 @@ jobs:
           LIBRARY_TOKEN: ${{ secrets.LIBRARY_TOKEN }}
         run: |
           if [ -z "$LIBRARY_TOKEN" ]; then
-            echo "::error::stopped: no LIBRARY_TOKEN secret -- the library and the explorer are private, and this workflow's own token cannot read them. Add a fine-grained token with read access to codestiff/asset-generators and codestiff/asset-explorer as the repository secret LIBRARY_TOKEN."
+            echo "::error::stopped: no LIBRARY_TOKEN secret -- the library is private, and this workflow's own token cannot read them. Add a fine-grained token with read access to the asset library and its catalogue as the repository secret LIBRARY_TOKEN."
             exit 1
           fi
           # Only the private repositories this run reads: the library, the
           # catalogue it names in ops/catalogue-moved.json (every run from 11-16
-          # stopped at the catalogue's clone without it), and the explorer. The
+          # stopped at the catalogue's clone without it). The
           # checkout and the push of this repository keep the workflow's own token.
-          for r in asset-generators asset-catalog asset-explorer; do
+          for r in asset-generators asset-catalog; do
             git config --global url."https://x-access-token:${LIBRARY_TOKEN}@github.com/codestiff/$r".insteadOf "https://github.com/codestiff/$r"
           done
       - uses: actions/checkout@v4
@@ -96,8 +96,8 @@ jobs:
         if: inputs.refresh_catalog == true
         run: python3 -m pip install Pillow==12.3.0
       # THE PINS FIRST, so the caches below are keyed by them (row 215): an
-      # unchanged library pin re-renders nothing, and an unchanged library and
-      # explorer pin re-bakes nothing; a run cut short leaves its progress for
+      # unchanged library pin re-renders nothing, and an unchanged library
+      # pin re-bakes nothing; a run cut short leaves its progress for
       # the next (each run saves under its own key; the newest for a pin is
       # restored).
       - name: the pins
@@ -117,7 +117,6 @@ jobs:
             ( cd library && GIT_CONFIG_GLOBAL="$RUNNER_TEMP/library-setup.gitconfig" tools/setup.sh )
           fi
           echo "library=$(sed -n 's/^commit=//p' library.lock)" >> "$GITHUB_OUTPUT"
-          echo "explorer=$(sed -n 's/^commit=//p' explorer.lock)" >> "$GITHUB_OUTPUT"
           echo "date=$(date -u +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
       # THE STORE (the library's plans/062 step 1): every bake and render keyed
       # by what it is made from, so a run redoes only the subjects whose key
@@ -172,8 +171,8 @@ jobs:
           path: |
             out/cooked
             library/build/artifacts
-          key: cooked-${{ steps.pins.outputs.library }}-${{ steps.pins.outputs.explorer }}-${{ github.run_id }}
-          restore-keys: cooked-${{ steps.pins.outputs.library }}-${{ steps.pins.outputs.explorer }}-
+          key: cooked-${{ steps.pins.outputs.library }}-${{ github.run_id }}
+          restore-keys: cooked-${{ steps.pins.outputs.library }}-
       - name: the catalog guard's test
         run: python3 tools/test_catalog_guard.py
       - name: Require matching cached inputs for a catalog refresh
@@ -182,7 +181,6 @@ jobs:
           RENDER_CACHE: ${{ steps.renders.outputs.cache-matched-key }}
           BAKE_CACHE: ${{ steps.bake.outputs.cache-matched-key }}
           LIBRARY_PIN: ${{ steps.pins.outputs.library }}
-          EXPLORER_PIN: ${{ steps.pins.outputs.explorer }}
         run: |
           test -n "$RENDER_CACHE" && test -n "$BAKE_CACHE" || { echo "::error::No cached outputs at these pins. Run a normal pulse first."; exit 1; }
           test "$(cat out/render-cache/render-pin)" = "$LIBRARY_PIN"
@@ -357,7 +355,7 @@ jobs:
           path: |
             out/cooked
             library/build/artifacts
-          key: cooked-${{ steps.pins.outputs.library }}-${{ steps.pins.outputs.explorer }}-${{ github.run_id }}
+          key: cooked-${{ steps.pins.outputs.library }}-${{ github.run_id }}
       - name: commit the day's row and the pin
         if: always() && steps.checkout.outcome == 'success' && inputs.refresh_catalog != true
         run: |
