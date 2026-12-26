@@ -361,7 +361,8 @@ jobs:
         run: |
           git config user.name "Fell & Fjord"
           git config user.email "fellandfjord@gmail.com"
-          git add history.csv library.lock
+          # every file the run moved: one left out makes the pull below refuse
+          git add history.csv library.lock catalogue.lock
           git diff --cached --quiet && exit 0
           git commit -q -m "pulse $(date -u +%Y-%m-%d) (GitHub Actions)"
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done

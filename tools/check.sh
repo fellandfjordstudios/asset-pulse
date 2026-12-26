@@ -17,6 +17,7 @@ python3 tools/test_catalog_guard.py
 python3 tools/test_store_prune.py
 python3 tools/test_render_order.py
 python3 tools/test_backlog.py
+python3 tools/test_day_row.py
 python3 tools/test_cook_hits.py
 python3 tools/test_promote_roots.py
 python3 tools/cache_probe.py --self-test
