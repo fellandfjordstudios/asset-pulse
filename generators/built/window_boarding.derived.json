@@ -123,7 +123,7 @@
 	],
 	"effort": "full",
 	"id": "built/window-boarding",
-	"judge": "c2ffee0fd14b1c95a4010b15b2bdd20f91720a0841ccd0842dfd6fafcf0fc6e1",
+	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -214,7 +214,7 @@
 			"every_piece": true,
 			"fraction": 0.48999999999999994,
 			"from_rung": 0,
-			"judged": "87194a9c4d3c39e9bfc0e6053bceb49e39938c20a58aca7db1a01aacbb74e50d",
+			"judged": "362b6d2260f768205b0803f9d5e120c70757a9113ec78834c5ebbd4a2868bbb5",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE (every piece) to 0.490",
@@ -249,17 +249,17 @@
 				"REDUCE from rung 0 at {} seed 314: element 0's part 'board' is 11 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 2 more groups)",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 928.0,
+			"peak_mb": 948.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 3.0
 			},
-			"search_s": 152.8,
+			"search_s": 34.9,
 			"searched": "recheck",
 			"surfaces": 3,
 			"surfaces_ceiling": 3,
 			"verdict": {
-				"code": "21abd2a992541eee",
+				"code": "f4607a34c9c8fdb3",
 				"configurations": 21,
 				"holds": true,
 				"judge": "drawn",
@@ -311,7 +311,7 @@
 			"every_piece": true,
 			"fraction": 0.774744,
 			"from_rung": 1,
-			"judged": "d0f7fd5a0e9478798a4eff0b22f01b5808a77db8d437b553261172ecbcf92891",
+			"judged": "a6f6869dda68514d4b638f4ff534222e87a589640f63761375cddf09993d1603",
 			"look_past": {
 				"beaten": true,
 				"first": "KIT (its own build at 2 of the band's pixels)",
@@ -843,7 +843,11 @@
 				"cost": 454,
 				"coverage_rel": 0.00015000000000000001,
 				"floor": 0.00502,
-				"part_shift": {},
+				"part_shift": {
+					"board": 0.0015300000000000001,
+					"nail": -0.0015400000000000001,
+					"rust": 1e-05
+				},
 				"picture": 0.007970000000000001
 			},
 			"measured_of": 3,
@@ -856,17 +860,17 @@
 				"KIT (its own build at the rung's pixel) held at 574, dearer than the 454 taken",
 				"KIT (its own build at 2 of the band's pixels) held at 470, dearer than the 454 taken"
 			],
-			"peak_mb": 933.0,
+			"peak_mb": 970.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 3.0
 			},
-			"search_s": 178.20000000000002,
+			"search_s": 21.400000000000002,
 			"searched": "recheck",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
-				"code": "21abd2a992541eee",
+				"code": "f4607a34c9c8fdb3",
 				"configurations": 21,
 				"holds": true,
 				"judge": "drawn",
@@ -878,7 +882,15 @@
 		}
 	},
 	"source": {
-		"deriver": "4025d324acb45c9d0ed373a3aaa8e5c0d642094849eaa2c5f3abfc7ac8934f35",
-		"generator": "3f377e06698864bbe5c4c03104586dbb33154156001b9c5f0df84209a74d9921"
+		"deriver": "1bdf0b47f70e9224d9d566f1845a92a1d4308ee3cd0517c3cbb9ba17fbe19bb0",
+		"generator": "3f377e06698864bbe5c4c03104586dbb33154156001b9c5f0df84209a74d9921",
+		"outside": [
+			{
+				"commit": "local",
+				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"id": "shape-kit",
+				"kind": "kit"
+			}
+		]
 	}
 }

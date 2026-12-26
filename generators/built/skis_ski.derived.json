@@ -7,7 +7,7 @@
 	],
 	"effort": "full",
 	"id": "built/skis-ski",
-	"judge": "c2ffee0fd14b1c95a4010b15b2bdd20f91720a0841ccd0842dfd6fafcf0fc6e1",
+	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
 	"keyed_on": {
 		"moves": [
 			"probe"
@@ -85,7 +85,7 @@
 			"every_piece": true,
 			"fraction": 0.186816,
 			"from_rung": 0,
-			"judged": "22d051a67fbb2bfa06b3fe30199b6c1f1ac73f44ed52eb3e3d7c4039c57e341a",
+			"judged": "93129b95e70c7ae2f139ff0f8d83237f2f76df58192594694403bb4e62e5f997",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE (every piece) to its error cap 0.125x the band's (0.187 kept)",
@@ -123,17 +123,17 @@
 				"REDUCE from rung 0 at {} seed 314: element 3's part 'binding_iron' is 28 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 1 more groups)",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 287.0,
+			"peak_mb": 308.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 9.0
 			},
-			"search_s": 4.1000000000000005,
+			"search_s": 2.3000000000000003,
 			"searched": "recheck",
 			"surfaces": 6,
 			"surfaces_ceiling": 7,
 			"verdict": {
-				"code": "21abd2a992541eee",
+				"code": "f4607a34c9c8fdb3",
 				"configurations": 1,
 				"holds": true,
 				"judge": "drawn",
@@ -190,7 +190,7 @@
 			"every_piece": true,
 			"fraction": 0.11023,
 			"from_rung": 0,
-			"judged": "a146e2ad93f19f4b6248d974bac97f80841a04c51ddf30ccc73c3ca81f8ec309",
+			"judged": "96c606e673f552eec9a67db8f0919caa12d89bc847e750b14e96f6bbe3da4d48",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE (every piece) to its error cap 0.125x the band's (0.110 kept)",
@@ -242,7 +242,15 @@
 				"cost": 806,
 				"coverage_rel": -0.0028000000000000004,
 				"floor": 0.00398,
-				"part_shift": {},
+				"part_shift": {
+					"base": 0.00177,
+					"binding_iron": -0.0017400000000000002,
+					"binding_leather": -0.00124,
+					"edge_wood": 0.00054,
+					"hickory": 0.0017200000000000002,
+					"ridge": 1e-05,
+					"stitch": -0.0011500000000000002
+				},
 				"picture": 0.00472
 			},
 			"measured_of": 2,
@@ -253,17 +261,17 @@
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 2 across 3 record(s), never held (tools/derive-prior.py --form solid --band 2)",
 				"REDUCE (every piece) to its error cap 0.0313x the band's (0.187 kept), carried from rung 1 held at 1366, dearer than the 806 taken"
 			],
-			"peak_mb": 287.0,
+			"peak_mb": 308.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 9.0
 			},
-			"search_s": 14.4,
+			"search_s": 2.2,
 			"searched": "recheck",
 			"surfaces": 3,
 			"surfaces_ceiling": 1,
 			"verdict": {
-				"code": "21abd2a992541eee",
+				"code": "f4607a34c9c8fdb3",
 				"configurations": 1,
 				"holds": true,
 				"judge": "drawn",
@@ -275,7 +283,15 @@
 		}
 	},
 	"source": {
-		"deriver": "4025d324acb45c9d0ed373a3aaa8e5c0d642094849eaa2c5f3abfc7ac8934f35",
-		"generator": "124abfbab26836b8d7cf0c0c3c2fae152584f575acc17b46bf6e95b1bd346965"
+		"deriver": "1bdf0b47f70e9224d9d566f1845a92a1d4308ee3cd0517c3cbb9ba17fbe19bb0",
+		"generator": "124abfbab26836b8d7cf0c0c3c2fae152584f575acc17b46bf6e95b1bd346965",
+		"outside": [
+			{
+				"commit": "local",
+				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"id": "shape-kit",
+				"kind": "kit"
+			}
+		]
 	}
 }

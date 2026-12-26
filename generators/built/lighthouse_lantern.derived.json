@@ -31,7 +31,7 @@
 	],
 	"effort": "full",
 	"id": "built/lighthouse-lantern",
-	"judge": "c2ffee0fd14b1c95a4010b15b2bdd20f91720a0841ccd0842dfd6fafcf0fc6e1",
+	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -102,7 +102,7 @@
 			"error": 0.001851851851851852,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "8ff11e3852744a39b4f99f498b5da5c6b314dd4f008cf1c3343d4ed7bc209130",
+			"judged": "09e4271fb0031c545cdbac74d1eb51f104f8220baea8353e2da15dd068a43a6f",
 			"keep": {},
 			"look_past": {
 				"beaten": false,
@@ -134,14 +134,14 @@
 				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel)) is 1 route(s), and the one looked at did not improve on it",
 				"REDUCE (every piece) to 0.700 held at 798, dearer than the 770 taken"
 			],
-			"peak_mb": 316.0,
+			"peak_mb": 331.0,
 			"route": "kit",
-			"search_s": 41.2,
+			"search_s": 8.8,
 			"searched": "recheck",
 			"surfaces": 2,
 			"surfaces_ceiling": 2,
 			"verdict": {
-				"code": "21abd2a992541eee",
+				"code": "f4607a34c9c8fdb3",
 				"configurations": 5,
 				"holds": true,
 				"judge": "drawn",
@@ -196,7 +196,7 @@
 			"every_piece": true,
 			"fraction": 0.3429999999999999,
 			"from_rung": 1,
-			"judged": "6d17ca26d864bd4e25cc2e835b6603b101fcdbbd9689e93e7217f1ddedf5456b",
+			"judged": "f68e99857f6df950beeefb0420ab236e1a4eb01fb23489f1cc2449e2be35bd29",
 			"look_past": {
 				"beaten": true,
 				"first": "KIT (its own build at 2 of the band's pixels)",
@@ -344,7 +344,10 @@
 				"cost": 362,
 				"coverage_rel": 0.0032800000000000004,
 				"floor": 0.00423,
-				"part_shift": {},
+				"part_shift": {
+					"lantern_glass": -0.00055,
+					"red_iron": 0.00055
+				},
 				"picture": 0.00846
 			},
 			"measured_of": 4,
@@ -357,17 +360,17 @@
 				"KIT (its own build at 2 of the band's pixels) held at 377, dearer than the 362 taken",
 				"KIT (its own build at the rung's pixel), carried from rung 1 held at 770, dearer than the 362 taken"
 			],
-			"peak_mb": 272.0,
+			"peak_mb": 307.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 2.0
 			},
-			"search_s": 21.0,
+			"search_s": 6.2,
 			"searched": "recheck",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
-				"code": "21abd2a992541eee",
+				"code": "f4607a34c9c8fdb3",
 				"configurations": 5,
 				"holds": true,
 				"judge": "drawn",
@@ -408,7 +411,7 @@
 			"error": 0.02962962962962963,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "34564e41b765dcabb9bf6278d43d5cd8249a2b8b068b2ed9119faca0b455a608",
+			"judged": "5287faf8aa27d30e4e90e37458920eeb7e9ae8229f5d88348bd75a8a0dfea242",
 			"keep": {},
 			"look_past": {
 				"beaten": false,
@@ -566,15 +569,15 @@
 				"KIT (its own build at the rung's pixel), carried from rung 1 held at 770, dearer than the 255 taken",
 				"KIT (its own build at the rung's pixel), carried from rung 2 held at 502, dearer than the 255 taken"
 			],
-			"peak_mb": 272.0,
+			"peak_mb": 298.0,
 			"pixel_scale": 4.0,
 			"route": "kit",
-			"search_s": 14.200000000000001,
+			"search_s": 5.2,
 			"searched": "recheck",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
-				"code": "21abd2a992541eee",
+				"code": "f4607a34c9c8fdb3",
 				"configurations": 5,
 				"holds": true,
 				"judge": "drawn",
@@ -586,7 +589,15 @@
 		}
 	},
 	"source": {
-		"deriver": "4025d324acb45c9d0ed373a3aaa8e5c0d642094849eaa2c5f3abfc7ac8934f35",
-		"generator": "f3f01a37a875a72db6eff3a046178512eb0aa142a02698e721de6b4e8a38a2ce"
+		"deriver": "1bdf0b47f70e9224d9d566f1845a92a1d4308ee3cd0517c3cbb9ba17fbe19bb0",
+		"generator": "f3f01a37a875a72db6eff3a046178512eb0aa142a02698e721de6b4e8a38a2ce",
+		"outside": [
+			{
+				"commit": "local",
+				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"id": "shape-kit",
+				"kind": "kit"
+			}
+		]
 	}
 }

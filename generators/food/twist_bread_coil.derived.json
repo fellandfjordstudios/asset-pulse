@@ -63,7 +63,7 @@
 	],
 	"effort": "full",
 	"id": "food/twist-bread-coil",
-	"judge": "c2ffee0fd14b1c95a4010b15b2bdd20f91720a0841ccd0842dfd6fafcf0fc6e1",
+	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -86,7 +86,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 1,
+				"candidates": 2,
 				"trace": "food__twist-bread-coil#1.trace.jsonl"
 			}
 		}
@@ -96,58 +96,39 @@
 		"seed": 314
 	},
 	"replay": {
-		"1": "5b06486e78c1f0fb0fa20ccc1450d2976c4ad3cdb86294e9f105c2b88690e96a"
+		"1": "d74d4d7972cb7d8e51e51df7df933b274726c37d44bc3dfa60c404ac8571c2a1"
 	},
 	"rungs": {
 		"1": {
-			"budget": 2760,
-			"cancel_across": true,
-			"cancel_near": true,
-			"cancel_opposed": true,
+			"budget": 2574,
 			"candidates": [
 				{
-					"cost": 1778.0,
-					"holds": false,
-					"judge": "drawn",
-					"picture": 0.00805,
-					"px_over": 7.0,
-					"route": "kit",
-					"value": 1.0
-				},
-				{
-					"cost": 2208,
+					"cost": 2076,
 					"holds": true,
 					"judge": "drawn",
-					"picture": 0.004070000000000001,
+					"picture": 0.00406,
 					"px_over": 0,
-					"route": "reduce",
-					"value": 0.48999999999999994
+					"route": "kit",
+					"value": {}
 				}
 			],
-			"chain_beaten": {
-				"cap": 0.00720378125730154,
-				"chain": "error",
-				"cost": 2208.0
-			},
-			"chains": {
-				"error": "lost"
-			},
 			"checked_at": 11,
 			"drawn": {
-				"excess": 0.25,
+				"excess": 0.1875,
 				"holds": true,
 				"judge": "drawn",
 				"over": 0,
-				"pixel_m": 0.001364
+				"pixel_m": 0.0012959999999999998
 			},
 			"error": 0.0072037812573015406,
-			"fraction": 0.48999999999999994,
+			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "34a364f9ec554d771afe242ac680df9e0e936f800a7dff195c863ff10642a98e",
+			"judged": "6faa21a92c4ed75a4de51c5170e6f2cf1961d807cb7507ed07c03f4f715559a3",
+			"keep": {},
 			"look_past": {
 				"beaten": false,
-				"first": "REDUCE to 0.490",
-				"looked": 0.0,
+				"first": "KIT (its own build at the rung's pixel)",
+				"looked": 0,
 				"order": [
 					"kit",
 					"child",
@@ -155,49 +136,47 @@
 					"merged",
 					"thin",
 					"impostor"
-				],
-				"skipped_by_prior": [
-					"THIN"
 				]
 			},
 			"measured": {
-				"cost": 2208,
-				"coverage_rel": -0.00479,
-				"floor": 0.004070000000000001,
+				"cost": 2076,
+				"coverage_rel": -0.0030600000000000002,
+				"floor": 0.00406,
 				"part_shift": {
-					"browned_crust": 0.00038,
-					"pale_dough": -0.00038
+					"browned_crust": -0.026330000000000003,
+					"pale_dough": 0.026330000000000003
 				},
-				"picture": 0.004070000000000001
+				"picture": 0.00406
 			},
 			"measured_of": 1,
-			"not_taken": [
-				"KIT: none holds at 0.0072 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 7 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.78), one pixel 0.00136 m",
-				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
-			],
-			"peak_mb": 298.0,
-			"route": "reduce",
-			"routes": {
-				"reduce": 2.0
-			},
-			"search_s": 48.0,
-			"searched": "recheck",
+			"peak_mb": 334.0,
+			"route": "kit",
+			"search_s": 14.700000000000001,
+			"searched": "search",
 			"surfaces": 2,
 			"surfaces_ceiling": 2,
 			"verdict": {
-				"code": "21abd2a992541eee",
+				"code": "f4607a34c9c8fdb3",
 				"configurations": 11,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
-				"worst": 0.25
+				"worst": 0.1875
 			}
 		}
 	},
 	"source": {
-		"deriver": "4025d324acb45c9d0ed373a3aaa8e5c0d642094849eaa2c5f3abfc7ac8934f35",
-		"generator": "bd08e24e5852a36831659046f81b8f7debcc2db39405e05d28dc5879f73544ef"
+		"deriver": "1bdf0b47f70e9224d9d566f1845a92a1d4308ee3cd0517c3cbb9ba17fbe19bb0",
+		"generator": "13c80d1aabbc0954131da75e3bf39fa73a1821c420abb5a6aa5d370b815df80f",
+		"outside": [
+			{
+				"commit": "local",
+				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"id": "shape-kit",
+				"kind": "kit"
+			}
+		]
 	}
 }

@@ -1,0 +1,218 @@
+{
+	"checked_at": [
+		{
+			"params": {},
+			"seed": 314
+		},
+		{
+			"params": {
+				"height_m": 4.0
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"height_m": 16.0
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"trunk_diameter_m": 0.15
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"trunk_diameter_m": 1.2
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"lean_deg": 0.0
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"lean_deg": 45.0
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"shoot_length_m": 0.3
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"shoot_length_m": 1.4
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"mistletoe_clumps": 0
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"mistletoe_clumps": 30
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"leaf_cover": 0.0
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"leaf_cover": 1.0
+			},
+			"seed": 314
+		},
+		{
+			"params": {},
+			"seed": 315
+		},
+		{
+			"params": {},
+			"seed": 3
+		}
+	],
+	"effort": "full",
+	"id": "plant/willow",
+	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
+	"keyed_on": {
+		"moves": [
+			"probe",
+			"structural",
+			"structural",
+			"structural",
+			"structural",
+			"shape",
+			"shape",
+			"structural",
+			"structural",
+			"structural",
+			"structural",
+			"structural",
+			"structural",
+			"seed",
+			"seed"
+		],
+		"old_key_sets": 15,
+		"sampled": 15,
+		"sets": 13
+	},
+	"made_by": {
+		"tool": "tools/derive.sh",
+		"traces": {
+			"3": {
+				"candidates": 3,
+				"trace": "plant__willow#3.trace.jsonl"
+			}
+		}
+	},
+	"probe": {
+		"params": {},
+		"seed": 314
+	},
+	"replay": {
+		"3": "d937209ac56019d7a13058d69ba2f2bd982d67d01f379f5f1ca4030b698ff429"
+	},
+	"rungs": {
+		"3": {
+			"atlas_bytes": 9437184,
+			"atlas_profiles": {
+				"native-desktop": {
+					"budget_mb": 2048.0,
+					"compressed_mb": 2.36,
+					"refused": false,
+					"rgba8_mb": 9.44
+				},
+				"native-mobile": {
+					"budget_mb": 256.0,
+					"compressed_mb": 2.36,
+					"refused": false,
+					"rgba8_mb": 9.44
+				},
+				"web": {
+					"budget_mb": 256.0,
+					"compressed_mb": 2.36,
+					"refused": false,
+					"rgba8_mb": 9.44
+				}
+			},
+			"budget": 2667,
+			"candidates": [
+				{
+					"cost": 2,
+					"holds": true,
+					"judge": "impostor",
+					"picture": -1.0,
+					"px_over": null,
+					"route": "impostor",
+					"value": 12
+				}
+			],
+			"checked_at": 15,
+			"draw_calls": 1,
+			"drawn": {
+				"excess": 0.48750000000000004,
+				"judge": "drawn",
+				"why": "an impostor is judged at the drawn size, its frames blended"
+			},
+			"error": 0.02962962962962963,
+			"fraction": 1.0,
+			"from_rung": 0,
+			"judged": "900aa060da231dd6b60ec48079f5b3668f1c84318a6be2de60b2e554cee726e9",
+			"measured": {
+				"cost": 2,
+				"coverage_rel": 0.0,
+				"floor": 0.0,
+				"part_shift": {},
+				"picture": -1.0
+			},
+			"measured_of": 1,
+			"not_taken": [
+				"every mesh route: an impostor holds at band 3, and nothing draws cheaper than its one quad"
+			],
+			"peak_mb": 1638.0,
+			"route": "impostor",
+			"search_s": 331.5,
+			"searched": "recheck",
+			"source_pixel_scale": 32.0,
+			"surfaces": 1,
+			"surfaces_ceiling": 1,
+			"tiles": 12,
+			"verdict": {
+				"code": "f4607a34c9c8fdb3",
+				"configurations": 15,
+				"holds": true,
+				"judge": "impostor",
+				"over": null,
+				"tolerance": 0.5,
+				"unit": "a pixel's coverage",
+				"worst": 0.4875
+			}
+		}
+	},
+	"source": {
+		"deriver": "ec31774d218b7d1e650b48b06833f5185ca7a314ca82090e0eabacaf987088dd",
+		"generator": "127478740b35cc3685f53cd288243446f3653d10a41f8a1640dfea19e67042f8",
+		"outside": [
+			{
+				"commit": "local",
+				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"id": "shape-kit",
+				"kind": "kit"
+			}
+		]
+	}
+}

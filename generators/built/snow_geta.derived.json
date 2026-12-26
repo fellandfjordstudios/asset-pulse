@@ -1,0 +1,202 @@
+{
+	"checked_at": [
+		{
+			"params": {},
+			"seed": 314
+		},
+		{
+			"params": {
+				"length_m": 0.2
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"length_m": 0.26
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"tooth_m": 0.022
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"tooth_m": 0.055
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"fur_m": 0.012
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"fur_m": 0.03
+			},
+			"seed": 314
+		},
+		{
+			"params": {},
+			"seed": 315
+		},
+		{
+			"params": {},
+			"seed": 3
+		}
+	],
+	"effort": "full",
+	"id": "built/snow-geta",
+	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
+	"keyed_on": {
+		"moves": [
+			"probe",
+			"shape",
+			"shape",
+			"shape",
+			"shape",
+			"structural",
+			"structural",
+			"seed",
+			"seed"
+		],
+		"old_key_sets": 9,
+		"sampled": 9,
+		"sets": 5
+	},
+	"made_by": {
+		"tool": "tools/derive.sh",
+		"traces": {
+			"1": {
+				"candidates": 20,
+				"trace": "built__snow-geta#1.trace.jsonl"
+			}
+		}
+	},
+	"probe": {
+		"params": {},
+		"seed": 314
+	},
+	"replay": {
+		"1": "7e23050c44580d5197ef44364118f48b60c126a27d34391343a250a0d290bea0"
+	},
+	"rungs": {
+		"1": {
+			"budget": 4874,
+			"cancel_across": true,
+			"cancel_near": true,
+			"cancel_opposed": true,
+			"candidates": [
+				{
+					"cost": 13865,
+					"holds": false,
+					"judge": "drawn",
+					"picture": 0.010660000000000001,
+					"px_over": 6,
+					"route": "kit",
+					"value": 1.0
+				},
+				{
+					"cost": 49141,
+					"holds": true,
+					"judge": "drawn",
+					"picture": 0.0048000000000000004,
+					"px_over": 0,
+					"route": "reduce",
+					"value": 0.6931889999999999
+				}
+			],
+			"cap": 0.002609015344696735,
+			"chain": "error",
+			"chain_beaten": {
+				"chain": "fraction",
+				"cost": 52791,
+				"fraction": 0.48999999999999994
+			},
+			"chains": {
+				"error": "kept"
+			},
+			"checked_at": 9,
+			"drawn": {
+				"excess": 0.1875,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0,
+				"pixel_m": 0.00129
+			},
+			"error": 0.00521803068939347,
+			"every_piece": true,
+			"fraction": 0.6931889999999999,
+			"from_rung": 0,
+			"judged": "16af55d2cf7f37a2c0515c0219eb1f5be0ecf8e27180746671eb8a146c0e24be",
+			"measured": {
+				"cost": 49141,
+				"coverage_rel": -0.0022600000000000003,
+				"floor": 0.0048000000000000004,
+				"part_shift": {
+					"cover": 0.00015000000000000001,
+					"cover_b": 0.00029,
+					"cover_c": 0.00014000000000000001,
+					"cover_d": 0.00031,
+					"cover_front": 7.000000000000001e-05,
+					"cover_front_b": 7.000000000000001e-05,
+					"fur": 0.00062,
+					"fur_core": 0.00041000000000000005,
+					"fuzz": 1e-05,
+					"iron": 0.0001,
+					"lacquer": 0.0017000000000000001,
+					"padding": 0.00071,
+					"rim": -0.0001,
+					"thong": -0.0006000000000000001,
+					"thread": -0.0036300000000000004,
+					"worn": 9e-05
+				},
+				"picture": 0.0048000000000000004
+			},
+			"measured_of": 1,
+			"not_taken": [
+				"IMPOSTOR: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)",
+				"KIT: none holds at 0.0052 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 6 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.56), one pixel 0.00129 m",
+				"KIT keep below 1: none holds from 1/2 to 0.0312; the nearest, keep 0.3430, cover 1.71: 28 pixel(s) differ at the drawn size at {} seed 314 (worst 0.59)",
+				"REDUCE from rung 0 at {} seed 314: element 0's part 'worn' is 33 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 5 more groups)",
+				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
+			],
+			"peak_mb": 432.0,
+			"route": "reduce",
+			"routes": {
+				"carry": 4,
+				"reduce": 22
+			},
+			"search_s": 151.70000000000002,
+			"searched": "search",
+			"surfaces": 16,
+			"surfaces_ceiling": 16,
+			"verdict": {
+				"code": "f4607a34c9c8fdb3",
+				"configurations": 9,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0,
+				"tolerance": 0.5,
+				"unit": "a pixel's coverage",
+				"worst": 0.1875
+			}
+		}
+	},
+	"source": {
+		"deriver": "1bdf0b47f70e9224d9d566f1845a92a1d4308ee3cd0517c3cbb9ba17fbe19bb0",
+		"generator": "3537d7f79f76c95d0cfe5f85d06faa299ebfbc0b29b032eb8a5fef32e54bd8eb",
+		"outside": [
+			{
+				"commit": "local",
+				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"id": "shape-kit",
+				"kind": "kit"
+			}
+		]
+	}
+}

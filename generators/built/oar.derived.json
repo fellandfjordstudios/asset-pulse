@@ -67,7 +67,7 @@
 	],
 	"effort": "full",
 	"id": "built/oar",
-	"judge": "c2ffee0fd14b1c95a4010b15b2bdd20f91720a0841ccd0842dfd6fafcf0fc6e1",
+	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -154,7 +154,7 @@
 			"error": 0.0018518518518518517,
 			"fraction": 0.972973,
 			"from_rung": 0,
-			"judged": "630bedaea5a2f394e485b7edd6d8579d41cc60165691ca213ed0e44d1770cc51",
+			"judged": "b0fd6304f9323bfe8e57d04ae1addff949fca1af81bb2dc275ebbf035131b826",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE to its error cap 0.25x the band's (0.973 kept)",
@@ -189,17 +189,17 @@
 				"KIT: none holds at 0.0019 -- the finest tried (1.000) fails at {\"length_m\":5.5} seed 314: coverage changes +0.0127 against 0.0116 a derivation may change (its error read as a change of size)",
 				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 533.0,
+			"peak_mb": 550.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 6.0
 			},
-			"search_s": 82.30000000000001,
+			"search_s": 14.4,
 			"searched": "recheck",
 			"surfaces": 5,
 			"surfaces_ceiling": 5,
 			"verdict": {
-				"code": "21abd2a992541eee",
+				"code": "f4607a34c9c8fdb3",
 				"configurations": 11,
 				"holds": true,
 				"judge": "drawn",
@@ -242,7 +242,7 @@
 			"error": 0.007407407407407407,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "f5467d605b714014b3c4ebdafdc219875f148a91313542a76c3b066c664880cd",
+			"judged": "b85636cffe2c64718de5924552fe122c7154f3978d4ca2c2ad4399f80bc83636",
 			"keep": {},
 			"look_past": {
 				"beaten": false,
@@ -546,14 +546,14 @@
 				"REDUCE to its error cap 0.125x the band's (0.957 kept) held at 758, dearer than the 226 taken",
 				"REDUCE to its error cap 0.0625x the band's (0.973 kept), carried from rung 1 held at 792, dearer than the 226 taken"
 			],
-			"peak_mb": 533.0,
+			"peak_mb": 540.0,
 			"route": "kit",
-			"search_s": 488.90000000000003,
+			"search_s": 34.0,
 			"searched": "recheck",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
-				"code": "21abd2a992541eee",
+				"code": "f4607a34c9c8fdb3",
 				"configurations": 11,
 				"holds": true,
 				"judge": "drawn",
@@ -603,7 +603,7 @@
 			"error": 0.029629629629629627,
 			"fraction": 0.48999999999999994,
 			"from_rung": 0,
-			"judged": "1eeaf38abc3d6f3174ec29a52e3204b02e257b3cdfd2a31a760d8dde118572ab",
+			"judged": "838796af816e0018d20563e714fa32077e3d3e72345356c841661823b61785a8",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE to 0.490",
@@ -892,7 +892,13 @@
 				"cost": 392,
 				"coverage_rel": -0.061180000000000005,
 				"floor": 0.00406,
-				"part_shift": {},
+				"part_shift": {
+					"chafe": -0.004240000000000001,
+					"hamle": -0.00252,
+					"handle": 0.004070000000000001,
+					"keip": -0.02324,
+					"wood": 0.018910000000000003
+				},
 				"picture": 0.02031
 			},
 			"measured_of": 2,
@@ -902,17 +908,17 @@
 				"REDUCE from rung 2, the derived band above: none holds at 0.0296 -- the finest tried (0.700) fails at {\"length_m\":5.5} seed 314: coverage changes -0.1778 against 0.1299 allowed (a one-pixel shrink all round); the error ladder: none holds at 0.0296",
 				"REDUCE to its error cap 0.0156x the band's (0.973 kept), carried from rung 1 held at 792, dearer than the 392 taken"
 			],
-			"peak_mb": 533.0,
+			"peak_mb": 550.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 6.0
 			},
-			"search_s": 333.6,
+			"search_s": 34.5,
 			"searched": "recheck",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
-				"code": "21abd2a992541eee",
+				"code": "f4607a34c9c8fdb3",
 				"configurations": 11,
 				"holds": true,
 				"judge": "drawn",
@@ -924,7 +930,15 @@
 		}
 	},
 	"source": {
-		"deriver": "4025d324acb45c9d0ed373a3aaa8e5c0d642094849eaa2c5f3abfc7ac8934f35",
-		"generator": "3eea50a6bdd7e36514e54fe9e09c859bb175d5230323c299292e8e7739ce657b"
+		"deriver": "1bdf0b47f70e9224d9d566f1845a92a1d4308ee3cd0517c3cbb9ba17fbe19bb0",
+		"generator": "3eea50a6bdd7e36514e54fe9e09c859bb175d5230323c299292e8e7739ce657b",
+		"outside": [
+			{
+				"commit": "local",
+				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"id": "shape-kit",
+				"kind": "kit"
+			}
+		]
 	}
 }

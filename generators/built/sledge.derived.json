@@ -81,7 +81,7 @@
 	],
 	"effort": "full",
 	"id": "built/sledge",
-	"judge": "c2ffee0fd14b1c95a4010b15b2bdd20f91720a0841ccd0842dfd6fafcf0fc6e1",
+	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -107,7 +107,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 1,
+				"candidates": 22,
 				"trace": "built__sledge#1.trace.jsonl"
 			},
 			"2": {
@@ -125,7 +125,7 @@
 		"seed": 314
 	},
 	"replay": {
-		"1": "86a8d87597275f30f6efc560c7d143dd85c140d39c6d3cbd89b7abe5bc27d56b"
+		"1": "72517e6e3aa0ffaac626d58280ae60eb639f41041b14905b90424184c26a19d6"
 	},
 	"rungs": {
 		"1": {
@@ -135,32 +135,32 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 26084.0,
+					"cost": 26198,
 					"holds": false,
 					"judge": "drawn",
-					"picture": 0.00578,
-					"px_over": 5.0,
+					"picture": 0.0039900000000000005,
+					"px_over": 3,
 					"route": "kit",
 					"value": 1.0
 				},
 				{
-					"cost": 25278,
+					"cost": 14646,
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.0040100000000000005,
 					"px_over": 0,
 					"route": "reduce",
-					"value": 0.564317
+					"value": 0.38118799999999997
 				}
 			],
-			"cap": 0.00046296296296296,
+			"cap": 0.000925925925925926,
 			"chain": "error",
 			"chains": {
 				"error": "kept"
 			},
 			"checked_at": 14,
 			"drawn": {
-				"excess": 0.25,
+				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
 				"over": 0,
@@ -168,13 +168,13 @@
 			},
 			"error": 0.001851851851851852,
 			"every_piece": true,
-			"fraction": 0.564317,
+			"fraction": 0.38118799999999997,
 			"from_rung": 0,
-			"judged": "bb783daeea6c1fc8934101ed080b045ae240313b1adc1358c91f937ce9693d69",
+			"judged": "295b23c57b953ff37b9986a5066055c3889ecc540c0bbb39e4c5743069b5899e",
 			"look_past": {
 				"beaten": false,
-				"first": "REDUCE (every piece) to its error cap 0.25x the band's (0.564 kept)",
-				"looked": 0.0,
+				"first": "REDUCE (every piece) to its error cap 0.5x the band's (0.381 kept)",
+				"looked": 0,
 				"order": [
 					"kit",
 					"child",
@@ -188,52 +188,60 @@
 				]
 			},
 			"measured": {
-				"cost": 25278,
-				"coverage_rel": -0.0016500000000000002,
+				"cost": 14646,
+				"coverage_rel": 0.0011300000000000001,
 				"floor": 0.0040100000000000005,
 				"part_shift": {
-					"ash": 0.007240000000000001,
-					"ash_across": 0.00136,
-					"ash_upright": 0.00109,
-					"canvas": 0.004410000000000001,
-					"end_grain": 0.00014000000000000001,
+					"ash": 0.0021000000000000003,
+					"ash_across": 0.00037000000000000005,
+					"ash_upright": 0.0006500000000000001,
+					"canvas": -0.00055,
+					"end_grain": 5e-05,
 					"iron": 5e-05,
-					"rope": 0.00141,
-					"runner_shoe": -0.01574
+					"rope": -0.0036500000000000005,
+					"runner_shoe": -0.0019500000000000001
 				},
 				"picture": 0.0040100000000000005
 			},
 			"measured_of": 1,
 			"not_taken": [
-				"IMPOSTOR: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)",
-				"KIT: none holds at 0.0019 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 5 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.66), one pixel 0.00679 m; part 'rope' changes its share of the picture by -0.0443 against 0.0232 allowed (its colour's share of the subject)",
-				"KIT keep below 1: none holds from 1/2 to 0.0312; the nearest, keep 0.7000, cover 1.00: 5 pixel(s) differ at the drawn size at {} seed 314 (worst 0.66)",
+				"IMPOSTOR: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)",
+				"KIT: none holds at 0.0019 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 3 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.69), one pixel 0.00679 m",
+				"KIT keep below 1: none holds from 1/2 to 0.0312; the nearest, keep 0.7000, cover 1.00: 3 pixel(s) differ at the drawn size at {} seed 314 (worst 0.69)",
 				"REDUCE from rung 0 at {} seed 314: part 'ash' is 14 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 3 more groups)",
-				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
+				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 689.0,
+			"peak_mb": 729.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 73.0
+				"reduce": 73
 			},
-			"search_s": 252.0,
-			"searched": "recheck",
+			"search_s": 174.70000000000002,
+			"searched": "search",
 			"surfaces": 8,
 			"surfaces_ceiling": 8,
 			"verdict": {
-				"code": "21abd2a992541eee",
+				"code": "f4607a34c9c8fdb3",
 				"configurations": 14,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
-				"worst": 0.25
+				"worst": 0.5
 			}
 		}
 	},
 	"source": {
-		"deriver": "4025d324acb45c9d0ed373a3aaa8e5c0d642094849eaa2c5f3abfc7ac8934f35",
-		"generator": "0f7d23243a97de39718582d7ae46552f8b493ea00de1c597f1b763af15f36209"
+		"deriver": "1bdf0b47f70e9224d9d566f1845a92a1d4308ee3cd0517c3cbb9ba17fbe19bb0",
+		"generator": "c255c9074df4b7d3cb1dd2dc93772fb2d794fa8ebc5ea271c7a98b851114ddb1",
+		"outside": [
+			{
+				"commit": "local",
+				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"id": "shape-kit",
+				"kind": "kit"
+			}
+		]
 	}
 }

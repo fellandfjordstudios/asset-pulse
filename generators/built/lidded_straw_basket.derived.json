@@ -1,0 +1,267 @@
+{
+	"checked_at": [
+		{
+			"params": {},
+			"seed": 314
+		},
+		{
+			"params": {
+				"width_m": 0.32
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"width_m": 0.6
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"height_m": 0.22
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"height_m": 0.38
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"lid": 2
+			},
+			"seed": 314
+		},
+		{
+			"params": {},
+			"seed": 315
+		},
+		{
+			"params": {},
+			"seed": 3
+		}
+	],
+	"effort": "full",
+	"id": "built/lidded-straw-basket",
+	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
+	"keyed_on": {
+		"moves": [
+			"probe",
+			"shape",
+			"shape",
+			"structural",
+			"structural",
+			"structural",
+			"seed",
+			"seed"
+		],
+		"old_key_sets": 8,
+		"sampled": 8,
+		"sets": 6
+	},
+	"made_by": {
+		"tool": "tools/derive.sh",
+		"traces": {
+			"1": {
+				"candidates": 21,
+				"trace": "built__lidded-straw-basket#1.trace.jsonl"
+			},
+			"2": {
+				"candidates": 18,
+				"trace": "built__lidded-straw-basket#2.trace.jsonl"
+			}
+		}
+	},
+	"probe": {
+		"params": {},
+		"seed": 314
+	},
+	"replay": {
+		"1": "7a885300cd5b7f2930e883be6f7247a4e7daa6c5ed23ceb149e1ac04036c4f63",
+		"2": "c489c73367c7af2cff4f503b18b6962de272f1ef8e00f47fd4f3f29705992f8b"
+	},
+	"rungs": {
+		"1": {
+			"budget": 18119,
+			"cancel_across": true,
+			"cancel_near": true,
+			"cancel_opposed": true,
+			"candidates": [
+				{
+					"cost": 15642,
+					"holds": false,
+					"judge": "drawn",
+					"picture": 0.0043300000000000005,
+					"px_over": 2,
+					"route": "kit",
+					"value": 1.0
+				},
+				{
+					"cost": 39030,
+					"holds": true,
+					"judge": "drawn",
+					"picture": 0.00479,
+					"px_over": 0,
+					"route": "reduce",
+					"value": 0.719341
+				}
+			],
+			"cap": 0.0013883090217497614,
+			"chain": "group",
+			"chain_beaten": {
+				"chain": "fraction",
+				"cost": 39034,
+				"fraction": 0.7
+			},
+			"chains": {
+				"error": "lost",
+				"group": "kept"
+			},
+			"checked_at": 8,
+			"drawn": {
+				"excess": 0.5,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0,
+				"pixel_m": 0.0012929999999999999
+			},
+			"error": 0.002776618043499523,
+			"every_piece": true,
+			"fraction": 0.719341,
+			"from_rung": 0,
+			"group_caps": {
+				"0:4": 0.002776618043499523,
+				"1:0": 0.002776618043499523,
+				"1:1": 0.002776618043499523
+			},
+			"judged": "c32a7ef25bf2306cb989f9d1af24d591b9650a7ae7920b0291d26863b49af1ac",
+			"measured": {
+				"cost": 39030,
+				"coverage_rel": -0.0009100000000000001,
+				"floor": 0.00479,
+				"part_shift": {
+					"cord": 0.0,
+					"straw": 9e-05,
+					"straw_brown": -0.00027,
+					"straw_dark": 0.00032,
+					"straw_pale": -0.00032
+				},
+				"picture": 0.00479
+			},
+			"measured_of": 1,
+			"not_taken": [
+				"IMPOSTOR: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)",
+				"KIT: none holds at 0.0028 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 2 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.58), one pixel 0.00129 m",
+				"REDUCE from rung 0 at {} seed 314: element 0's part 'straw' is 554 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 5 more groups)",
+				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
+			],
+			"peak_mb": 543.0,
+			"route": "reduce",
+			"routes": {
+				"reduce": 10
+			},
+			"search_s": 359.0,
+			"searched": "search",
+			"surfaces": 5,
+			"surfaces_ceiling": 5,
+			"verdict": {
+				"code": "f4607a34c9c8fdb3",
+				"configurations": 8,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0,
+				"tolerance": 0.5,
+				"unit": "a pixel's coverage",
+				"worst": 0.5
+			}
+		},
+		"2": {
+			"atlas_bytes": 67108864,
+			"atlas_profiles": {
+				"native-desktop": {
+					"budget_mb": 2048.0,
+					"compressed_mb": 16.78,
+					"refused": false,
+					"rgba8_mb": 67.11
+				},
+				"native-mobile": {
+					"budget_mb": 256.0,
+					"compressed_mb": 16.78,
+					"refused": false,
+					"rgba8_mb": 67.11
+				},
+				"web": {
+					"budget_mb": 256.0,
+					"compressed_mb": 16.78,
+					"refused": false,
+					"rgba8_mb": 67.11
+				}
+			},
+			"budget": 4529,
+			"candidates": [
+				{
+					"cost": 2,
+					"holds": false,
+					"judge": "impostor",
+					"picture": -1.0,
+					"px_over": 4,
+					"route": "impostor",
+					"value": 32
+				}
+			],
+			"checked_at": 8,
+			"draw_calls": 1,
+			"drawn": {
+				"excess": 0.42560000000000003,
+				"judge": "drawn",
+				"why": "an impostor is judged at the drawn size, its frames blended"
+			},
+			"error": 0.011106472173998091,
+			"fraction": 1.0,
+			"from_rung": 0,
+			"judged": "a941cf37453ee65b9c747f1cf00787102f2f99c6ecfb16ecc7e0bb80a9ea4775",
+			"measured": {
+				"cost": 2,
+				"coverage_rel": 0.0,
+				"floor": 0.0,
+				"part_shift": {},
+				"picture": -1.0
+			},
+			"measured_of": 1,
+			"not_taken": [
+				"every mesh route: an impostor holds at band 2, and nothing draws cheaper than its one quad"
+			],
+			"peak_mb": 589.0,
+			"route": "impostor",
+			"search_s": 48.900000000000006,
+			"searched": "search",
+			"surfaces": 1,
+			"surfaces_ceiling": 1,
+			"tiles": 32,
+			"verdict": {
+				"code": "f4607a34c9c8fdb3",
+				"configurations": 8,
+				"holds": true,
+				"judge": "impostor",
+				"over": null,
+				"tolerance": 0.5,
+				"unit": "a pixel's coverage",
+				"worst": 0.42560000000000003
+			}
+		}
+	},
+	"source": {
+		"deriver": "1bdf0b47f70e9224d9d566f1845a92a1d4308ee3cd0517c3cbb9ba17fbe19bb0",
+		"generator": "57f866de0c12484aa8fb858e9fe8d9b1ae271131d43c718989e98593a190a5e0",
+		"outside": [
+			{
+				"commit": "local",
+				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"id": "shape-kit",
+				"kind": "kit"
+			}
+		]
+	}
+}

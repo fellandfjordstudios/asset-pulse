@@ -6,7 +6,7 @@
 		},
 		{
 			"params": {
-				"radius_m": 0.03
+				"radius_m": 0.002
 			},
 			"seed": 314
 		},
@@ -147,7 +147,7 @@
 	],
 	"effort": "full",
 	"id": "stone/quarry-block",
-	"judge": "c2ffee0fd14b1c95a4010b15b2bdd20f91720a0841ccd0842dfd6fafcf0fc6e1",
+	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -184,7 +184,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"2": {
-				"candidates": 0,
+				"candidates": 3,
 				"trace": "stone__quarry-block#2.trace.jsonl"
 			}
 		}
@@ -193,10 +193,89 @@
 		"params": {},
 		"seed": 314
 	},
-	"replay": {},
-	"rungs": {},
+	"replay": {
+		"2": "3c8711a3be998ee1b265d80002fdf90ca9337f36b69e645888cbede9df04012e"
+	},
+	"rungs": {
+		"2": {
+			"budget": 4260,
+			"candidates": [
+				{
+					"cost": 954,
+					"holds": true,
+					"judge": "drawn",
+					"picture": 0.009290000000000001,
+					"px_over": 0,
+					"route": "kit",
+					"value": {}
+				}
+			],
+			"checked_at": 25,
+			"drawn": {
+				"excess": 0.25,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0,
+				"pixel_m": 0.0051459999999999995
+			},
+			"error": 0.011853912255659044,
+			"fraction": 1.0,
+			"from_rung": 0,
+			"judged": "289b38c0728f12b13d6b69ff3a8e4892547e013044da2c8cc77cc8d11442d555",
+			"keep": {},
+			"look_past": {
+				"beaten": false,
+				"first": "KIT (its own build at 2 of the band's pixels)",
+				"looked": 0,
+				"order": [
+					"kit",
+					"child",
+					"reduce",
+					"impostor",
+					"merged",
+					"thin"
+				]
+			},
+			"measured": {
+				"cost": 954,
+				"coverage_rel": 0.00561,
+				"floor": 0.00527,
+				"part_shift": {},
+				"picture": 0.009290000000000001
+			},
+			"measured_of": 2,
+			"not_taken": [
+				"KIT (its own build at the rung's pixel) held at 3932, dearer than the 954 taken"
+			],
+			"peak_mb": 575.0,
+			"pixel_scale": 2.0,
+			"route": "kit",
+			"search_s": 62.400000000000006,
+			"searched": "search",
+			"surfaces": 1,
+			"surfaces_ceiling": 1,
+			"verdict": {
+				"code": "f4607a34c9c8fdb3",
+				"configurations": 25,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0,
+				"tolerance": 0.5,
+				"unit": "a pixel's coverage",
+				"worst": 0.25
+			}
+		}
+	},
 	"source": {
-		"deriver": "4025d324acb45c9d0ed373a3aaa8e5c0d642094849eaa2c5f3abfc7ac8934f35",
-		"generator": "2e15f97f0d943ea5d8aee4bfb2fcfb19fb2c8c8878f0da5f9f5aa1b6f652c6a0"
+		"deriver": "1bdf0b47f70e9224d9d566f1845a92a1d4308ee3cd0517c3cbb9ba17fbe19bb0",
+		"generator": "fbde5cfab44fb01c450026cf40746e94892b73b983f70b6a74fdd75e76debaf6",
+		"outside": [
+			{
+				"commit": "local",
+				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"id": "shape-kit",
+				"kind": "kit"
+			}
+		]
 	}
 }

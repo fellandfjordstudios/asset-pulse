@@ -73,7 +73,7 @@
 	],
 	"effort": "full",
 	"id": "built/pierced-vase",
-	"judge": "c2ffee0fd14b1c95a4010b15b2bdd20f91720a0841ccd0842dfd6fafcf0fc6e1",
+	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -97,8 +97,12 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 1,
+				"candidates": 19,
 				"trace": "built__pierced-vase#1.trace.jsonl"
+			},
+			"2": {
+				"candidates": 43,
+				"trace": "built__pierced-vase#2.trace.jsonl"
 			}
 		}
 	},
@@ -107,7 +111,8 @@
 		"seed": 314
 	},
 	"replay": {
-		"1": "03b75c3307e6114e8fb0e159f1313d1ea945f3def5d9cf15a5902d6b7d5f92c0"
+		"1": "1991d6f843ef0be6de23419251f1f7b35e308854ac4efed214b1b1f26a35548e",
+		"2": "c3102985e40d757944a94bb27d9c0df873bc631554b9ee7ea8ca1a291fdfffbb"
 	},
 	"rungs": {
 		"1": {
@@ -117,11 +122,11 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 12650.0,
+					"cost": 25929,
 					"holds": false,
 					"judge": "drawn",
-					"picture": 0.00411,
-					"px_over": 38.0,
+					"picture": 0.0040100000000000005,
+					"px_over": 1,
 					"route": "kit",
 					"value": 1.0
 				},
@@ -129,16 +134,16 @@
 					"cost": 27739,
 					"holds": true,
 					"judge": "drawn",
-					"picture": 0.0039900000000000005,
+					"picture": 0.0040100000000000005,
 					"px_over": 0,
 					"route": "reduce",
 					"value": 0.7
 				}
 			],
 			"chain_beaten": {
-				"cap": 0.00064834031315713,
+				"cap": 0.0006483403131571386,
 				"chain": "error",
-				"cost": 29419.0
+				"cost": 29253
 			},
 			"chains": {
 				"error": "lost"
@@ -155,11 +160,11 @@
 			"every_piece": true,
 			"fraction": 0.7,
 			"from_rung": 0,
-			"judged": "d1c98e2dbae12a7e792123a00a6469d0732261dd401f869f823df6ba2a82acfe",
+			"judged": "a50efb02b6f864299cb49a7ecf0c52d612b80ea9cd7738be41e4f1d8f6868862",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE (every piece) to 0.700",
-				"looked": 0.0,
+				"looked": 0,
 				"order": [
 					"kit",
 					"child",
@@ -174,41 +179,108 @@
 			},
 			"measured": {
 				"cost": 27739,
-				"coverage_rel": -0.0018100000000000002,
-				"floor": 0.0039900000000000005,
+				"coverage_rel": -0.0021200000000000004,
+				"floor": 0.0040100000000000005,
 				"part_shift": {},
-				"picture": 0.0039900000000000005
+				"picture": 0.0040100000000000005
 			},
 			"measured_of": 1,
 			"not_taken": [
-				"KIT: none holds at 0.0026 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 38 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.55), one pixel 0.00130 m",
-				"KIT keep below 1: none holds from 1/2 to 0.0312; the nearest, keep 0.4900, cover 1.00: 333 pixel(s) differ at the drawn size at {} seed 314 (worst 0.73)",
+				"KIT: none holds at 0.0026 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 1 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.58), one pixel 0.00130 m",
+				"KIT keep below 1: none holds from 1/2 to 0.0312; the nearest, keep 0.4900, cover 1.00: 328 pixel(s) differ at the drawn size at {} seed 314 (worst 0.73)",
 				"REDUCE from rung 0 at {} seed 314: part 'body' is 345 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's",
-				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
+				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 480.0,
+			"peak_mb": 528.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 1.0
+				"reduce": 1
 			},
-			"search_s": 286.3,
-			"searched": "recheck",
+			"search_s": 150.1,
+			"searched": "search",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
-				"code": "21abd2a992541eee",
+				"code": "f4607a34c9c8fdb3",
 				"configurations": 12,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.5
 			}
+		},
+		"2": {
+			"budget": 4989,
+			"candidates": [
+				{
+					"cost": 12274,
+					"holds": true,
+					"judge": "drawn",
+					"picture": 0.00417,
+					"px_over": null,
+					"route": "kit",
+					"value": {
+						"bead": 0.03125
+					}
+				}
+			],
+			"checked_at": 12,
+			"drawn": {
+				"excess": 0.375,
+				"gap": 1.873,
+				"judge": "drawn",
+				"pixel_m": 0.005187
+			},
+			"error": 0.010373445010514218,
+			"fraction": 1.0,
+			"from_rung": 0,
+			"judged": "09cbfffc572779e25da1d46ef856c03a6c59c52af73cc3b0b8426cd92b748334",
+			"keep": {
+				"bead": 0.03125
+			},
+			"measured": {
+				"cost": 12274,
+				"coverage_rel": -0.016120000000000002,
+				"floor": 0.0040100000000000005,
+				"part_shift": {},
+				"picture": 0.00417
+			},
+			"measured_of": 2,
+			"not_taken": [
+				"IMPOSTOR: not offered -- rung 2 requires KIT (`required_routes`)",
+				"REDUCE (every piece) to 0.700, carried from rung 1 held at 27739: rung 2 requires KIT (`required_routes`)",
+				"KIT (its own build at 2 of the band's pixels, keeping bead 0.031) held at 12274, the same cost as the route taken, found first"
+			],
+			"peak_mb": 539.0,
+			"route": "kit",
+			"search_s": 133.70000000000002,
+			"searched": "search",
+			"surfaces": 1,
+			"surfaces_ceiling": 1,
+			"verdict": {
+				"code": "f4607a34c9c8fdb3",
+				"configurations": 12,
+				"holds": true,
+				"judge": "drawn",
+				"over": null,
+				"tolerance": 0.5,
+				"unit": "a pixel's coverage",
+				"worst": 0.375
+			}
 		}
 	},
 	"source": {
-		"deriver": "4025d324acb45c9d0ed373a3aaa8e5c0d642094849eaa2c5f3abfc7ac8934f35",
-		"generator": "e0f94970b25489cc5055ec78b34940c05da97f0780f337b9d1518e926d3113b6"
+		"deriver": "1bdf0b47f70e9224d9d566f1845a92a1d4308ee3cd0517c3cbb9ba17fbe19bb0",
+		"generator": "ff34661ed9bb14a68e0f80fac8d0bd11901971b3e66c5ccac4e96bd0f917681c",
+		"outside": [
+			{
+				"commit": "local",
+				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"id": "shape-kit",
+				"kind": "kit"
+			}
+		]
 	}
 }

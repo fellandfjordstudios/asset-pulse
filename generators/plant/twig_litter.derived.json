@@ -69,7 +69,7 @@
 	],
 	"effort": "full",
 	"id": "plant/twig-litter",
-	"judge": "c2ffee0fd14b1c95a4010b15b2bdd20f91720a0841ccd0842dfd6fafcf0fc6e1",
+	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -172,7 +172,7 @@
 				"luminance_sd": 0.0491,
 				"texel_m": 0.002105
 			},
-			"judged": "acaea25ec55a053f9422330365a0e349e729d0df2aa58796c91353f6ed5c2791",
+			"judged": "81fcffee70f8ab549143b29b1935d6ddfd21b685420b84cce888c502edef46fa",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE to its error cap 0.25x the band's (0.999 kept)",
@@ -205,18 +205,18 @@
 				"KIT: none holds at 0.0019 -- the finest tried (1.000) fails at {\"density_per_m2\":300.0} seed 314: the picture changes at the drawn size: 7 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.56), one pixel 0.00211 m",
 				"KIT keep below 1: none holds from 1/2 to 0.0312; the nearest, keep 0.4900, cover 1.43: 28088 pixel(s) differ at the drawn size at {} seed 314 (worst 0.55)"
 			],
-			"peak_mb": 774.0,
+			"peak_mb": 785.0,
 			"route": "reduce",
 			"routes": {
 				"carry": 157.0,
 				"reduce": 86.0
 			},
-			"search_s": 122.10000000000001,
+			"search_s": 23.8,
 			"searched": "recheck",
 			"surfaces": 4,
 			"surfaces_ceiling": 4,
 			"verdict": {
-				"code": "21abd2a992541eee",
+				"code": "f4607a34c9c8fdb3",
 				"configurations": 12,
 				"holds": true,
 				"judge": "drawn",
@@ -287,7 +287,7 @@
 				"luminance_sd": 0.0488,
 				"texel_m": 0.00842
 			},
-			"judged": "6c1259c1b1d6f3b5468270b2a01a6abe5e6e0845780370c9f8c00323f0bced4a",
+			"judged": "f078e1faec7e5d2b0a28feab49bcdc775e430598a9cb10add49aaf3ad83422f4",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE to its error cap 0.0625x the band's (0.999 kept)",
@@ -601,7 +601,12 @@
 				"cost": 3778,
 				"coverage_rel": 0.0,
 				"floor": 0.00536,
-				"part_shift": {},
+				"part_shift": {
+					"bare_wood": 0.0,
+					"birch_twig": 0.0,
+					"pine_twig": 0.0,
+					"stick_bark": 0.0
+				},
 				"picture": 0.005200000000000001
 			},
 			"measured_of": 2,
@@ -613,18 +618,18 @@
 				"KIT at 2 pixels keep below 1: none holds from 1/2 to 0.0312; the nearest, keep 0.2401, cover 2.04: 2527 pixel(s) differ at the drawn size at {} seed 314 (worst 0.58)",
 				"REDUCE to its error cap 0.0625x the band's (0.999 kept), carried from rung 1 held at 3778, the same cost as the route taken, found first"
 			],
-			"peak_mb": 774.0,
+			"peak_mb": 790.0,
 			"route": "reduce",
 			"routes": {
 				"carry": 157.0,
 				"reduce": 86.0
 			},
-			"search_s": 252.5,
+			"search_s": 16.6,
 			"searched": "recheck",
 			"surfaces": 3,
 			"surfaces_ceiling": 1,
 			"verdict": {
-				"code": "21abd2a992541eee",
+				"code": "f4607a34c9c8fdb3",
 				"configurations": 12,
 				"holds": true,
 				"judge": "drawn",
@@ -636,7 +641,15 @@
 		}
 	},
 	"source": {
-		"deriver": "0b821aaae8f22f69eb515a84ea076713cd63616f466f93c8f03a4a371a69c97e",
-		"generator": "7ca85362b6179843df09fe2cec1fbca4b33b06581b1990e6e113062afa720123"
+		"deriver": "1c0ce4e5bd8799c0aff0c2be37acc94a3388d12772ab2aac3e768ef57f8b3b60",
+		"generator": "7ca85362b6179843df09fe2cec1fbca4b33b06581b1990e6e113062afa720123",
+		"outside": [
+			{
+				"commit": "local",
+				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"id": "shape-kit",
+				"kind": "kit"
+			}
+		]
 	}
 }

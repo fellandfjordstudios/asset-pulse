@@ -81,7 +81,7 @@
 	],
 	"effort": "full",
 	"id": "plant/pine-needle-duff",
-	"judge": "c2ffee0fd14b1c95a4010b15b2bdd20f91720a0841ccd0842dfd6fafcf0fc6e1",
+	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -107,7 +107,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 2,
 				"trace": "plant__pine-needle-duff#1.trace.jsonl"
 			}
 		}
@@ -117,7 +117,7 @@
 		"seed": 314
 	},
 	"replay": {
-		"1": "a4b0fde36277858266a7d04b4c5f1c62a4509bbe51bd60fde72d9e785485a449"
+		"1": "60574aa465995717fc414f47cfeedd3ea71c8e77c9ceb7aaf43a76b6c755ba3b"
 	},
 	"rungs": {
 		"1": {
@@ -125,24 +125,13 @@
 			"budget": 14224,
 			"candidates": [
 				{
-					"cost": 18520,
+					"cost": 16515,
 					"holds": false,
 					"judge": "drawn",
-					"picture": 0.13284,
+					"picture": 0.040530000000000004,
 					"px_over": null,
 					"route": "kit",
-					"value": {
-						"debris": 0.11764899999999996
-					}
-				},
-				{
-					"cost": 128.0,
-					"holds": false,
-					"judge": "field",
-					"picture": -1.0,
-					"px_over": 4.0,
-					"route": "substitute",
-					"value": 64.0
+					"value": {}
 				}
 			],
 			"checked_at": 14,
@@ -151,51 +140,48 @@
 			"from_rung": 0,
 			"ground": {
 				"albedo_linear": [
-					0.1914,
-					0.105,
-					0.06720000000000001
+					0.18610000000000002,
+					0.10260000000000001,
+					0.0658
 				],
-				"band": 1.0,
-				"coverage": 1.0,
-				"luminance_sd": 0.1127,
-				"texel_m": 0.001852
+				"band": 1,
+				"coverage": 0.6222,
+				"luminance_sd": 0.1057,
+				"texel_m": 0.00242
 			},
-			"judged": "53b3c384fd5eb0ac76b6f50d8e09cdf5ebefe0909ebdaa92efe06b53ed871b51",
-			"keep": {
-				"debris": 0.11764899999999996
-			},
+			"judged": "0ae22dc87f524744d81279d01a9d9294ad544780f472cbc820db2eb430de8de7",
+			"keep": {},
 			"measured": {
-				"cost": 18520,
-				"coverage_rel": 0.04537,
-				"floor": 0.00561,
+				"cost": 16515,
+				"coverage_rel": -0.03262,
+				"floor": 0.00462,
 				"part_shift": {},
-				"picture": 0.13284
+				"picture": 0.040530000000000004
 			},
 			"measured_of": 1,
 			"miss": {
-				"cost_of_ceiling": 1.3020247469066366,
+				"cost_of_ceiling": 1.1610658042744657,
 				"judge": "drawn",
-				"picture_over": 71.73360000000001,
+				"picture_over": 21.8862,
 				"px_over": null,
 				"route": "kit",
-				"tier": 1
+				"tier": 3
 			},
 			"not_taken": [
-				"SUBSTITUTE (cards): none holds by the field's judge; the last tried, 618 card(s) in 4 sets from 0 picture(s) a set, slabs 1/128 of the extent apart, at {} seed 314: coverage, colour, spread, edges apart { \"coverage\": 0.5189, \"colour\": 7.5456, \"spread\": 0.2377, \"edges\": 0.2129 }, the tolerance { \"coverage\": 0.1, \"colour\": 2.3, \"spread\": 0.1, \"edges\": 0.1 }",
-				"KIT: none holds at 0.0019 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 1046 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 1.00), one pixel 0.00185 m; part 'duff' changes its share of the picture by +0.0497 against 0.0296 allowed (its colour's share of the subject)",
-				"KIT keep below 1: none holds from 1/2 to 0.0312; the nearest, keep 0.2401, cover 1.09: 658 pixel(s) differ at the drawn size at {} seed 314 (worst 0.53)",
+				"SUBSTITUTE: skipped by the prior -- judged 3 times for field subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form field --band 1)",
+				"KIT: skipped by the prior -- judged 3 times for field subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form field --band 1)",
 				"REDUCE from rung 0: nothing to try; the error ladder: nothing to try",
 				"THIN: plant/pine-needle-duff does not declare `reads_density`"
 			],
-			"peak_mb": 587.0,
+			"peak_mb": 831.0,
 			"route": "kit",
-			"search_s": 178.3,
-			"searched": "recheck",
+			"search_s": 151.8,
+			"searched": "search",
 			"surfaces": 5,
 			"surfaces_ceiling": 5,
-			"tolerance": 0.001851851851851852,
+			"tolerance": 0.0018518518518518521,
 			"verdict": {
-				"code": "21abd2a992541eee",
+				"code": "f4607a34c9c8fdb3",
 				"configurations": 14,
 				"holds": false,
 				"judge": "drawn",
@@ -207,7 +193,15 @@
 		}
 	},
 	"source": {
-		"deriver": "0b821aaae8f22f69eb515a84ea076713cd63616f466f93c8f03a4a371a69c97e",
-		"generator": "88d617b2a1d61415b913413e25fa0dea8cd3e62c763dd339ad61e70d3b0f9543"
+		"deriver": "1c0ce4e5bd8799c0aff0c2be37acc94a3388d12772ab2aac3e768ef57f8b3b60",
+		"generator": "59a5b540220e748ca46f90dff41f0bb8aa61c4625efb0615802a51c5f51f0962",
+		"outside": [
+			{
+				"commit": "local",
+				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"id": "shape-kit",
+				"kind": "kit"
+			}
+		]
 	}
 }

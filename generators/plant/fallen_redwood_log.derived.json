@@ -255,7 +255,7 @@
 	],
 	"effort": "full",
 	"id": "plant/fallen-redwood-log",
-	"judge": "c2ffee0fd14b1c95a4010b15b2bdd20f91720a0841ccd0842dfd6fafcf0fc6e1",
+	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -310,7 +310,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 9,
+				"candidates": 15,
 				"trace": "plant__fallen-redwood-log#1.trace.jsonl"
 			}
 		}
@@ -320,7 +320,7 @@
 		"seed": 314
 	},
 	"replay": {
-		"1": "38d5c41116d34a0fca822e8009f249b01dfa13dc0ebaad0f0d48ff7381fe7d3c"
+		"1": "e02337cd96fcc520dcdfd61b8c24856b4664087b1fe15332b6e47dbbccbecec4"
 	},
 	"rungs": {
 		"1": {
@@ -330,21 +330,21 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 19806,
+					"cost": 15906,
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00406,
 					"px_over": 0,
 					"route": "reduce",
-					"value": 0.129243
+					"value": 0.146364
 				}
 			],
 			"cap": 0.0009259259259259259,
 			"chain": "error",
 			"chain_beaten": {
 				"chain": "fraction",
-				"cost": 75088,
-				"fraction": 0.48999999999999994
+				"cost": 76068,
+				"fraction": 0.7
 			},
 			"chains": {
 				"error": "kept"
@@ -355,16 +355,16 @@
 				"holds": true,
 				"judge": "drawn",
 				"over": 0,
-				"pixel_m": 0.019517
+				"pixel_m": 0.019499
 			},
 			"error": 0.0018518518518518517,
 			"every_piece": true,
-			"fraction": 0.129243,
+			"fraction": 0.146364,
 			"from_rung": 0,
-			"judged": "8eff911599e3307f091a6fbf1a92d119a980510701bff108110dc6b75c9b7600",
+			"judged": "42949484e0497dfd043e7e4d88a5643f92de354e1fbeeb7324f07d4aa9a7c400",
 			"look_past": {
 				"beaten": false,
-				"first": "REDUCE (every piece) to its error cap 0.5x the band's (0.129 kept)",
+				"first": "REDUCE (every piece) to its error cap 0.5x the band's (0.146 kept)",
 				"looked": 0,
 				"order": [
 					"kit",
@@ -379,32 +379,32 @@
 				]
 			},
 			"measured": {
-				"cost": 19806,
-				"coverage_rel": -0.00566,
+				"cost": 15906,
+				"coverage_rel": -0.00804,
 				"floor": 0.00406,
 				"part_shift": {
-					"bark": -0.00084,
-					"moss": -0.00031,
-					"wood": 0.00088
+					"bark": -0.0010500000000000002,
+					"moss": -0.0005,
+					"wood": 0.0015700000000000002
 				},
 				"picture": 0.00406
 			},
 			"measured_of": 1,
 			"not_taken": [
-				"REDUCE from rung 0 at {} seed 314: element 0's part 'bark' is 9 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 2 more groups)",
-				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
+				"REDUCE from rung 0 at {} seed 314: element 0's part 'bark' is 24 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 2 more groups)",
+				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 2404.0,
+			"peak_mb": 2167.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 5
 			},
-			"search_s": 7098.5,
+			"search_s": 745.2,
 			"searched": "search",
 			"surfaces": 3,
 			"surfaces_ceiling": 3,
 			"verdict": {
-				"code": "21abd2a992541eee",
+				"code": "f4607a34c9c8fdb3",
 				"configurations": 43,
 				"holds": true,
 				"judge": "drawn",
@@ -416,7 +416,15 @@
 		}
 	},
 	"source": {
-		"deriver": "4025d324acb45c9d0ed373a3aaa8e5c0d642094849eaa2c5f3abfc7ac8934f35",
-		"generator": "d8fa65811e089d5f4aa7ab14c1b14f878cf04a6c2694b5ca0e10d4360f515de7"
+		"deriver": "1bdf0b47f70e9224d9d566f1845a92a1d4308ee3cd0517c3cbb9ba17fbe19bb0",
+		"generator": "b528a9a901aa127a57f54047c162e75e754d023fca0bc47a44245f473140ddb8",
+		"outside": [
+			{
+				"commit": "local",
+				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"id": "shape-kit",
+				"kind": "kit"
+			}
+		]
 	}
 }

@@ -1,0 +1,213 @@
+{
+	"checked_at": [
+		{
+			"params": {},
+			"seed": 314
+		},
+		{
+			"params": {
+				"span_m": 12.0
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"span_m": 30.0
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"rise_m": 0.3
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"rise_m": 2.4
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"width_m": 2.5
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"width_m": 8.0
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"bays_per_half": 4
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"bays_per_half": 10
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"piers": 0
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"pier_height_m": 1.0
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"pier_height_m": 8.0
+			},
+			"seed": 314
+		},
+		{
+			"params": {},
+			"seed": 315
+		},
+		{
+			"params": {},
+			"seed": 3
+		}
+	],
+	"effort": "full",
+	"id": "built/arched-bridge",
+	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
+	"keyed_on": {
+		"moves": [
+			"probe",
+			"structural",
+			"structural",
+			"structural",
+			"structural",
+			"structural",
+			"structural",
+			"structural",
+			"structural",
+			"structural",
+			"structural",
+			"structural",
+			"seed",
+			"seed"
+		],
+		"old_key_sets": 14,
+		"sampled": 14,
+		"sets": 14
+	},
+	"made_by": {
+		"tool": "tools/derive.sh",
+		"traces": {
+			"1": {
+				"candidates": 4,
+				"trace": "built__arched-bridge#1.trace.jsonl"
+			}
+		}
+	},
+	"probe": {
+		"params": {},
+		"seed": 314
+	},
+	"replay": {
+		"1": "6b832ce59c0fb38281cff0c0d5257221c19ab3684de9f7c09d9065cb07944d12"
+	},
+	"rungs": {
+		"1": {
+			"budget": 39117,
+			"candidates": [
+				{
+					"cost": 5534,
+					"holds": false,
+					"judge": "drawn",
+					"picture": 0.00413,
+					"px_over": 9,
+					"route": "kit",
+					"value": 1.0
+				},
+				{
+					"cost": 81040,
+					"holds": true,
+					"judge": "drawn",
+					"picture": 0.0,
+					"px_over": 0,
+					"route": "merged",
+					"value": 1.0
+				}
+			],
+			"checked_at": 14,
+			"drawn": {
+				"excess": 0.0,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0,
+				"pixel_m": 0.043037
+			},
+			"error": 0.001851851851851852,
+			"fraction": 1.0,
+			"from_rung": 0,
+			"judged": "13ecdf0aaa1a45b780ec05ef23a34dd2c1f2d1bfa3568a246815dde8862b6e56",
+			"measured": {
+				"cost": 81040,
+				"coverage_rel": 0.0,
+				"floor": 0.00504,
+				"part_shift": {
+					"black": 0.0,
+					"bronze": 0.0,
+					"gilt": 0.0,
+					"handrail": 0.0,
+					"iron": 0.0,
+					"lacquer": 0.0,
+					"plank": 0.0,
+					"stone": 0.0,
+					"stone_dark": 0.0,
+					"stone_pale": 0.0
+				},
+				"picture": 0.0
+			},
+			"measured_of": 1,
+			"not_taken": [
+				"IMPOSTOR: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)",
+				"KIT: none holds at 0.0019 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 9 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.62), one pixel 0.04304 m",
+				"REDUCE from rung 0: rung 0 places its parts, and a composite is not simplified as their merge (fleet/composite-derivation.md)",
+				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
+			],
+			"peak_mb": 1025.0,
+			"route": "merged",
+			"search_s": 117.80000000000001,
+			"searched": "search",
+			"surfaces": 10,
+			"surfaces_ceiling": 10,
+			"verdict": {
+				"code": "f4607a34c9c8fdb3",
+				"configurations": 14,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0,
+				"tolerance": 0.5,
+				"unit": "a pixel's coverage",
+				"worst": 0.0
+			}
+		}
+	},
+	"source": {
+		"children": "29967534676a9f29cd3ab2a57e22eb9f95e7224191a35356499ac3d4c5aaea3b",
+		"deriver": "1bdf0b47f70e9224d9d566f1845a92a1d4308ee3cd0517c3cbb9ba17fbe19bb0",
+		"generator": "2548deb3ac85a679441623aed411481c1cef938c2119f65737d325dcc3af7820",
+		"outside": [
+			{
+				"commit": "local",
+				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"id": "shape-kit",
+				"kind": "kit"
+			}
+		]
+	}
+}

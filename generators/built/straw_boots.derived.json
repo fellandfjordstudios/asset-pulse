@@ -1,0 +1,193 @@
+{
+	"checked_at": [
+		{
+			"params": {},
+			"seed": 314
+		},
+		{
+			"params": {
+				"length_m": 0.2
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"length_m": 0.32
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"height_m": 0.2
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"height_m": 0.34
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"loose": 0.0
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"loose": 1.0
+			},
+			"seed": 314
+		},
+		{
+			"params": {},
+			"seed": 315
+		},
+		{
+			"params": {},
+			"seed": 3
+		}
+	],
+	"effort": "full",
+	"id": "built/straw-boots",
+	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
+	"keyed_on": {
+		"moves": [
+			"probe",
+			"shape",
+			"shape",
+			"structural",
+			"structural",
+			"structural",
+			"structural",
+			"seed",
+			"seed"
+		],
+		"old_key_sets": 9,
+		"sampled": 9,
+		"sets": 7
+	},
+	"made_by": {
+		"tool": "tools/derive.sh",
+		"traces": {
+			"1": {
+				"candidates": 32,
+				"trace": "built__straw-boots#1.trace.jsonl"
+			}
+		}
+	},
+	"probe": {
+		"params": {},
+		"seed": 314
+	},
+	"replay": {
+		"1": "e986489e7e10f218fb74e214e8519a86b46b8630e4f6920639c93f8728b14533"
+	},
+	"rungs": {
+		"1": {
+			"budget": 7422,
+			"cancel_across": true,
+			"cancel_near": true,
+			"cancel_opposed": true,
+			"candidates": [
+				{
+					"cost": 34286,
+					"holds": false,
+					"judge": "drawn",
+					"picture": 0.00493,
+					"px_over": 18,
+					"route": "kit",
+					"value": 1.0
+				},
+				{
+					"cost": 57680,
+					"holds": true,
+					"judge": "drawn",
+					"picture": 0.00521,
+					"px_over": 0,
+					"route": "reduce",
+					"value": 0.9651299999999999
+				}
+			],
+			"cap": 0.0005296897983309957,
+			"chain": "group",
+			"chains": {
+				"error": "kept",
+				"group": "kept"
+			},
+			"checked_at": 9,
+			"drawn": {
+				"excess": 0.5,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0,
+				"pixel_m": 0.00129
+			},
+			"error": 0.004237518386647965,
+			"every_piece": true,
+			"fraction": 0.9651299999999999,
+			"from_rung": 0,
+			"group_caps": {
+				"0:0": 0.0010593795966619913,
+				"1:0": 0.0010593795966619913,
+				"1:1": 0.0010593795966619913
+			},
+			"judged": "8861d2639a762bb61ac7b42ff6110b6d37f89a9006430b3424bd28014afe8e2b",
+			"measured": {
+				"cost": 57680,
+				"coverage_rel": -0.00044,
+				"floor": 0.00521,
+				"part_shift": {
+					"cloth_dark": -3.0000000000000004e-05,
+					"cloth_mid": 0.0,
+					"cloth_pale": 1e-05,
+					"cord": 0.0,
+					"straw": 8e-05,
+					"straw_dark": 0.00011,
+					"straw_pale": -0.00017
+				},
+				"picture": 0.00521
+			},
+			"measured_of": 1,
+			"not_taken": [
+				"IMPOSTOR: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)",
+				"KIT: none holds at 0.0042 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 18 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.58), one pixel 0.00129 m",
+				"KIT keep below 1: none holds from 1/2 to 0.0312; the nearest, keep 0.7000, cover 1.00: 70 pixel(s) differ at the drawn size at {} seed 314 (worst 0.86)",
+				"REDUCE from rung 0 at {} seed 314: element 0's part 'straw' is 489 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 11 more groups)",
+				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
+			],
+			"peak_mb": 496.0,
+			"route": "reduce",
+			"routes": {
+				"reduce": 14
+			},
+			"search_s": 455.6,
+			"searched": "search",
+			"surfaces": 7,
+			"surfaces_ceiling": 7,
+			"verdict": {
+				"code": "f4607a34c9c8fdb3",
+				"configurations": 9,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0,
+				"tolerance": 0.5,
+				"unit": "a pixel's coverage",
+				"worst": 0.5
+			}
+		}
+	},
+	"source": {
+		"deriver": "1bdf0b47f70e9224d9d566f1845a92a1d4308ee3cd0517c3cbb9ba17fbe19bb0",
+		"generator": "3be7180477118b11752a48b5bcd24111d0e4dfaa40229b62beacf9daffcbe940",
+		"outside": [
+			{
+				"commit": "local",
+				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"id": "shape-kit",
+				"kind": "kit"
+			}
+		]
+	}
+}

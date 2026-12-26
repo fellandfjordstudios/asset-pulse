@@ -69,7 +69,7 @@
 	],
 	"effort": "full",
 	"id": "built/mooring-ring",
-	"judge": "c2ffee0fd14b1c95a4010b15b2bdd20f91720a0841ccd0842dfd6fafcf0fc6e1",
+	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -93,7 +93,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 1,
+				"candidates": 19,
 				"trace": "built__mooring-ring#1.trace.jsonl"
 			}
 		}
@@ -103,59 +103,48 @@
 		"seed": 314
 	},
 	"replay": {
-		"1": "d86f3bcd3666647e547713333ec9da1cb10e963d59dc08bb4d3c023453de7331"
+		"1": "6c2823590277f5472358e2e17ec3c667bd22aa93ec16bcca8a73c1651a7b810a"
 	},
 	"rungs": {
 		"1": {
 			"budget": 4806,
-			"cancel_across": true,
-			"cancel_near": true,
-			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 3812.0,
+					"cost": 1480,
 					"holds": true,
 					"judge": "drawn",
-					"picture": 0.00403,
-					"px_over": null,
+					"picture": 0.004030000000000001,
+					"px_over": 0,
 					"route": "kit",
 					"value": {}
 				},
 				{
-					"cost": 1512,
+					"cost": 1486,
 					"holds": true,
 					"judge": "drawn",
-					"picture": 0.00572,
+					"picture": 0.005600000000000001,
 					"px_over": 0,
 					"route": "reduce",
 					"value": 0.24009999999999992
 				}
 			],
-			"chain_beaten": {
-				"cap": 0.00260064305648844,
-				"chain": "error",
-				"cost": 1790.0
-			},
-			"chains": {
-				"error": "lost"
-			},
 			"checked_at": 12,
 			"drawn": {
-				"excess": 0.4375,
+				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
 				"over": 0,
 				"pixel_m": 0.0013109999999999999
 			},
 			"error": 0.005201286112976888,
-			"every_piece": true,
-			"fraction": 0.24009999999999992,
+			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "28584df163f0f92ecffd77ce38bdcdc95f0c84a76b8c891488529acb5d995388",
+			"judged": "519033175213c58d536fa45cebf1d8884bae151828860976adfc70c2ed9e6b1d",
+			"keep": {},
 			"look_past": {
-				"beaten": true,
+				"beaten": false,
 				"first": "KIT (its own build at the rung's pixel)",
-				"looked": 1.0,
+				"looked": 1,
 				"order": [
 					"kit",
 					"child",
@@ -169,46 +158,50 @@
 				]
 			},
 			"measured": {
-				"cost": 1512,
-				"coverage_rel": -0.0076500000000000005,
+				"cost": 1480,
+				"coverage_rel": -0.006620000000000001,
 				"floor": 0.004030000000000001,
 				"part_shift": {
-					"iron": -0.00419,
-					"setting": 0.0035800000000000003,
-					"wear": 0.00136
+					"iron": -0.0032300000000000002,
+					"setting": -0.00474,
+					"wear": 0.00685
 				},
-				"picture": 0.00572
+				"picture": 0.004030000000000001
 			},
 			"measured_of": 2,
 			"not_taken": [
-				"REDUCE from rung 0 at {\"ring_d_m\":0.1} seed 314: element 1's part 'wear' is 9 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's",
-				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)",
-				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel)) is 1 route(s)",
-				"KIT (its own build at the rung's pixel) held at 3812, dearer than the 1512 taken"
+				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)",
+				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel)) is 1 route(s), and the one looked at did not improve on it",
+				"REDUCE to 0.240 held at 1486, dearer than the 1480 taken"
 			],
-			"peak_mb": 322.0,
-			"route": "reduce",
-			"routes": {
-				"reduce": 4.0
-			},
-			"search_s": 51.0,
-			"searched": "recheck",
+			"peak_mb": 364.0,
+			"route": "kit",
+			"search_s": 88.30000000000001,
+			"searched": "search",
 			"surfaces": 3,
 			"surfaces_ceiling": 3,
 			"verdict": {
-				"code": "21abd2a992541eee",
+				"code": "f4607a34c9c8fdb3",
 				"configurations": 12,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
-				"worst": 0.4375
+				"worst": 0.5
 			}
 		}
 	},
 	"source": {
-		"deriver": "4025d324acb45c9d0ed373a3aaa8e5c0d642094849eaa2c5f3abfc7ac8934f35",
-		"generator": "7bb1a4e2a082361990891c45bd8dbee38348269aaae81ab4381c9b65eb9e45b2"
+		"deriver": "1bdf0b47f70e9224d9d566f1845a92a1d4308ee3cd0517c3cbb9ba17fbe19bb0",
+		"generator": "7bb6cedc84e1b6f998f4c0fcb8c0088be7acca0ca74c798f353cbd099361c783",
+		"outside": [
+			{
+				"commit": "local",
+				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"id": "shape-kit",
+				"kind": "kit"
+			}
+		]
 	}
 }

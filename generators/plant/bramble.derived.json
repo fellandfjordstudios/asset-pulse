@@ -105,7 +105,7 @@
 	],
 	"effort": "full",
 	"id": "plant/bramble",
-	"judge": "c2ffee0fd14b1c95a4010b15b2bdd20f91720a0841ccd0842dfd6fafcf0fc6e1",
+	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -135,7 +135,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 17,
+				"candidates": 30,
 				"trace": "plant__bramble#1.trace.jsonl"
 			}
 		}
@@ -145,7 +145,7 @@
 		"seed": 314
 	},
 	"replay": {
-		"1": "6e58e63d5bc9cb2d67d1ea83592628262b4e13c4b97779554d2b021b927befb7"
+		"1": "7261d3069cc7c843350dd440a6f7e38c6fec24dacf2578a843eba017ab51143e"
 	},
 	"rungs": {
 		"1": {
@@ -155,25 +155,25 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 3758,
+					"cost": 4993,
 					"holds": false,
 					"judge": "drawn",
-					"picture": 0.00941,
+					"picture": 0.00408,
 					"px_over": 1,
 					"route": "kit",
 					"value": 1.0
 				},
 				{
-					"cost": 10202,
+					"cost": 6462,
 					"holds": true,
 					"judge": "drawn",
-					"picture": 0.0048400000000000006,
+					"picture": 0.00542,
 					"px_over": 0,
 					"route": "reduce",
-					"value": 0.745458
+					"value": 0.998253
 				}
 			],
-			"cap": 0.00023148148148148146,
+			"cap": 0.000462962962962963,
 			"chain": "error",
 			"chains": {
 				"error": "kept"
@@ -184,16 +184,16 @@
 				"holds": true,
 				"judge": "drawn",
 				"over": 0,
-				"pixel_m": 0.002437
+				"pixel_m": 0.003735
 			},
-			"error": 0.0018518518518518517,
+			"error": 0.001851851851851852,
 			"every_piece": true,
-			"fraction": 0.745458,
+			"fraction": 0.998253,
 			"from_rung": 0,
-			"judged": "04b82582889b05f3cf4771cc74e82bea5f5be5cd8bb90694bc48cd7dd7369910",
+			"judged": "ff7d7f9c7002779c39dd8e6d829ba3ba6a7a75a067b50e52f1d2a5257a95f733",
 			"look_past": {
 				"beaten": false,
-				"first": "REDUCE (every piece) to its error cap 0.125x the band's (0.745 kept)",
+				"first": "REDUCE (every piece) to its error cap 0.25x the band's (0.998 kept)",
 				"looked": 0,
 				"order": [
 					"kit",
@@ -208,36 +208,36 @@
 				]
 			},
 			"measured": {
-				"cost": 10202,
-				"coverage_rel": -0.0006600000000000001,
-				"floor": 0.004860000000000001,
+				"cost": 6462,
+				"coverage_rel": -0.00133,
+				"floor": 0.00462,
 				"part_shift": {
-					"cane": -0.00039000000000000005,
-					"leaf": 0.00062,
-					"prickle": -0.0006000000000000001
+					"cane": -0.00334,
+					"leaf": 0.00333,
+					"prickle": -9e-05
 				},
-				"picture": 0.0048400000000000006
+				"picture": 0.00542
 			},
 			"measured_of": 1,
 			"not_taken": [
 				"IMPOSTOR: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)",
-				"KIT: none holds at 0.0019 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 1 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.53), one pixel 0.00244 m",
-				"KIT keep below 1: none holds from 1/2 to 0.0312; the nearest, keep 0.0824, cover 3.48: 117440 pixel(s) differ at the drawn size at {} seed 314 (worst 0.56)",
-				"REDUCE from rung 0 at {} seed 314: element 0's part 'prickle' is 40 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 7 more groups)",
-				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
+				"KIT: none holds at 0.0019 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 1 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.67), one pixel 0.00374 m",
+				"KIT keep below 1: none holds from 1/2 to 0.0312; the nearest, keep 0.3430, cover 1.71: 94927 pixel(s) differ at the drawn size at {} seed 314 (worst 0.77)",
+				"REDUCE from rung 0 at {} seed 314: element 0's part 'cane' is 18 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 15 more groups)",
+				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 934.0,
+			"peak_mb": 855.0,
 			"route": "reduce",
 			"routes": {
 				"carry": 8,
 				"reduce": 16
 			},
-			"search_s": 5873.5,
+			"search_s": 140.0,
 			"searched": "search",
 			"surfaces": 3,
 			"surfaces_ceiling": 3,
 			"verdict": {
-				"code": "21abd2a992541eee",
+				"code": "f4607a34c9c8fdb3",
 				"configurations": 18,
 				"holds": true,
 				"judge": "drawn",
@@ -249,7 +249,15 @@
 		}
 	},
 	"source": {
-		"deriver": "4025d324acb45c9d0ed373a3aaa8e5c0d642094849eaa2c5f3abfc7ac8934f35",
-		"generator": "557d3e1ea0925ae72c3e5c0f4f037cac297bd017fc27fd4b35e90d687fb559bf"
+		"deriver": "1bdf0b47f70e9224d9d566f1845a92a1d4308ee3cd0517c3cbb9ba17fbe19bb0",
+		"generator": "97273f095e62230830340dd9c38382c44ea4aa1883a2ee9a44378b70cef1de1c",
+		"outside": [
+			{
+				"commit": "local",
+				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"id": "shape-kit",
+				"kind": "kit"
+			}
+		]
 	}
 }

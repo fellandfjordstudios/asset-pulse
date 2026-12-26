@@ -195,7 +195,7 @@
 	],
 	"effort": "full",
 	"id": "plant/dock-rosette",
-	"judge": "c2ffee0fd14b1c95a4010b15b2bdd20f91720a0841ccd0842dfd6fafcf0fc6e1",
+	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -240,7 +240,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 1,
+				"candidates": 15,
 				"trace": "plant__dock-rosette#1.trace.jsonl"
 			}
 		}
@@ -250,7 +250,7 @@
 		"seed": 314
 	},
 	"replay": {
-		"1": "fd7ffdf69926e8afb5a20ed340a0b9b72ebc02c350d7d15dfeef6c9f4f2ee873"
+		"1": "e9994c3be158e28304f4c76fc2bc3870b11000af6092c2c03732b8654af59568"
 	},
 	"rungs": {
 		"1": {
@@ -260,22 +260,17 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 10588,
+					"cost": 10052,
 					"holds": true,
 					"judge": "drawn",
-					"picture": 0.0125,
+					"picture": 0.0046500000000000005,
 					"px_over": 0,
 					"route": "reduce",
-					"value": 0.662755
+					"value": 0.943135
 				}
 			],
-			"cap": 0.00046296296296296,
+			"cap": 0.000462962962962963,
 			"chain": "error",
-			"chain_beaten": {
-				"chain": "fraction",
-				"cost": 12020.0,
-				"fraction": 0.7
-			},
 			"chains": {
 				"error": "kept"
 			},
@@ -285,17 +280,17 @@
 				"holds": true,
 				"judge": "drawn",
 				"over": 0,
-				"pixel_m": 0.000966
+				"pixel_m": 0.000967
 			},
 			"error": 0.001851851851851852,
 			"every_piece": true,
-			"fraction": 0.662755,
+			"fraction": 0.943135,
 			"from_rung": 0,
-			"judged": "62ce80e6c0465a324a389802d9b135b2eac8d754d268560bbe9ef63197637c94",
+			"judged": "e8cf5fe3c68828c1c25b17bcde5485c03ee91c5708804219ed467a6d51dcbb5d",
 			"look_past": {
 				"beaten": false,
-				"first": "REDUCE (every piece) to its error cap 0.25x the band's (0.663 kept)",
-				"looked": 0.0,
+				"first": "REDUCE (every piece) to its error cap 0.25x the band's (0.943 kept)",
+				"looked": 0,
 				"order": [
 					"kit",
 					"child",
@@ -309,38 +304,38 @@
 				]
 			},
 			"measured": {
-				"cost": 10588,
-				"coverage_rel": -0.0031400000000000004,
-				"floor": 0.0053,
+				"cost": 10052,
+				"coverage_rel": -0.00289,
+				"floor": 0.0051600000000000005,
 				"part_shift": {
-					"leaf": 0.00282,
-					"midrib": -0.00167,
-					"stalk": -0.0022400000000000002
+					"leaf": 0.0024000000000000002,
+					"midrib": -0.00088,
+					"stalk": -0.0015400000000000001
 				},
-				"picture": 0.0125
+				"picture": 0.0046500000000000005
 			},
 			"measured_of": 1,
 			"not_taken": [
-				"IMPOSTOR: skipped by the prior -- judged 28 times for solid subjects at band 1 across 28 record(s), never held (tools/derive-prior.py --form solid --band 1)",
-				"REDUCE from rung 0 at {} seed 314: element 16's part 'stalk' is 11 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 5 more groups)",
-				"THIN: skipped by the prior -- judged 7 times for solid subjects at band 1 across 7 record(s), never held (tools/derive-prior.py --form solid --band 1)"
+				"IMPOSTOR: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)",
+				"REDUCE from rung 0 at {} seed 314: element 16's part 'stalk' is 38 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 5 more groups)",
+				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 1466.0,
+			"peak_mb": 1507.0,
 			"route": "reduce",
 			"routes": {
-				"carry": 16.0,
-				"reduce": 22.0
+				"carry": 16,
+				"reduce": 22
 			},
-			"search_s": 795.5,
-			"searched": "recheck",
+			"search_s": 150.5,
+			"searched": "search",
 			"surfaces": 3,
 			"surfaces_ceiling": 3,
 			"verdict": {
-				"code": "21abd2a992541eee",
+				"code": "f4607a34c9c8fdb3",
 				"configurations": 33,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.5
@@ -348,7 +343,7 @@
 		}
 	},
 	"source": {
-		"deriver": "4025d324acb45c9d0ed373a3aaa8e5c0d642094849eaa2c5f3abfc7ac8934f35",
-		"generator": "104b6371287c6fa1c6cae6701dc1e21a040ceeb5311f44fa6458bf4fb255128d"
+		"deriver": "1bdf0b47f70e9224d9d566f1845a92a1d4308ee3cd0517c3cbb9ba17fbe19bb0",
+		"generator": "60f3c59d43fcf6b532d7c9e42b998c33b4fe67c4bc8a14796c931256ebc40f76"
 	}
 }
