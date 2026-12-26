@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """The renders (run.sh, tools/render_order.py): the real run.sh, on a library of
 stubs whose clock gives every run time for half its subjects, draws every one of
-them in any three runs in a row. In the alphabet's order the second half is never drawn. A sheet that fails leaves the close-up.
+them in any three runs in a row. In the alphabet's order the second half is
+never drawn. A sheet that fails leaves the close-up, and one
+that asks for too much memory fails alone.
 Run: python3 tools/test_render_order.py"""
 import json
 import os
@@ -54,7 +56,7 @@ class RenderOrder(unittest.TestCase):
         shutil.rmtree(self.root / "out", ignore_errors=True)
         env = dict(os.environ, PATH="%s:%s" % (self.root / "bin", os.environ["PATH"]), CLOCK=str(self.root / "clock"),
                    DISPLAY=":0", GITHUB_RUN_NUMBER=str(number), PULSE_BACKLOG="0", PULSE_MEASURE="0", PULSE_BAKE="0",
-                   PULSE_STORE="0", PULSE_RENDER_BUDGET_S="120")
+                   PULSE_STORE="0", PULSE_RENDER_BUDGET_S="120", PULSE_RENDER_MEMORY_KB=getattr(self, "memory", "12582912"))
         r = subprocess.run(["bash", "run.sh"], cwd=self.root, env=env, capture_output=True, text=True, timeout=30)
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
         rows = json.loads(next(self.root.glob("out/*/manifest.json")).read_text())
@@ -68,7 +70,6 @@ class RenderOrder(unittest.TestCase):
         for i in range(3):
             self.assertEqual(sorted(set(sum(runs[i:i + 3], []))), SUBJECTS)
         self.assertEqual(self.drawn(148), runs[0], "one run's number gives one order")
-
 
     def test_a_failed_sheet_does_not_cost_the_picture(self):
         (self.root / "library/tools/rung-sheet.py").write_text("raise SystemExit(1)\n")
@@ -87,6 +88,17 @@ class RenderOrder(unittest.TestCase):
         self.drawn(148)
         rows = json.loads(next(self.root.glob("out/*/manifest.json")).read_text())
         self.assertIn("sheet-and-closeup-failed", [e["status"] for e in rows])
+
+    def test_a_render_that_eats_the_memory_fails_alone(self):
+        (self.root / "library/tools/rung-sheet.py").write_text(
+            "import sys\nif sys.argv[1] == 'built/c':\n    bytearray(6 << 30)\nopen(sys.argv[3], 'w').close()\n")
+        self.memory = "4194304"   # 4 GB; the stub asks for 6
+        seen = {}
+        for number in range(148, 151):
+            self.drawn(number)
+            seen.update({e["id"]: e["status"] for e in json.loads(next(self.root.glob("out/*/manifest.json")).read_text())
+                         if e["status"] != "deferred"})
+        self.assertEqual(seen, dict({sid: "ok" for sid in SUBJECTS}, **{"built/c": "sheet-failed"}))
 
 
 if __name__ == "__main__":

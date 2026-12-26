@@ -7,6 +7,7 @@
 #   ./run.sh --bump          first move the pin to the library's main
 #   ./run.sh --no-render     the scorecard and the row only
 #   PULSE_CAP_S=1800         the per-subject time cap for the renders
+#   PULSE_RENDER_MEMORY_KB=N the memory one render may ask for (12582912, 12 GB)
 #   PULSE_RENDER_BUDGET_S=N  past N s of renders, subjects not in the store are deferred by name
 #   PULSE_BACKLOG=0          skip the derivation backlog (tools/backlog.sh, on by default)
 #   PULSE_MEASURE=0          skip the library's measurement suites (tools/measure.sh, on by default)
@@ -113,6 +114,11 @@ if [ "${PULSE_RENDER:-1}" = "1" ] && [ "${1:-}" != "--no-render" ] && [ "${2:-}"
     echo "$PIN" > library/.godot/pulse-pin
   fi
   CAP="${PULSE_CAP_S:-1800}"
+  # EACH RENDER WITHIN ITS OWN MEMORY: one that asks for more than this fails by
+  # itself. built/arched-bridge's band sheet grows by about 290 MB a second and
+  # took the runner's whole 16 GB, so GitHub stopped the runner and three runs
+  # (2026-12-25) published nothing. A system without the limit (macOS) goes on.
+  within_memory() { ulimit -v "${PULSE_RENDER_MEMORY_KB:-12582912}" 2>/dev/null || true; }
   # THE PER-BAND SHEET (the plan's step 5, the library's plans/049 step 3): each
   # band drawn today beside the rung derived from rung 0, and its numbers as
   # sheet-bands.json for the page. The derived column READS the goal table the
@@ -193,13 +199,13 @@ if [ "${PULSE_RENDER:-1}" = "1" ] && [ "${1:-}" != "--no-render" ] && [ "${2:-}"
       printf '  {"id": "%s", "status": "deferred", "seconds": 0, "images": []}' "$id" >> "$MANIFEST"
       echo "render $id: deferred (past the renders' budget of ${PULSE_RENDER_BUDGET_S}s)"; continue
     fi
-    ( cd library && timeout "$CAP" python3 tools/rung-sheet.py "$id" --out "$dir/sheet.jpg" "${SHEET_ARGS[@]}" ) > "$dir/sheet.log" 2>&1 || status="sheet-failed"
+    ( cd library && within_memory && timeout "$CAP" python3 tools/rung-sheet.py "$id" --out "$dir/sheet.jpg" "${SHEET_ARGS[@]}" ) > "$dir/sheet.log" 2>&1 || status="sheet-failed"
     # The close-up is the public picture and needs nothing of the sheet: a sheet
     # that failed (past its measuring cap, say) does not cost the subject its picture.
     # After a failed sheet it has five minutes, so one heavy subject does not spend
     # the budget the others are drawn from.
     close_cap="$CAP"; [ "$status" = "ok" ] || close_cap="${PULSE_CLOSEUP_AFTER_FAILURE_S:-300}"
-    ( cd library && SHOT_DIR="$dir" timeout "$close_cap" tools/closeup.sh "$id" ) > "$dir/closeup.log" 2>&1 \
+    ( cd library && within_memory && SHOT_DIR="$dir" timeout "$close_cap" tools/closeup.sh "$id" ) > "$dir/closeup.log" 2>&1 \
       || { [ "$status" = "ok" ] && status="closeup-failed" || status="sheet-and-closeup-failed"; }
     secs=$(( $(date +%s) - s )); n=$((n+1)); [ "$status" = "ok" ] || failed=$((failed+1))
     echo "$status" > "$dir/status"

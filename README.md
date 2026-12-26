@@ -55,6 +55,7 @@ goal table and take seconds each. Each subject's renders are capped by the run
 The renders stop at a budget (`PULSE_RENDER_BUDGET_S`); what is left is the next
 run's. Each run starts at a different subject and goes round
 (`tools/render_order.py`), so the same ones are not put off every time.
+One that asks for more than `PULSE_RENDER_MEMORY_KB` (12 GB) fails by itself.
 
 ## Rules
 
