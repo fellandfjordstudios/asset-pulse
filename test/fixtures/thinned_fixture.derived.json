@@ -7,24 +7,30 @@
 		{
 			"params": {},
 			"seed": 315
+		},
+		{
+			"params": {},
+			"seed": 3
 		}
 	],
 	"effort": "full",
 	"id": "fixture/thinned",
+	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
 	"keyed_on": {
 		"moves": [
 			"probe",
+			"seed",
 			"seed"
 		],
-		"old_key_sets": 2,
-		"sampled": 2,
-		"sets": 2
+		"old_key_sets": 3,
+		"sampled": 3,
+		"sets": 3
 	},
 	"made_by": {
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 24,
+				"candidates": 1,
 				"trace": "fixture__thinned#1.trace.jsonl"
 			}
 		}
@@ -40,6 +46,7 @@
 		"1": {
 			"budget": 21336,
 			"cancel_across": true,
+			"cancel_near": true,
 			"cancel_opposed": true,
 			"candidates": [
 				{
@@ -47,15 +54,15 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.03055,
-					"px_over": null,
+					"px_over": 0,
 					"route": "reduce",
-					"value": 0.11764899999999995
+					"value": 0.11764899999999996
 				},
 				{
-					"cost": 972,
+					"cost": 972.0,
 					"holds": true,
 					"judge": "drawn",
-					"picture": 0.14211000000000001,
+					"picture": 0.14211,
 					"px_over": null,
 					"route": "thin",
 					"value": 0.24009999999999992
@@ -64,24 +71,27 @@
 			"chain_beaten": {
 				"cap": 0.01875,
 				"chain": "error",
-				"cost": 2008
+				"cost": 2008.0
 			},
 			"chains": {
 				"error": "lost"
 			},
-			"checked_at": 2,
+			"checked_at": 3,
 			"drawn": {
 				"excess": 0.375,
+				"holds": true,
 				"judge": "drawn",
+				"over": 0,
 				"pixel_m": 0.330322
 			},
 			"error": 0.15,
-			"fraction": 0.11764899999999995,
+			"fraction": 0.11764899999999996,
 			"from_rung": 0,
+			"judged": "b0affa18add01fd3655fc5a5ace8a9a626bb57a220617732da1c1a5b60715692",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE to 0.118",
-				"looked": 1,
+				"looked": 1.0,
 				"order": [
 					"kit",
 					"child",
@@ -93,12 +103,12 @@
 			},
 			"measured": {
 				"cost": 950,
-				"coverage_rel": -0.24542000000000003,
+				"coverage_rel": -0.2489,
 				"floor": 0.00515,
 				"part_shift": {
 					"brown": -0.05113,
 					"green": 0.039970000000000006,
-					"wood": 0.00744
+					"wood": 0.007640000000000001
 				},
 				"picture": 0.03055
 			},
@@ -108,19 +118,29 @@
 				"THIN to 0.343+REDUCE to 0.240 held at 972, dearer than the 950 taken",
 				"THIN to 0.343+REDUCE (every piece) to 0.240 held at 972, dearer than the 950 taken"
 			],
-			"peak_mb": 248.0,
+			"peak_mb": 284.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 101
+				"reduce": 101.0
 			},
-			"search_s": 26.900000000000002,
-			"searched": "search",
+			"search_s": 2.0,
+			"searched": "recheck",
 			"surfaces": 3,
-			"surfaces_ceiling": 3
+			"surfaces_ceiling": 3,
+			"verdict": {
+				"code": "f4607a34c9c8fdb3",
+				"configurations": 3,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0,
+				"tolerance": 0.5,
+				"unit": "a pixel's coverage",
+				"worst": 0.375
+			}
 		}
 	},
 	"source": {
-		"deriver": "48ba9cbd699d78298e124eaddc5b86783c7a1dd09e8133185932241747d91cd8",
+		"deriver": "1bdf0b47f70e9224d9d566f1845a92a1d4308ee3cd0517c3cbb9ba17fbe19bb0",
 		"generator": "7bc4b0908452bb03c4c195275728f7b0669035851b0ed084857e65d1ae93c76c"
 	}
 }

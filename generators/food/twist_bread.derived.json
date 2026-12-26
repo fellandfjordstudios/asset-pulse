@@ -63,7 +63,7 @@
 	],
 	"effort": "full",
 	"id": "food/twist-bread",
-	"judge": "12e4a03e78011e7a49c21163eb5af52d10e5182b55ed512cbb9967640ed61a22",
+	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -86,15 +86,15 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 15,
 				"trace": "food__twist-bread#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 0,
+				"candidates": 5,
 				"trace": "food__twist-bread#2.trace.jsonl"
 			},
 			"3": {
-				"candidates": 0,
+				"candidates": 3,
 				"trace": "food__twist-bread#3.trace.jsonl"
 			}
 		}
@@ -104,9 +104,9 @@
 		"seed": 314
 	},
 	"replay": {
-		"1": "240a1960a7484bc25b4f68f779e740130e98c21863bd5d07d92127e70f9f9b39",
-		"2": "f5ab2eb90d8c5665e77728551686d6d0f57c070a7923f9dfbf0237aad57f75b3",
-		"3": "182b8b26aa8b812b3ad8c5c66ef09d5fcf36b05b1d209eb772b0786dfe835e6b"
+		"1": "0955c9e163ce4d7370fe2d5d149773a4c8c206d0935ee895a5fdfb4ac7c9f6f7",
+		"2": "d1872b3adce7becbbe60944e97764eff1c9e741fbfb1d7e6cf91275143c3833e",
+		"3": "e67fbb3274473bb95c0afe082748bf7fbd26c76d429ab72df98161f7c4aa723f"
 	},
 	"rungs": {
 		"1": {
@@ -116,48 +116,55 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 1572.0,
+					"cost": 1480,
 					"holds": false,
 					"judge": "drawn",
 					"picture": 0.00398,
-					"px_over": 4.0,
+					"px_over": 0,
 					"route": "kit",
 					"value": 1.0
 				},
 				{
-					"cost": 1972,
+					"cost": 1694,
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00398,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
-					"value": 0.48999999999999994
+					"value": 0.691429
 				}
 			],
+			"cap": 0.0009259259259259259,
+			"chain": "group",
 			"chain_beaten": {
-				"cap": 0.00046296296296296,
-				"chain": "error",
-				"cost": 2568.0
+				"chain": "fraction",
+				"cost": 1700,
+				"fraction": 0.48999999999999994
 			},
 			"chains": {
-				"error": "lost"
+				"error": "lost",
+				"group": "kept"
 			},
 			"checked_at": 11,
 			"drawn": {
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.001482
 			},
 			"error": 0.0018518518518518517,
-			"fraction": 0.48999999999999994,
+			"fraction": 0.691429,
 			"from_rung": 0,
-			"judged": "2c020e74013ce48af5f9bb873a4d55b48f0d4b8f46c3642b34147cfbcc180fdc",
+			"group_caps": {
+				"1:0": 0.0018518518518518517,
+				"1:1": 0.0018518518518518517
+			},
+			"judged": "7d29561b79ddc6c953002cdf0c5de46438df1917bc5aef1b7d5c8b9424fb6b1d",
 			"look_past": {
 				"beaten": false,
-				"first": "REDUCE to 0.490",
-				"looked": 0.0,
+				"first": "REDUCE each group to its own cap, 0.5x the band's at the finest (0.691 kept)",
+				"looked": 0,
 				"order": [
 					"kit",
 					"child",
@@ -171,40 +178,40 @@
 				]
 			},
 			"measured": {
-				"cost": 1972,
-				"coverage_rel": 0.00628,
+				"cost": 1694,
+				"coverage_rel": -0.00638,
 				"floor": 0.00398,
 				"part_shift": {
-					"browned_crust": -0.00096,
-					"charred_tip": -0.00026,
-					"green_bark": -0.00067,
-					"pale_dough": -0.00112,
-					"peeled_wood": 0.00286
+					"browned_crust": -0.0026300000000000004,
+					"charred_tip": 0.00017,
+					"green_bark": 0.00027,
+					"pale_dough": -0.0024600000000000004,
+					"peeled_wood": 0.00395
 				},
 				"picture": 0.00398
 			},
 			"measured_of": 1,
 			"not_taken": [
 				"IMPOSTOR: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)",
-				"KIT: none holds at 0.0019 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 4 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.59), one pixel 0.00148 m",
-				"CHILD: span 'food/twist-bread-coil r0 f448dd6d' is 2680 triangles and its child rebuilt is 3260: not a placed copy",
-				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
+				"KIT: none holds at 0.0019 -- the finest tried (1.000) fails at {\"turns_eaten\":6.0} seed 314: part 'green_bark' changes its share of the picture by +0.0348 against 0.0232 allowed (its colour's share of the subject)",
+				"CHILD: span 'food/twist-bread-coil r0 f448dd6d' is 2300 triangles and its child rebuilt is 2768: not a placed copy",
+				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 249.0,
+			"peak_mb": 537.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 5.0
+				"reduce": 5
 			},
-			"search_s": 1.4000000000000001,
-			"searched": "replay",
+			"search_s": 93.80000000000001,
+			"searched": "search",
 			"surfaces": 5,
 			"surfaces_ceiling": 5,
 			"verdict": {
-				"code": "21abd2a992541eee",
+				"code": "f4607a34c9c8fdb3",
 				"configurations": 11,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.5
@@ -212,59 +219,34 @@
 		},
 		"2": {
 			"budget": 9779,
-			"cancel_across": true,
-			"cancel_near": true,
-			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 2.0,
-					"holds": false,
-					"judge": "impostor",
-					"picture": -1.0,
-					"px_over": 27.0,
-					"route": "impostor",
-					"value": 12.0
-				},
-				{
-					"cost": 788.0,
-					"holds": false,
-					"judge": "drawn",
-					"picture": 0.00398,
-					"px_over": 0.0,
-					"route": "kit",
-					"value": 1.0
-				},
-				{
-					"cost": 1930,
+					"cost": 1462,
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00398,
-					"px_over": 0.0,
-					"route": "reduce",
-					"value": 0.978702
+					"px_over": 0,
+					"route": "kit",
+					"value": {}
 				}
 			],
-			"cap": 0.00185185185185185,
-			"chain": "error",
-			"chains": {
-				"error": "kept"
-			},
 			"checked_at": 11,
 			"drawn": {
-				"excess": 0.25,
+				"excess": 0.0,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.005927
 			},
 			"error": 0.007407407407407407,
-			"fraction": 0.978702,
-			"from_rung": 1,
-			"judged": "836db8c2b9f70388a99551cfb9f49b6c60922c2d59ad4d21a31f44b8dfdfc274",
+			"fraction": 1.0,
+			"from_rung": 0,
+			"judged": "8c09ceeb5c6fd8684b8a8829771cb7372b4a12bba01e3cb904defda5a1b2db4d",
+			"keep": {},
 			"look_past": {
 				"beaten": false,
-				"first": "REDUCE to its error cap 0.25x the band's (0.979 kept)",
-				"looked": 0.0,
+				"first": "KIT (its own build at the rung's pixel)",
+				"looked": 0,
 				"order": [
 					"kit",
 					"child",
@@ -272,380 +254,83 @@
 					"impostor",
 					"merged",
 					"thin"
-				],
-				"skipped_by_prior": [
-					"THIN"
 				]
 			},
-			"material_transfer": {
-				"checked_at": 11.0,
-				"checks": [
-					{
-						"holds": true,
-						"mean_after": [
-							0.5705728530883789,
-							0.4167326390743256,
-							0.16329632699489594
-						],
-						"mean_before": [
-							0.5705728530883789,
-							0.4167326390743256,
-							0.16329632699489594
-						],
-						"spatial_rms": 0.0,
-						"variance_after": [
-							0.00933471322059631,
-							0.00661017000675201,
-							0.00039014965295791
-						],
-						"variance_before": [
-							0.00933471322059631,
-							0.00661017000675201,
-							0.00039014965295791
-						]
-					},
-					{
-						"holds": true,
-						"mean_after": [
-							0.5765978693962097,
-							0.4230237007141114,
-							0.16346299648284912
-						],
-						"mean_before": [
-							0.5765978693962097,
-							0.4230237007141114,
-							0.16346299648284912
-						],
-						"spatial_rms": 0.0,
-						"variance_after": [
-							0.00822657346725463,
-							0.0058794617652893,
-							0.00033664889633655
-						],
-						"variance_before": [
-							0.00822657346725463,
-							0.0058794617652893,
-							0.00033664889633655
-						]
-					},
-					{
-						"holds": true,
-						"mean_after": [
-							0.5651697516441345,
-							0.4110541045665741,
-							0.16316983103752136
-						],
-						"mean_before": [
-							0.5651697516441345,
-							0.4110541045665741,
-							0.16316983103752136
-						],
-						"spatial_rms": 0.0,
-						"variance_after": [
-							0.01023334264755249,
-							0.0071839839220047,
-							0.000435471534729
-						],
-						"variance_before": [
-							0.01023334264755249,
-							0.0071839839220047,
-							0.000435471534729
-						]
-					},
-					{
-						"holds": true,
-						"mean_after": [
-							0.5749157071113586,
-							0.42112383246421814,
-							0.16349080204963684
-						],
-						"mean_before": [
-							0.5749157071113586,
-							0.42112383246421814,
-							0.16349080204963684
-						],
-						"spatial_rms": 0.0,
-						"variance_after": [
-							0.00843507051467895,
-							0.00605277717113494,
-							0.00034422799944877
-						],
-						"variance_before": [
-							0.00843507051467895,
-							0.00605277717113494,
-							0.00034422799944877
-						]
-					},
-					{
-						"holds": true,
-						"mean_after": [
-							0.5634662508964539,
-							0.4095167517662048,
-							0.16299696266651154
-						],
-						"mean_before": [
-							0.5634662508964539,
-							0.4095167517662048,
-							0.16299696266651154
-						],
-						"spatial_rms": 0.0,
-						"variance_after": [
-							0.01069796085357666,
-							0.00742660462856292,
-							0.00046314112842082
-						],
-						"variance_before": [
-							0.01069796085357666,
-							0.00742660462856292,
-							0.00046314112842082
-						]
-					},
-					{
-						"holds": true,
-						"mean_after": [
-							0.5708667635917664,
-							0.4170370697975158,
-							0.1633066087961197
-						],
-						"mean_before": [
-							0.5708667635917664,
-							0.4170370697975158,
-							0.1633066087961197
-						],
-						"spatial_rms": 0.0,
-						"variance_after": [
-							0.0092802345752716,
-							0.00657504796981811,
-							0.00038727559149265
-						],
-						"variance_before": [
-							0.0092802345752716,
-							0.00657504796981811,
-							0.00038727559149265
-						]
-					},
-					{
-						"holds": true,
-						"mean_after": [
-							0.557852029800415,
-							0.4036153554916382,
-							0.1628633737564087
-						],
-						"mean_before": [
-							0.557852029800415,
-							0.4036153554916382,
-							0.1628633737564087
-						],
-						"spatial_rms": 0.0,
-						"variance_after": [
-							0.01155471801757812,
-							0.00793914496898651,
-							0.00051051750779151
-						],
-						"variance_before": [
-							0.01155471801757812,
-							0.00793914496898651,
-							0.00051051750779151
-						]
-					},
-					{
-						"holds": true,
-						"mean_after": [
-							0.5754892826080322,
-							0.4218032956123352,
-							0.16346412897109985
-						],
-						"mean_before": [
-							0.5754892826080322,
-							0.4218032956123352,
-							0.16346412897109985
-						],
-						"spatial_rms": 0.0,
-						"variance_after": [
-							0.00839048624038696,
-							0.00600408017635345,
-							0.00034338422119617
-						],
-						"variance_before": [
-							0.00839048624038696,
-							0.00600408017635345,
-							0.00034338422119617
-						]
-					},
-					{
-						"holds": true,
-						"mean_after": [
-							0.502993643283844,
-							0.3470439016819,
-							0.1609945446252823
-						],
-						"mean_before": [
-							0.502993643283844,
-							0.3470439016819,
-							0.1609945446252823
-						],
-						"spatial_rms": 0.0,
-						"variance_after": [
-							0.01741975545883178,
-							0.00972889363765716,
-							0.00102586485445499
-						],
-						"variance_before": [
-							0.01741975545883178,
-							0.00972889363765716,
-							0.00102586485445499
-						]
-					},
-					{
-						"holds": true,
-						"mean_after": [
-							0.5721071362495422,
-							0.41833943128585815,
-							0.1633364111185074
-						],
-						"mean_before": [
-							0.5721071362495422,
-							0.41833943128585815,
-							0.1633364111185074
-						],
-						"spatial_rms": 0.0,
-						"variance_after": [
-							0.00906309485435485,
-							0.0064328908920288,
-							0.00037670880556106
-						],
-						"variance_before": [
-							0.00906309485435485,
-							0.0064328908920288,
-							0.00037670880556106
-						]
-					},
-					{
-						"holds": true,
-						"mean_after": [
-							0.5707482695579529,
-							0.41630369424819946,
-							0.16339386999607086
-						],
-						"mean_before": [
-							0.5707482695579529,
-							0.41630369424819946,
-							0.16339386999607086
-						],
-						"spatial_rms": 0.0,
-						"variance_after": [
-							0.00921967625617981,
-							0.00665712356567382,
-							0.00039706006646156
-						],
-						"variance_before": [
-							0.00921967625617981,
-							0.00665712356567382,
-							0.00039706006646156
-						]
-					}
-				],
-				"holds": true
-			},
-			"materials": "merged",
 			"measured": {
-				"cost": 1930,
-				"coverage_rel": 0.02035,
+				"cost": 1462,
+				"coverage_rel": -0.0071400000000000005,
 				"floor": 0.00398,
 				"part_shift": {},
 				"picture": 0.00398
 			},
 			"measured_of": 1,
 			"not_taken": [
-				"IMPOSTOR at 6x6 frames (atlas 1.8 MB) from rung 0 at 8x its pixel: 468 pixel(s) differ at {} seed 314 (worst 0.89)",
-				"IMPOSTOR at 8x8 frames (atlas 3.2 MB) from rung 0 at 8x its pixel: 370 pixel(s) differ at {} seed 314 (worst 0.81)",
-				"IMPOSTOR at 12x12 frames (atlas 7.2 MB) from rung 0 at 8x its pixel: 40 pixel(s) differ at {} seed 314 (worst 0.60)",
-				"IMPOSTOR at 16x16 frames (atlas 12.8 MB) from rung 0 at 8x its pixel: 106 pixel(s) differ at {} seed 314 (worst 0.61)",
-				"IMPOSTOR at 6x6 frames (atlas 1.8 MB) from rung 0 at 4x its pixel: 447 pixel(s) differ at {} seed 314 (worst 0.88)",
-				"IMPOSTOR at 8x8 frames (atlas 3.2 MB) from rung 0 at 4x its pixel: 357 pixel(s) differ at {} seed 314 (worst 0.81)",
-				"IMPOSTOR at 12x12 frames (atlas 7.2 MB) from rung 0 at 4x its pixel: 27 pixel(s) differ at {} seed 314 (worst 0.69)",
-				"IMPOSTOR at 16x16 frames (atlas 12.8 MB) from rung 0 at 4x its pixel: 97 pixel(s) differ at {} seed 314 (worst 0.61)",
-				"IMPOSTOR at 6x6 frames (atlas 1.8 MB) from rung 0: 425 pixel(s) differ at {} seed 314 (worst 0.88)",
-				"IMPOSTOR at 8x8 frames (atlas 3.2 MB) from rung 0: 335 pixel(s) differ at {} seed 314 (worst 0.81)",
-				"IMPOSTOR at 12x12 frames (atlas 7.2 MB) from rung 0: 29 pixel(s) differ at {} seed 314 (worst 0.69)",
-				"IMPOSTOR at 16x16 frames (atlas 12.8 MB) from rung 0: 86 pixel(s) differ at {} seed 314 (worst 0.61)",
-				"IMPOSTOR at 24x24 frames (atlas 28.9 MB) from rung 0 at 8x its pixel: 56 pixel(s) differ at {} seed 314 (worst 0.70)",
-				"IMPOSTOR at 24x24 frames (atlas 28.9 MB) from rung 0 at 4x its pixel: 61 pixel(s) differ at {} seed 314 (worst 0.63)",
-				"IMPOSTOR at 24x24 frames (atlas 28.9 MB) from rung 0: 54 pixel(s) differ at {} seed 314 (worst 0.63)",
-				"IMPOSTOR at 32x32 frames (atlas 51.4 MB) from rung 0 at 8x its pixel: 31 pixel(s) differ at {} seed 314 (worst 0.78)",
-				"IMPOSTOR at 32x32 frames (atlas 51.4 MB) from rung 0 at 4x its pixel: 36 pixel(s) differ at {} seed 314 (worst 0.52)",
-				"IMPOSTOR at 32x32 frames (atlas 51.4 MB) from rung 0: 37 pixel(s) differ at {} seed 314 (worst 0.52)",
-				"KIT: none holds at 0.0074 -- the finest tried (1.000) fails at {} seed 314: coverage changes -0.0271 against 0.0227 a derivation may change (its error read as a change of size)",
-				"KIT at 2 pixels: none holds at 0.0074 -- the finest tried (1.000) fails at {} seed 314: coverage changes -0.0693 against 0.0450 allowed (a one-pixel shrink all round)",
-				"CHILD: span 'food/twist-bread-coil r0 f448dd6d' is 2680 triangles and its child rebuilt is 3260: not a placed copy",
-				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 2 across 3 record(s), never held (tools/derive-prior.py --form solid --band 2)",
-				"CARRIED from rung 1, REDUCE to 0.490, carried from rung 1: none holds at 0.0074 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 1 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.64), one pixel 0.00593 m"
+				"IMPOSTOR: not offered -- rung 2 requires KIT (`required_routes`)",
+				"KIT at 2 pixels: none holds at 0.0074 -- the finest tried (1.000) fails at {\"turns_eaten\":6.0} seed 314: coverage changes -0.0239 against 0.0227 a derivation may change (its error read as a change of size)",
+				"REDUCE each group to its own cap, 0.125x the band's at the finest (0.691 kept), carried from rung 1 held at 1694: rung 2 requires KIT (`required_routes`)"
 			],
-			"peak_mb": 248.0,
-			"route": "reduce",
-			"routes": {
-				"reduce": 5.0
-			},
-			"search_s": 3.2,
-			"searched": "replay",
+			"peak_mb": 534.0,
+			"route": "kit",
+			"search_s": 20.3,
+			"searched": "search",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
-				"code": "21abd2a992541eee",
+				"code": "f4607a34c9c8fdb3",
 				"configurations": 11,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
-				"worst": 0.25
+				"worst": 0.0
 			}
 		},
 		"3": {
-			"atlas_bytes": 7225344.0,
+			"atlas_bytes": 5308416,
 			"atlas_profiles": {
 				"native-desktop": {
 					"budget_mb": 2048.0,
-					"compressed_mb": 1.81,
+					"compressed_mb": 1.33,
 					"refused": false,
-					"rgba8_mb": 7.23
+					"rgba8_mb": 5.3100000000000005
 				},
 				"native-mobile": {
 					"budget_mb": 256.0,
-					"compressed_mb": 1.81,
+					"compressed_mb": 1.33,
 					"refused": false,
-					"rgba8_mb": 7.23
+					"rgba8_mb": 5.3100000000000005
 				},
 				"web": {
 					"budget_mb": 256.0,
-					"compressed_mb": 1.81,
+					"compressed_mb": 1.33,
 					"refused": false,
-					"rgba8_mb": 7.23
+					"rgba8_mb": 5.3100000000000005
 				}
 			},
 			"budget": 2444,
 			"candidates": [
 				{
 					"cost": 2,
-					"holds": true,
+					"holds": false,
 					"judge": "impostor",
 					"picture": -1.0,
-					"px_over": null,
+					"px_over": 2,
 					"route": "impostor",
-					"value": 12.0
+					"value": 6
 				}
 			],
 			"checked_at": 11,
-			"draw_calls": 1.0,
+			"draw_calls": 1,
 			"drawn": {
-				"excess": 0.34390000000000004,
+				"excess": 0.33080000000000004,
 				"judge": "drawn",
 				"why": "an impostor is judged at the drawn size, its frames blended"
 			},
 			"error": 0.029629629629629627,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "b98771ecc570041ce0d13d1873a632049467d7bd71467ffd8526e839fcfc9f37",
+			"judged": "3de692d8666336d24af11b013a22f6812b877ddc24e2a2c950e498ff412e31ac",
 			"measured": {
 				"cost": 2,
 				"coverage_rel": 0.0,
@@ -657,29 +342,37 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 3, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 247.0,
+			"peak_mb": 534.0,
 			"route": "impostor",
-			"search_s": 0.4,
-			"searched": "replay",
+			"search_s": 1.4000000000000001,
+			"searched": "search",
 			"source_pixel_scale": 32.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
-			"tiles": 12.0,
+			"tiles": 12,
 			"verdict": {
-				"code": "21abd2a992541eee",
+				"code": "f4607a34c9c8fdb3",
 				"configurations": 11,
 				"holds": true,
 				"judge": "impostor",
 				"over": null,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
-				"worst": 0.34390000000000004
+				"worst": 0.33080000000000004
 			}
 		}
 	},
 	"source": {
-		"children": "3331becb741b1ddf2311817b0f7ccf4c3ec3d71913cd8e9ef2fcc11d7596cb83",
-		"deriver": "76e971b5b44d0473b02f2c03a327fc927c9d199eeb8d14abab96cbc7f1370449",
-		"generator": "51c60b3547a49af3493f25282e8a3237c22d5acee652fc9a165d168a544f0cbb"
+		"children": "8568770012a8a6d3f2e8dd4b182cebc907355dd65e28c3027e1dbca962d2eac4",
+		"deriver": "1bdf0b47f70e9224d9d566f1845a92a1d4308ee3cd0517c3cbb9ba17fbe19bb0",
+		"generator": "a090618b8931aec0f8be958fbdba768f3f81f5af09c35f5f0b6a3aab34f13d5c",
+		"outside": [
+			{
+				"commit": "local",
+				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"id": "shape-kit",
+				"kind": "kit"
+			}
+		]
 	}
 }

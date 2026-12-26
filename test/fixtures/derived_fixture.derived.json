@@ -13,6 +13,7 @@
 	],
 	"effort": "full",
 	"id": "fixture/derived",
+	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -26,7 +27,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 8,
+				"candidates": 1,
 				"trace": "fixture__derived#1.trace.jsonl"
 			}
 		}
@@ -42,6 +43,7 @@
 		"1": {
 			"budget": 21336,
 			"cancel_across": true,
+			"cancel_near": true,
 			"cancel_opposed": true,
 			"candidates": [
 				{
@@ -49,7 +51,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.007970000000000001,
-					"px_over": null,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.3429999999999999
 				}
@@ -57,7 +59,7 @@
 			"chain_beaten": {
 				"cap": 0.0075,
 				"chain": "error",
-				"cost": 544
+				"cost": 544.0
 			},
 			"chains": {
 				"error": "lost"
@@ -65,16 +67,19 @@
 			"checked_at": 2,
 			"drawn": {
 				"excess": 0.0,
+				"holds": true,
 				"judge": "drawn",
+				"over": 0,
 				"pixel_m": 0.06
 			},
 			"error": 0.03,
 			"fraction": 0.3429999999999999,
 			"from_rung": 0,
+			"judged": "58fc1eee24366b917a348382824d07c02d16bc2ee98f2da56fcd27113892781d",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE to 0.343",
-				"looked": 0,
+				"looked": 0.0,
 				"order": [
 					"kit",
 					"child",
@@ -95,19 +100,29 @@
 				"picture": 0.007970000000000001
 			},
 			"measured_of": 1,
-			"peak_mb": 237.0,
+			"peak_mb": 279.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 2
+				"reduce": 2.0
 			},
-			"search_s": 8.1,
-			"searched": "search",
+			"search_s": 1.2000000000000002,
+			"searched": "recheck",
 			"surfaces": 2,
-			"surfaces_ceiling": 2
+			"surfaces_ceiling": 2,
+			"verdict": {
+				"code": "f4607a34c9c8fdb3",
+				"configurations": 2,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0,
+				"tolerance": 0.5,
+				"unit": "a pixel's coverage",
+				"worst": 0.0
+			}
 		}
 	},
 	"source": {
-		"deriver": "48ba9cbd699d78298e124eaddc5b86783c7a1dd09e8133185932241747d91cd8",
+		"deriver": "1bdf0b47f70e9224d9d566f1845a92a1d4308ee3cd0517c3cbb9ba17fbe19bb0",
 		"generator": "d36fd39cec1b3e02b746094b8976e9ed4faacfb7ea2c435d6da3b5857f837012"
 	}
 }

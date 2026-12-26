@@ -100,15 +100,15 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 28,
+				"candidates": 0,
 				"trace": "plant__meadow-turf#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 1,
+				"candidates": 0,
 				"trace": "plant__meadow-turf#2.trace.jsonl"
 			},
 			"3": {
-				"candidates": 11,
+				"candidates": 0,
 				"trace": "plant__meadow-turf#3.trace.jsonl"
 			}
 		}
@@ -136,13 +136,13 @@
 					"value": 1.0
 				},
 				{
-					"cost": 126,
+					"cost": 126.0,
 					"holds": false,
 					"judge": "field",
 					"picture": -1.0,
-					"px_over": 3,
+					"px_over": 3.0,
 					"route": "substitute",
-					"value": 63
+					"value": 63.0
 				}
 			],
 			"checked_at": 13,
@@ -153,9 +153,9 @@
 				"albedo_linear": [
 					0.0978,
 					0.113,
-					0.020800000000000003
+					0.0208
 				],
-				"band": 1,
+				"band": 1.0,
 				"coverage": 0.1769,
 				"luminance_sd": 0.0393,
 				"texel_m": 0.001878
@@ -174,10 +174,10 @@
 				"REDUCE from rung 0: nothing to try; the error ladder: nothing to try",
 				"THIN: plant/meadow-turf does not declare `reads_density`"
 			],
-			"peak_mb": 2629.0,
+			"peak_mb": 281.0,
 			"route": "rung0",
-			"search_s": 1573.8000000000002,
-			"searched": "search",
+			"search_s": 0.4,
+			"searched": "replay",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"tolerance": 0.0018518518518518517,
@@ -186,7 +186,7 @@
 				"configurations": 13,
 				"holds": true,
 				"judge": "source",
-				"over": 0,
+				"over": 0.0,
 				"tolerance": 0.0,
 				"unit": "the source served",
 				"worst": 0.0
@@ -213,9 +213,9 @@
 				"albedo_linear": [
 					0.0978,
 					0.113,
-					0.020800000000000003
+					0.0208
 				],
-				"band": 2,
+				"band": 2.0,
 				"coverage": 0.17420000000000002,
 				"luminance_sd": 0.0391,
 				"texel_m": 0.007512
@@ -234,10 +234,10 @@
 				"REDUCE from rung 0: nothing to try; the error ladder: nothing to try",
 				"THIN: plant/meadow-turf does not declare `reads_density`"
 			],
-			"peak_mb": 322.0,
+			"peak_mb": 278.0,
 			"route": "rung0",
-			"search_s": 0.8,
-			"searched": "search",
+			"search_s": 0.30000000000000004,
+			"searched": "replay",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"tolerance": 0.007407407407407407,
@@ -246,14 +246,14 @@
 				"configurations": 13,
 				"holds": true,
 				"judge": "source",
-				"over": 0,
+				"over": 0.0,
 				"tolerance": 0.0,
 				"unit": "the source served",
 				"worst": 0.0
 			}
 		},
 		"3": {
-			"atlas_bytes": 2359296,
+			"atlas_bytes": 2359296.0,
 			"atlas_profiles": {
 				"native-desktop": {
 					"budget_mb": 2048.0,
@@ -278,16 +278,16 @@
 			"candidates": [
 				{
 					"cost": 2,
-					"holds": false,
+					"holds": true,
 					"judge": "impostor",
 					"picture": -1.0,
-					"px_over": 2,
+					"px_over": null,
 					"route": "impostor",
-					"value": 6
+					"value": 12.0
 				}
 			],
 			"checked_at": 13,
-			"draw_calls": 1,
+			"draw_calls": 1.0,
 			"drawn": {
 				"excess": 0.4375,
 				"judge": "drawn",
@@ -300,12 +300,12 @@
 				"albedo_linear": [
 					0.0978,
 					0.113,
-					0.020800000000000003
+					0.0208
 				],
-				"band": 3,
+				"band": 3.0,
 				"coverage": 0.1756,
 				"luminance_sd": 0.0392,
-				"texel_m": 0.030046999999999997
+				"texel_m": 0.03004699999999999
 			},
 			"judged": "e9103b2a31be38aef10fe2ac7f4e1e0d4c72abf34777b955c814e9aa0c35a3fe",
 			"measured": {
@@ -319,13 +319,13 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 3, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 322.0,
+			"peak_mb": 278.0,
 			"route": "impostor",
-			"search_s": 3.0,
-			"searched": "search",
+			"search_s": 0.2,
+			"searched": "replay",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
-			"tiles": 12,
+			"tiles": 12.0,
 			"verdict": {
 				"code": "f4607a34c9c8fdb3",
 				"configurations": 13,

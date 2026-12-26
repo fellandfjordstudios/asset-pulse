@@ -234,6 +234,18 @@
 		},
 		{
 			"params": {
+				"leaf_cover": 0.05
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"leaf_cover": 1.5
+			},
+			"seed": 314
+		},
+		{
+			"params": {
 				"leaf_size_spread": 0.0
 			},
 			"seed": 314
@@ -255,7 +267,7 @@
 	],
 	"effort": "full",
 	"id": "plant/birch-clump",
-	"judge": "12e4a03e78011e7a49c21163eb5af52d10e5182b55ed512cbb9967640ed61a22",
+	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -299,18 +311,20 @@
 			"structural",
 			"structural",
 			"structural",
+			"structural",
+			"structural",
 			"seed",
 			"seed"
 		],
-		"old_key_sets": 43,
-		"sampled": 43,
-		"sets": 43
+		"old_key_sets": 45,
+		"sampled": 45,
+		"sets": 45
 	},
 	"made_by": {
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 30,
 				"trace": "plant__birch-clump#1.trace.jsonl"
 			}
 		}
@@ -320,7 +334,7 @@
 		"seed": 314
 	},
 	"replay": {
-		"1": "73f5ee4de0bf89a6d20a3ee1f1b84985d8360f57cafd377049f21ae477cc346b"
+		"1": "f5eb067af2a6c993a44d34601fe11dc938842788475f596fb5cc8feb13e75ee8"
 	},
 	"rungs": {
 		"1": {
@@ -330,118 +344,138 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 2.0,
+					"cost": 2,
 					"holds": false,
 					"judge": "impostor",
 					"picture": -1.0,
-					"px_over": 36256.0,
+					"px_over": 39205,
 					"route": "impostor",
-					"value": 32.0
+					"value": 32
 				},
 				{
-					"cost": 20896,
-					"holds": true,
-					"judge": "drawn",
-					"picture": 0.00523,
-					"px_over": 0.0,
-					"route": "reduce",
-					"value": 0.837967
-				},
-				{
-					"cost": 15728.0,
+					"cost": 15992,
 					"holds": false,
 					"judge": "drawn",
-					"picture": 0.01307,
-					"px_over": 455.0,
+					"picture": 0.00398,
+					"px_over": 1,
+					"route": "kit",
+					"value": 1.0
+				},
+				{
+					"cost": 16334,
+					"holds": true,
+					"judge": "drawn",
+					"picture": 0.00453,
+					"px_over": 0,
+					"route": "reduce",
+					"value": 0.9485439999999999
+				},
+				{
+					"cost": 11744,
+					"holds": false,
+					"judge": "drawn",
+					"picture": 0.01617,
+					"px_over": 11805,
 					"route": "thin",
 					"value": 0.7
 				}
 			],
-			"cap": 0.00011574074074074,
+			"cap": 0.0004629629629629629,
 			"chain": "error",
-			"chain_beaten": {
-				"chain": "fraction",
-				"cost": 21612.0,
-				"fraction": 0.7
-			},
 			"chains": {
 				"error": "kept"
 			},
-			"checked_at": 43,
+			"checked_at": 45,
 			"drawn": {
-				"excess": 0.25,
+				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
-				"pixel_m": 0.005582999999999999
+				"over": 0,
+				"pixel_m": 0.0054989999999999995
 			},
 			"error": 0.0018518518518518517,
 			"every_piece": true,
-			"fraction": 0.837967,
+			"fraction": 0.9485439999999999,
 			"from_rung": 0,
-			"judged": "e22b0eff8909d9cfe585c389415530970ea958ff704dad5f300cb8680be1bbdd",
+			"judged": "752c05fed8ad76035c0b52896c7d01fc6eaac41969ac04d40fe397ee8b5ad82c",
 			"look_past": {
 				"beaten": false,
-				"first": "REDUCE (every piece) to its error cap 0.0625x the band's (0.838 kept)",
-				"looked": 1.0,
+				"first": "REDUCE (every piece) to its error cap 0.25x the band's (0.949 kept)",
+				"looked": 1,
 				"order": [
 					"kit",
 					"child",
-					"impostor",
 					"reduce",
 					"thin",
+					"impostor",
 					"merged"
 				]
 			},
 			"measured": {
-				"cost": 20896,
-				"coverage_rel": -0.00545,
-				"floor": 0.00446,
+				"cost": 16334,
+				"coverage_rel": -0.0016400000000000002,
+				"floor": 0.00453,
 				"part_shift": {
-					"bark": -0.0054,
-					"leaf": 0.0054
+					"bark": -0.01051,
+					"leaf": 0.01051
 				},
-				"picture": 0.00523
+				"picture": 0.00453
 			},
 			"measured_of": 1,
 			"not_taken": [
-				"IMPOSTOR at 6x6 frames (atlas 2.4 MB) from rung 0: 63977 pixel(s) differ at {} seed 314 (worst 0.87)",
-				"IMPOSTOR at 8x8 frames (atlas 4.2 MB) from rung 0: 61381 pixel(s) differ at {} seed 314 (worst 0.88)",
-				"IMPOSTOR at 12x12 frames (atlas 9.4 MB) from rung 0: 56592 pixel(s) differ at {} seed 314 (worst 0.90)",
-				"IMPOSTOR at 16x16 frames (atlas 16.8 MB) from rung 0: 50732 pixel(s) differ at {} seed 314 (worst 0.86)",
-				"IMPOSTOR at 24x24 frames (atlas 37.7 MB) from rung 0: 42832 pixel(s) differ at {} seed 314 (worst 0.83)",
-				"IMPOSTOR at 32x32 frames (atlas 67.1 MB) from rung 0: 36256 pixel(s) differ at {} seed 314 (worst 0.83)",
-				"CROWN: (c) a crown with no clusters: 9 of 9 placed foliage elements carry no cluster -- a commission defect of plant/birch-clump, not a rung to hand-build (decisions/D-derive-3)",
+				"IMPOSTOR at 6x6 frames (atlas 2.4 MB) from rung 0 at 2x its pixel: 69744 pixel(s) differ at {} seed 314 (worst 0.92)",
+				"IMPOSTOR at 8x8 frames (atlas 4.2 MB) from rung 0 at 2x its pixel: 68257 pixel(s) differ at {} seed 314 (worst 0.89)",
+				"IMPOSTOR at 12x12 frames (atlas 9.4 MB) from rung 0 at 2x its pixel: 58175 pixel(s) differ at {} seed 314 (worst 0.79)",
+				"IMPOSTOR at 16x16 frames (atlas 16.8 MB) from rung 0 at 2x its pixel: 50552 pixel(s) differ at {} seed 314 (worst 0.80)",
+				"IMPOSTOR at 6x6 frames (atlas 2.4 MB) from rung 0: 69567 pixel(s) differ at {} seed 314 (worst 0.92)",
+				"IMPOSTOR at 8x8 frames (atlas 4.2 MB) from rung 0: 68279 pixel(s) differ at {} seed 314 (worst 0.89)",
+				"IMPOSTOR at 12x12 frames (atlas 9.4 MB) from rung 0: 57958 pixel(s) differ at {} seed 314 (worst 0.79)",
+				"IMPOSTOR at 16x16 frames (atlas 16.8 MB) from rung 0: 50606 pixel(s) differ at {} seed 314 (worst 0.80)",
+				"IMPOSTOR at 24x24 frames (atlas 37.7 MB) from rung 0 at 2x its pixel: 42866 pixel(s) differ at {} seed 314 (worst 0.75)",
+				"IMPOSTOR at 24x24 frames (atlas 37.7 MB) from rung 0: 42844 pixel(s) differ at {} seed 314 (worst 0.75)",
+				"IMPOSTOR at 32x32 frames (atlas 67.1 MB) from rung 0 at 2x its pixel: 39247 pixel(s) differ at {} seed 314 (worst 0.76)",
+				"IMPOSTOR at 32x32 frames (atlas 67.1 MB) from rung 0: 39205 pixel(s) differ at {} seed 314 (worst 0.76)",
 				"CROWN: (d) foliage not told from wood: 9 placed element(s) hold both foliage and wood -- a commission defect of plant/birch-clump, not a rung to hand-build (decisions/D-derive-3)",
+				"CROWN: the spec declares form.kind crown, and the hero hands over no crown (d missing) -- a claim the build refuses, a commission defect of plant/birch-clump",
+				"KIT: none holds at 0.0019 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 1 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.62), one pixel 0.00550 m",
+				"KIT keep below 1: none holds from 1/2 to 0.0312; the nearest, keep 0.2401, cover 1.56: 71481 pixel(s) differ at the drawn size at {} seed 314 (worst 0.55)",
 				"REDUCE from rung 0 at {} seed 314: element 0's part 'bark' is 13 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 8 more groups)",
-				"THIN: none holds at 0.0019 -- the finest tried (0.700) fails at {} seed 314: the picture changes at the drawn size: 455 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.91), one pixel 0.00558 m",
-				"MERGED: not searched -- the look past the first that held (REDUCE (every piece) to its error cap 0.0625x the band's (0.838 kept)) is 1 route(s), and the one looked at did not improve on it"
+				"THIN: none holds at 0.0019 -- the finest tried (0.700) fails at {} seed 314: the picture changes at the drawn size: 11805 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 1.00), one pixel 0.00550 m; coverage changes +0.0319 against 0.0232 allowed (a one-pixel shrink all round)",
+				"MERGED: not searched -- the look past the first that held (REDUCE (every piece) to its error cap 0.25x the band's (0.949 kept)) is 1 route(s), and the one looked at did not improve on it"
 			],
-			"peak_mb": 378.0,
+			"peak_mb": 1735.0,
 			"route": "reduce",
 			"routes": {
-				"carry": 9.0,
-				"reduce": 9.0
+				"carry": 9,
+				"reduce": 9
 			},
-			"search_s": 36.5,
-			"searched": "replay",
+			"search_s": 604.0,
+			"searched": "search",
 			"surfaces": 2,
 			"surfaces_ceiling": 2,
 			"verdict": {
-				"code": "21abd2a992541eee",
-				"configurations": 43,
+				"code": "f4607a34c9c8fdb3",
+				"configurations": 45,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
-				"worst": 0.25
+				"worst": 0.5
 			}
 		}
 	},
 	"source": {
-		"children": "a5a304d14a08f6c7273904771d0a8dcd6d369c58ba9ed231721d4fa210080a08",
-		"deriver": "50d80b9d56e17d4e31cf04e7f7c3cc96d35e1981fa00008c043ee8af40e9cb7f",
-		"generator": "e3a74cde783c0bf18675e69feaf54f37812d56e6bf46a560726b62d951810ce5"
+		"children": "4ef80061a1f373b1cf367a0988e11afb8ab64e09c99cb79912d435295ab1f839",
+		"deriver": "ec31774d218b7d1e650b48b06833f5185ca7a314ca82090e0eabacaf987088dd",
+		"generator": "05cdf1d89ffebadcb9c0869de644e46c662f798f7b9ca534d913fdeb1c23fd94",
+		"outside": [
+			{
+				"commit": "local",
+				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"id": "shape-kit",
+				"kind": "kit"
+			}
+		]
 	}
 }

@@ -44,7 +44,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 10,
+				"candidates": 0,
 				"trace": "built__eave-lamp#1.trace.jsonl"
 			},
 			"2": {
@@ -52,7 +52,7 @@
 				"trace": "built__eave-lamp#2.trace.jsonl"
 			},
 			"3": {
-				"candidates": 1,
+				"candidates": 0,
 				"trace": "built__eave-lamp#3.trace.jsonl"
 			}
 		}
@@ -74,11 +74,11 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 4693,
+					"cost": 4693.0,
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00547,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "kit",
 					"value": {}
 				},
@@ -87,16 +87,16 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00547,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "reduce",
 					"value": 0.085856
 				}
 			],
-			"cap": 0.010373445010514218,
+			"cap": 0.01037344501051421,
 			"chain": "error",
 			"chain_beaten": {
 				"chain": "fraction",
-				"cost": 1567,
+				"cost": 1567.0,
 				"fraction": 0.16806999999999994
 			},
 			"chains": {
@@ -107,7 +107,7 @@
 				"excess": 0.0,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"pixel_m": 0.001297
 			},
 			"error": 0.005186722505257109,
@@ -118,7 +118,7 @@
 			"look_past": {
 				"beaten": true,
 				"first": "KIT (its own build at the rung's pixel)",
-				"looked": 1,
+				"looked": 1.0,
 				"order": [
 					"kit",
 					"child",
@@ -133,20 +133,20 @@
 			},
 			"measured": {
 				"cost": 1557,
-				"coverage_rel": -0.0024500000000000004,
+				"coverage_rel": -0.00245,
 				"floor": 0.00547,
 				"part_shift": {
 					"collar": 0.00474,
 					"end_lower_x": 0.00058,
 					"end_lower_z": 0.0008,
 					"end_upper_x": 0.00059,
-					"end_upper_z": 0.0008100000000000001,
+					"end_upper_z": 0.00081,
 					"pane": 0.0117,
 					"post": 0.00201,
-					"rail_x": 0.011750000000000002,
-					"rail_z": 0.007500000000000001,
-					"wire": -0.041690000000000005,
-					"worn_edge": 0.0009000000000000001
+					"rail_x": 0.01175,
+					"rail_z": 0.0075,
+					"wire": -0.04169,
+					"worn_edge": 0.0009
 				},
 				"picture": 0.00547
 			},
@@ -157,13 +157,13 @@
 				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel)) is 1 route(s)",
 				"KIT (its own build at the rung's pixel) held at 4693, dearer than the 1557 taken"
 			],
-			"peak_mb": 350.0,
+			"peak_mb": 312.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 11
+				"reduce": 11.0
 			},
-			"search_s": 51.7,
-			"searched": "search",
+			"search_s": 3.4000000000000004,
+			"searched": "replay",
 			"surfaces": 10,
 			"surfaces_ceiling": 11,
 			"verdict": {
@@ -171,7 +171,7 @@
 				"configurations": 5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.0
@@ -234,9 +234,6 @@
 					"impostor",
 					"merged",
 					"thin"
-				],
-				"skipped_by_prior": [
-					"THIN"
 				]
 			},
 			"material_transfer": {
@@ -389,17 +386,16 @@
 			"not_taken": [
 				"REDUCE from rung 1, the derived band above at {} seed 314: element 0's part 'rail_x' is 77 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 6 more groups)",
 				"REDUCE from rung 0 at {} seed 314: element 0's part 'rail_x' is 77 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 7 more groups)",
-				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 2 across 3 record(s), never held (tools/derive-prior.py --form solid --band 2)",
 				"KIT (its own build at the rung's pixel) held at 2929, dearer than the 1545 taken",
 				"KIT (its own build at 2 of the band's pixels) held at 2285, dearer than the 1545 taken",
 				"REDUCE (every piece) to its error cap 0.5x the band's (0.086 kept), carried from rung 1 held at 1557, dearer than the 1545 taken"
 			],
-			"peak_mb": 350.0,
+			"peak_mb": 316.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 10
 			},
-			"search_s": 36.300000000000004,
+			"search_s": 34.9,
 			"searched": "search",
 			"surfaces": 3,
 			"surfaces_ceiling": 1,
@@ -415,7 +411,7 @@
 			}
 		},
 		"3": {
-			"atlas_bytes": 1806336,
+			"atlas_bytes": 1806336.0,
 			"atlas_profiles": {
 				"native-desktop": {
 					"budget_mb": 2048.0,
@@ -445,11 +441,11 @@
 					"picture": -1.0,
 					"px_over": null,
 					"route": "impostor",
-					"value": 6
+					"value": 6.0
 				}
 			],
 			"checked_at": 5,
-			"draw_calls": 1,
+			"draw_calls": 1.0,
 			"drawn": {
 				"excess": 0.3442,
 				"judge": "drawn",
@@ -470,14 +466,14 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 3, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 350.0,
+			"peak_mb": 316.0,
 			"route": "impostor",
-			"search_s": 1.9000000000000001,
-			"searched": "search",
+			"search_s": 1.7000000000000002,
+			"searched": "replay",
 			"source_pixel_scale": 32.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
-			"tiles": 6,
+			"tiles": 6.0,
 			"verdict": {
 				"code": "f4607a34c9c8fdb3",
 				"configurations": 5,

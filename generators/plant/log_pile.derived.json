@@ -117,7 +117,7 @@
 	],
 	"effort": "full",
 	"id": "plant/log-pile",
-	"judge": "c2ffee0fd14b1c95a4010b15b2bdd20f91720a0841ccd0842dfd6fafcf0fc6e1",
+	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -149,7 +149,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 11,
+				"candidates": 1,
 				"trace": "plant__log-pile#1.trace.jsonl"
 			}
 		}
@@ -159,7 +159,7 @@
 		"seed": 314
 	},
 	"replay": {
-		"1": "8e165c67e73be41f04b0693a203275a72278b0ec13af6735b6dd2cba563b6180"
+		"1": "23e0729ba80fb5da67a3aaef5dd32aefc47fbc63dec9e2dbc5ab8f5fd87386d3"
 	},
 	"rungs": {
 		"1": {
@@ -169,16 +169,16 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 4950,
+					"cost": 4950.0,
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00459,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "child",
 					"value": 1.0
 				},
 				{
-					"cost": 4696,
+					"cost": 4680,
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00459,
@@ -187,11 +187,11 @@
 					"value": 0.053999
 				}
 			],
-			"cap": 0.000925925925925926,
+			"cap": 0.00092592592592592,
 			"chain": "error",
 			"chain_beaten": {
 				"chain": "fraction",
-				"cost": 30126,
+				"cost": 30126.0,
 				"fraction": 0.3429999999999999
 			},
 			"chains": {
@@ -208,11 +208,11 @@
 			"error": 0.001851851851851852,
 			"fraction": 0.053999,
 			"from_rung": 0,
-			"judged": "ba471ea5076b94a13c7038dfde34472070314c20e7382a2243e8f4a23982549d",
+			"judged": "dd9f1a3f4639a98c633ddef309389b07ac9cd46509d0d0db725516533c43e1b6",
 			"look_past": {
 				"beaten": true,
 				"first": "CHILD (its welded children at their own rungs {\"plant/bucked-log\":1})",
-				"looked": 1,
+				"looked": 1.0,
 				"order": [
 					"kit",
 					"child",
@@ -226,14 +226,14 @@
 				]
 			},
 			"measured": {
-				"cost": 4696,
+				"cost": 4680,
 				"coverage_rel": -0.00033000000000000005,
 				"floor": 0.00459,
 				"part_shift": {
 					"bark": -0.00015000000000000001,
-					"heartwood": 5e-05,
-					"sapwood": 0.00012000000000000002,
-					"weathered_wood": 8e-05
+					"heartwood": 6.000000000000001e-05,
+					"sapwood": 0.00011,
+					"weathered_wood": 6.000000000000001e-05
 				},
 				"picture": 0.00459
 			},
@@ -243,21 +243,21 @@
 				"MERGED: not searched -- the look past the first that held (CHILD (its welded children at their own rungs {\"plant/bucked-log\":1})) is 1 route(s)",
 				"CHILD (its welded children at their own rungs {\"plant/bucked-log\":1}) held at 4950, dearer than the 4696 taken"
 			],
-			"peak_mb": 1053.0,
+			"peak_mb": 1039.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 16
+				"reduce": 16.0
 			},
-			"search_s": 1871.5,
-			"searched": "search",
+			"search_s": 169.4,
+			"searched": "recheck",
 			"surfaces": 4,
 			"surfaces_ceiling": 4,
 			"verdict": {
-				"code": "21abd2a992541eee",
+				"code": "f4607a34c9c8fdb3",
 				"configurations": 20,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.0625
@@ -266,7 +266,15 @@
 	},
 	"source": {
 		"children": "0cf04b9bfe27b5c0d62ee90e0e00c765b8767b4c111110d2c76da2ef55051532",
-		"deriver": "4025d324acb45c9d0ed373a3aaa8e5c0d642094849eaa2c5f3abfc7ac8934f35",
-		"generator": "b6c52fb5159fb40f77b9a4f6bd3726974e2473f02f107d6e67f6263cc8f707f7"
+		"deriver": "1bdf0b47f70e9224d9d566f1845a92a1d4308ee3cd0517c3cbb9ba17fbe19bb0",
+		"generator": "b6c52fb5159fb40f77b9a4f6bd3726974e2473f02f107d6e67f6263cc8f707f7",
+		"outside": [
+			{
+				"commit": "local",
+				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"id": "shape-kit",
+				"kind": "kit"
+			}
+		]
 	}
 }

@@ -1,0 +1,219 @@
+{
+	"checked_at": [
+		{
+			"params": {},
+			"seed": 314
+		},
+		{
+			"params": {
+				"squash": 0.3
+			},
+			"seed": 314
+		}
+	],
+	"effort": "full",
+	"id": "fixture/chain",
+	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
+	"keyed_on": {
+		"moves": [
+			"probe",
+			"structural"
+		],
+		"old_key_sets": 2,
+		"sampled": 2,
+		"sets": 2
+	},
+	"made_by": {
+		"tool": "tools/derive.sh",
+		"traces": {
+			"1": {
+				"candidates": 13,
+				"trace": "fixture__chain#1.trace.jsonl"
+			},
+			"2": {
+				"candidates": 14,
+				"trace": "fixture__chain#2.trace.jsonl"
+			}
+		}
+	},
+	"probe": {
+		"params": {},
+		"seed": 314
+	},
+	"replay": {
+		"1": "6a0ef439f3646e398e571a9d2118a7e7a7a9bbb21ea0256231d0458282f1e268",
+		"2": "a49da3bfa44beff136fb4470791ad7e53c7a2a7ae215ee66a43d5729236c8908"
+	},
+	"rungs": {
+		"1": {
+			"budget": 21336,
+			"cancel_across": true,
+			"cancel_near": true,
+			"cancel_opposed": true,
+			"candidates": [
+				{
+					"cost": 200,
+					"holds": true,
+					"judge": "drawn",
+					"picture": 0.03186,
+					"px_over": 0,
+					"route": "reduce",
+					"value": 0.15625
+				}
+			],
+			"cap": 0.03,
+			"chain": "error",
+			"chain_beaten": {
+				"chain": "fraction",
+				"cost": 202,
+				"fraction": 0.11764899999999995
+			},
+			"chains": {
+				"error": "kept"
+			},
+			"checked_at": 2,
+			"drawn": {
+				"excess": 0.0,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0,
+				"pixel_m": 0.06
+			},
+			"error": 0.03,
+			"fraction": 0.15625,
+			"from_rung": 0,
+			"judged": "7fd8c2e4ae921f628f64d4130c0774e07a2f45d0570b5f2ab7c247b142d327df",
+			"look_past": {
+				"beaten": false,
+				"first": "REDUCE to its error cap 1.0x the band's (0.156 kept)",
+				"looked": 0,
+				"order": [
+					"kit",
+					"child",
+					"reduce",
+					"merged",
+					"thin",
+					"impostor"
+				]
+			},
+			"measured": {
+				"cost": 200,
+				"coverage_rel": -0.061520000000000005,
+				"floor": 0.00398,
+				"part_shift": {
+					"base": 0.00011,
+					"cap": -0.00011
+				},
+				"picture": 0.03186
+			},
+			"measured_of": 1,
+			"peak_mb": 279.0,
+			"route": "reduce",
+			"routes": {
+				"reduce": 2
+			},
+			"search_s": 8.1,
+			"searched": "search",
+			"surfaces": 2,
+			"surfaces_ceiling": 2,
+			"verdict": {
+				"code": "f4607a34c9c8fdb3",
+				"configurations": 2,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0,
+				"tolerance": 0.5,
+				"unit": "a pixel's coverage",
+				"worst": 0.0
+			}
+		},
+		"2": {
+			"budget": 5334,
+			"cancel_across": true,
+			"cancel_near": true,
+			"cancel_opposed": true,
+			"candidates": [
+				{
+					"cost": 112,
+					"holds": true,
+					"judge": "drawn",
+					"picture": 0.12744,
+					"px_over": 0,
+					"route": "reduce",
+					"value": 0.3429999999999999
+				}
+			],
+			"chain_beaten": {
+				"cap": 0.06,
+				"chain": "error",
+				"cost": 128
+			},
+			"chains": {
+				"error": "lost",
+				"group": "kept"
+			},
+			"checked_at": 2,
+			"drawn": {
+				"excess": 0.5,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0,
+				"pixel_m": 0.24
+			},
+			"error": 0.12,
+			"fraction": 0.3429999999999999,
+			"from_rung": 1,
+			"judged": "f4f387110ada1808a73fcf1566c96035ff7999f6013d1a06629b5020b195af8e",
+			"look_past": {
+				"beaten": false,
+				"first": "REDUCE to 0.343",
+				"looked": 0,
+				"order": [
+					"kit",
+					"child",
+					"reduce",
+					"impostor",
+					"merged",
+					"thin"
+				]
+			},
+			"measured": {
+				"cost": 112,
+				"coverage_rel": -0.16171000000000002,
+				"floor": 0.00398,
+				"part_shift": {
+					"base": 0.00198,
+					"cap": -0.00198
+				},
+				"picture": 0.12744
+			},
+			"measured_of": 2,
+			"not_taken": [
+				"REDUCE to its error cap 0.25x the band's (0.156 kept), carried from rung 1 held at 200, dearer than the 112 taken"
+			],
+			"peak_mb": 279.0,
+			"route": "reduce",
+			"routes": {
+				"reduce": 2
+			},
+			"search_s": 8.1,
+			"searched": "search",
+			"surfaces": 2,
+			"surfaces_ceiling": 1,
+			"verdict": {
+				"code": "f4607a34c9c8fdb3",
+				"configurations": 2,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0,
+				"tolerance": 0.5,
+				"unit": "a pixel's coverage",
+				"worst": 0.5
+			}
+		}
+	},
+	"source": {
+		"deriver": "1bdf0b47f70e9224d9d566f1845a92a1d4308ee3cd0517c3cbb9ba17fbe19bb0",
+		"generator": "17af95c5696d564fed0328d0f68bd9b0599f23a69e9b23a5c397aa3270ed4810"
+	}
+}

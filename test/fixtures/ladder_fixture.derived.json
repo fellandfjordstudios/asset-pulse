@@ -1,0 +1,118 @@
+{
+	"checked_at": [
+		{
+			"params": {},
+			"seed": 314
+		}
+	],
+	"effort": "full",
+	"id": "fixture/ladder",
+	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
+	"keyed_on": {
+		"moves": [
+			"probe"
+		],
+		"old_key_sets": 1,
+		"sampled": 1,
+		"sets": 1
+	},
+	"made_by": {
+		"tool": "tools/derive.sh",
+		"traces": {
+			"2": {
+				"candidates": 1,
+				"trace": "fixture__ladder#2.trace.jsonl"
+			}
+		}
+	},
+	"probe": {
+		"params": {},
+		"seed": 314
+	},
+	"replay": {
+		"2": "f807f061fe72c3398fa3d18fb44967ee08fc57bf263a1a43a4a71f1e46df3b71"
+	},
+	"rungs": {
+		"2": {
+			"budget": 5334,
+			"cancel_across": true,
+			"cancel_near": true,
+			"cancel_opposed": true,
+			"candidates": [
+				{
+					"cost": 26,
+					"holds": true,
+					"judge": "drawn",
+					"picture": 0.14353000000000002,
+					"px_over": 0,
+					"route": "reduce",
+					"value": 0.08235429999999996
+				}
+			],
+			"chain_beaten": {
+				"cap": 0.06,
+				"chain": "error",
+				"cost": 48.0
+			},
+			"chains": {
+				"error": "lost"
+			},
+			"checked_at": 1,
+			"drawn": {
+				"excess": 0.1875,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0,
+				"pixel_m": 0.246991
+			},
+			"error": 0.12,
+			"fraction": 0.08235429999999996,
+			"from_rung": 1,
+			"judged": "def49db0255c93122961f7086d5d7a89c2fd83944b8f4f544b5786530a4be259",
+			"look_past": {
+				"beaten": false,
+				"first": "REDUCE to 0.082",
+				"looked": 0.0,
+				"order": [
+					"kit",
+					"child",
+					"reduce",
+					"impostor",
+					"merged",
+					"thin"
+				]
+			},
+			"measured": {
+				"cost": 26,
+				"coverage_rel": -0.22863000000000003,
+				"floor": 0.004,
+				"part_shift": {},
+				"picture": 0.14353000000000002
+			},
+			"measured_of": 1,
+			"peak_mb": 278.0,
+			"route": "reduce",
+			"routes": {
+				"reduce": 1.0
+			},
+			"search_s": 0.6000000000000001,
+			"searched": "recheck",
+			"surfaces": 1,
+			"surfaces_ceiling": 1,
+			"verdict": {
+				"code": "f4607a34c9c8fdb3",
+				"configurations": 1,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0.0,
+				"tolerance": 0.5,
+				"unit": "a pixel's coverage",
+				"worst": 0.1875
+			}
+		}
+	},
+	"source": {
+		"deriver": "1bdf0b47f70e9224d9d566f1845a92a1d4308ee3cd0517c3cbb9ba17fbe19bb0",
+		"generator": "ef4accbba10eb076c43e96b3d9c43cca495e5837ca4ac209d9ee6e2868f2980e"
+	}
+}
