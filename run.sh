@@ -147,7 +147,9 @@ if [ "${PULSE_RENDER:-1}" = "1" ] && [ "${1:-}" != "--no-render" ] && [ "${2:-}"
   key_of() { python3 -c "import json,sys; print(json.load(open(sys.argv[1]))['renders'].get(sys.argv[2], ''))" "$KEYS" "$1"; }
   stored=0
   echo "[" > "$MANIFEST"; first=1; n=0; failed=0; resumed=0; deferred=0; deferred_ids=""; t0=$(date +%s)
-  for card in library/generators/*/*.card.json; do
+  # A NEW START EACH RUN (tools/render_order.py), so the budget below does not
+  # put off the same subjects every time.
+  for card in $(python3 tools/render_order.py "${GITHUB_RUN_NUMBER:-$(date -u +%Y%m%d)}" library/generators/*/*.card.json); do
     id="$(python3 -c "import json,sys; print(json.load(open(sys.argv[1]))['id'])" "$card" 2>/dev/null)" || continue
     [ -n "$id" ] || continue
     if [ -n "${PULSE_ONLY:-}" ] && [[ " $PULSE_ONLY " != *" $id "* ]]; then continue; fi

@@ -52,6 +52,10 @@ The derivation search is the slow part and runs once, in the backlog step
 goal table and take seconds each. Each subject's renders are capped by the run
 (`PULSE_CAP_S`, 1800).
 
+The renders stop at a budget (`PULSE_RENDER_BUDGET_S`); what is left is the next
+run's. Each run starts at a different subject and goes round
+(`tools/render_order.py`), so the same ones are not put off every time.
+
 ## Rules
 
 - The library is never edited from here. The derivation backlog

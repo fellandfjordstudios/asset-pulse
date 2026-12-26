@@ -172,7 +172,7 @@ def main(argv):
     history = list(csv.DictReader(open(root / "history.csv"))) if (root / "history.csv").exists() else []
 
     index_rows = []
-    for entry in manifest:
+    for entry in sorted(manifest, key=lambda e: e["id"]):   # the renders' order changes each run
         sid = entry["id"]
         slug = sid.replace("/", "_")
         d = run / slug
