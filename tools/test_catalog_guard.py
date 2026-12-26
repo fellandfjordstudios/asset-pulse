@@ -10,6 +10,7 @@ import contextlib
 import functools
 import io
 import json
+import re
 import shutil
 import http.server
 import subprocess
@@ -97,13 +98,69 @@ def last_good_cases(t):
     ]
 
 
+def picture_cases(t):
+    """A run that neither drew built/vase nor baked it, against a live page that
+    shows it with no download: the case no download count can see."""
+    with contextlib.redirect_stdout(io.StringIO()):
+        from test_catalog import Fixture
+        f = Fixture(t / "pictures")
+        for gid in ("built/vase", "plant/rowan", "rock/basalt"):
+            card = f.lib / ("generators/%s.card.json" % gid)
+            card.write_text(json.dumps(dict(json.loads(card.read_text()), id=gid)))
+        manifest = f.bake / "manifest.json"
+        bake = json.loads(manifest.read_text())
+        whole = bake["entries"]
+        bake["entries"] = [e for e in whole if e["key"] != "built-vase"]
+        manifest.write_text(json.dumps(bake))
+        none = {"CATALOG_LAST_GOOD": str(t / "no-pictures-kept")}
+
+        def build(name, rev):
+            """This run's catalog, as the library at `rev` would have made it."""
+            new = shutil.copytree(f.build(none), t / name)
+            for page in new.rglob("*"):
+                if page.suffix in (".html", ".txt"):
+                    page.write_text(page.read_text().replace("provenance at commit ?", "provenance at commit " + rev))
+            return new
+        live = build("pictures-live", "0a1b2c3d4e")
+        shot = f.run / "built_vase"
+        shot.rename(t / "vase-render")
+        blank = build("pictures-blank", "5e6f7a8b9c")
+        # the run after it, against the live page the carry above made: still that older picture
+        again = shutil.copytree(blank, t / "pictures-again")
+        shutil.copytree(blank, t / "pictures-spare")
+        # its live page cannot be read: the live catalog is kept, never a blank card
+        lost = shutil.copytree(blank, t / "pictures-lost")
+        broken = shutil.copytree(live, t / "pictures-live-broken")
+        (broken / "subject/built/vase/index.html").unlink()
+        shutil.copytree(t / "vase-render", shot)
+        drawn = build("pictures-drawn", "5e6f7a8b9c")
+    return [
+        ("a render put off keeps the live picture, marked older with its commit, and the build deploys", blank, live, 0, "CARRIED built/vase -- this build has no picture"),
+        ("put off a second time: the older picture stays, with its first commit", again, blank, 0, "CARRIED built/vase -- this build has no picture"),
+        ("drawn again: the new picture replaces the older one, unmarked", drawn, again, 0, "deploy"),
+        ("ABLATION -- an older picture that cannot be fetched keeps the live catalog", lost, broken, 1, "could not carry built/vase"),
+    ]
+
+
+def pictured(new):
+    """built/vase after each picture case: its picture, its mark, and the others untouched."""
+    index = (new / "index.html").read_text()
+    card = index[index.index('data-asset="built/vase"'):]
+    card = card[:card.index("</article>")]
+    page = (new / "subject/built/vase/index.html").read_text()
+    older = "made at library 0a1b2c3d4e"
+    want = 0 if new.name == "pictures-drawn" else 1
+    return ("<img" in card and card.count(older) == want and page.count(older) == want
+            and index.count("older-build") == want
+            and all((new / rel).exists() for rel in re.findall(r'src="(objects/[^"]+)"', card)))
+
+
 def carried(new):
     """The carried subject is really in the build: its card on the index, its
     page and every object that page names."""
     page = new / "subject/built/vase/index.html"
     if 'data-asset="built/vase"' not in (new / "index.html").read_text() or not page.exists():
         return False
-    import re
     return all((new / rel).exists() for rel in re.findall(r'(?:\.\./)*((?:objects|attribution)/[^"\'#?\s)]+)', page.read_text()))
 
 
@@ -116,6 +173,15 @@ def main():
         class Quiet(http.server.SimpleHTTPRequestHandler):
             def log_message(self, *a):
                 pass
+            asked = set()
+            def do_GET(self):   # under /busy/ every file answers 503 the first time it is asked
+                if self.path.startswith("/busy/") and self.path != "/busy/":
+                    if self.path not in self.asked:
+                        self.asked.add(self.path)
+                        return self.send_error(503)
+                if self.path.startswith("/busy/"):
+                    self.path = "/pictures-live/" + self.path[len("/busy/"):]
+                return super().do_GET()
         handler = functools.partial(Quiet, directory=str(t))
         srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), handler)
         threading.Thread(target=srv.serve_forever, daemon=True).start()
@@ -143,11 +209,16 @@ def main():
             page.unlink()
         cases.append(("ABLATION -- a live subject that cannot be fetched keeps the live catalog whole, naming it",
                       shutil.copytree(cases[-1][1], t / "fixture-gone-2"), broken_live, 1, "could not carry built/vase"))
+        cases += picture_cases(t)
+        cases.append(("a live file that answers 503 once is asked again, and holds nobody back",
+                      shutil.copytree(t / "pictures-spare", t / "pictures-busy"), url + "busy/", 0, "CARRIED built/vase"))
         for name, new, lv, want, word in cases:
             r = guard(new, lv)
             ok = r.returncode == want and word in r.stdout
             if "CARRIED" in word:
                 ok = ok and carried(Path(new))
+            if Path(new).name.startswith("pictures-") and want == 0:
+                ok = ok and pictured(Path(new))
             failed += not ok
             print("%s  %s  (%s)" % ("ok  " if ok else "FAIL", name, (r.stdout.strip().splitlines() or [r.stderr.strip()])[-1]))
         srv.shutdown()

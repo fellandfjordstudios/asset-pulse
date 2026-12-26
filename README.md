@@ -111,6 +111,11 @@ goal table and take seconds each. Each subject's renders are capped by the run
    still built, and the guard decides as on any run. The daily report names
    each held subject (`bake: held`) and each last good build served
    (`catalog: LAST GOOD`).
+   A PICTURE is kept by the live site itself: a subject whose render was put
+   off or failed, and which has no 3D preview this run, keeps its live card and
+   pages, marked "Older version, made at library <commit>", until a run draws the
+   new one (`catalog-guard: CARRIED ... has no picture of it`). Every subject
+   carried from the live page for any reason carries that mark.
 4. publishing: `tools/publish.sh` -- objects to R2, the pulse to Pages behind
    Access on `pulse.<zone>`, the catalog to the `asset-explorer` Pages project
    on its existing hostname (`asset-explorer.pages.dev`, `catalog_hostname` in

@@ -27,10 +27,18 @@ live, each named on a `catalog-guard: CARRIED <key>` line, and the new build
 (with its new subjects and every subject it did make) deploys. Only what cannot
 be carried keeps the live catalog whole: a legacy index (no cards to carry), or
 a live file that cannot be fetched.
+
+A PICTURE IS NEVER SWAPPED FOR NOTHING: a subject whose render this run put off
+or failed, and whose model it did not bake, has a blank card; when the live card
+shows a picture (a render or a 3D preview), it is carried the same way until a
+run draws the new one. The live site is the store: it holds the last good picture
+at any pin, whatever the runner's caches lost. Every carried card and page says
+plainly that it is older and names the library commit it was made at.
 """
 import re
 from html.parser import HTMLParser
 import sys
+import time
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -105,12 +113,42 @@ def articles(html):
     return {m.group(1): m.group(0) for m in ARTICLE.finditer(html or "")}
 
 
-def fetch(where, rel):
-    """A live file's bytes, from a directory or the live URL; raises on failure."""
+def fetch(where, rel, tries=3):
+    """A live file's bytes, from a directory or the live URL; raises on failure.
+    A slow or failing answer is asked again: one of the hundreds of files a carry
+    reads must not hold back every other subject. A 404 is an answer."""
     if not where.startswith(("http://", "https://")):
         return (Path(where) / rel).read_bytes()
-    with urllib.request.urlopen(where.rstrip("/") + "/" + rel, timeout=30) as r:
-        return r.read()
+    for left in reversed(range(tries)):
+        try:
+            with urllib.request.urlopen(where.rstrip("/") + "/" + rel, timeout=30) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code == 404 or not left:
+                raise
+        except OSError:
+            if not left:
+                raise
+        time.sleep(tries - left)
+
+
+BLANK = '<div class="noimg">Preview unavailable'
+MADE_AT = re.compile(r"library(?:&#x27;|&#39;|')s provenance at commit ([0-9a-f]{7,40})")
+OLDER = "older-build"
+
+
+def shows(card):
+    """Whether a card has a picture: a library render, or its 3D preview."""
+    return BLANK not in card and ("<img" in card or "<model-viewer" in card)
+
+
+def mark_older(markup, before, pin):
+    """The carried card or page, saying it is older and the library commit it was
+    made at. One already marked keeps its mark: it is still that build."""
+    if OLDER in markup or before not in markup:
+        return markup
+    note = '<p class="%s">Older version, made at library %s. The new one is not ready yet.</p>' % (OLDER, pin)
+    return markup.replace(before, note + before, 1)
 
 
 def carry(new_dir, live, live_html, new_html, assets):
@@ -123,10 +161,16 @@ def carry(new_dir, live, live_html, new_html, assets):
     for asset in assets:
         card = live_cards[asset]
         refs = set(FILE_REF.findall(card))
+        pins = {}
         for page in sorted(set(SUBJECT_HREF.findall(card))):
             rel = page.rstrip("/") + "/index.html"
-            files[rel] = fetch(live, rel)
-            refs |= set(FILE_REF.findall(files[rel].decode("utf-8", "replace")))
+            text = fetch(live, rel).decode("utf-8", "replace")
+            refs |= set(FILE_REF.findall(text))
+            made = MADE_AT.search(text)
+            pins[page] = made.group(1) if made else "an earlier commit"
+            files[rel] = mark_older(text, '<div class="detailgrid">', pins[page]).encode("utf-8")
+        own = "subject/%s/" % asset   # the card's picture is the default build's
+        live_cards[asset] = mark_older(card, '<div class="cardbody">', pins.get(own) or next(iter(pins.values()), "an earlier commit"))
         for rel in sorted(refs):
             if not (new_dir / rel).exists():
                 files[rel] = fetch(live, rel)
@@ -163,6 +207,12 @@ def main(argv):
         lost = download_keys(live_html) - download_keys(new_html)
         dropped = {a for a in live_cards if a not in new_cards}
         dropped |= {a for a in (asset_of(live_cards, k) for k in lost if k) if a}
+        # A blank card never replaces a picture; one that brings a download the
+        # live card lacks is not blank news, and stays.
+        blank = {a for a, card in new_cards.items() if a in live_cards and a not in dropped
+                 and not shows(card) and shows(live_cards[a])
+                 and download_keys(card) <= download_keys(live_cards[a])}
+        dropped |= blank
         if dropped:
             try:
                 new_html = carry(argv[1], str(argv[2]), live_html, new_html, dropped)
@@ -171,7 +221,7 @@ def main(argv):
                 return 1
             for a in sorted(dropped):
                 print("catalog-guard: CARRIED %s -- this build %s; its live card and page are kept" % (
-                    a, "does not offer its download" if a in new_cards else "does not list it"))
+                    a, "has no picture of it" if a in blank else "does not offer its download" if a in new_cards else "does not list it"))
     new, live = count(new_html), count(live_html)
     new_keys, live_keys = download_keys(new_html), download_keys(live_html)
     new_downloads, live_downloads = len(new_keys), len(live_keys)

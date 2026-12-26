@@ -538,9 +538,13 @@ def main(argv):
         shots = []
         for png in renders_of(run, gid):
             tmp = site / ".shot.jpg"
-            small_jpeg(png, tmp)
-            shots.append(objs.put(tmp.read_bytes(), ".jpg", "render"))
-            tmp.unlink()
+            try:
+                small_jpeg(png, tmp)
+                shots.append(objs.put(tmp.read_bytes(), ".jpg", "render"))
+            except (OSError, SyntaxError, ValueError) as err:
+                # a render cut mid-write costs its own subject a picture, never the catalog
+                print("catalog: PICTURE left out, %s of %s cannot be read (%s)" % (png.name, gid, err))
+            tmp.unlink(missing_ok=True)
         variant = ui.variant_of(key, gid)
         cost, err = two_numbers(scores.get(gid))
         facts = facts_of(L, C)

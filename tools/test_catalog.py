@@ -124,6 +124,13 @@ class CatalogTests(unittest.TestCase):
         site = self.fixture.build()
         self.assertFalse(list((site / 'objects').glob('*.zip')))
 
+    def test_a_render_cut_mid_write_costs_only_its_own_picture(self):
+        shot = self.fixture.run / 'built_vase' / 'fixture-closeup.png'
+        shot.write_bytes(shot.read_bytes()[:60])
+        site = self.fixture.build()
+        self.assertNotIn('library render', (site / 'subject/built/vase/index.html').read_text())
+        self.assertIn('library render', (site / 'subject/plant/rowan/index.html').read_text())
+
     def test_reserved_mesh_is_refused(self):
         (self.fixture.bake / 'built-vase.glb').write_bytes(self.fixture.secret)
         with self.assertRaisesRegex(SystemExit, "plate's bytes"):
