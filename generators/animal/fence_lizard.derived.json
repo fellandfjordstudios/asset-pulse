@@ -240,7 +240,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 14,
 				"trace": "animal__fence-lizard#1.trace.jsonl"
 			}
 		}
@@ -268,20 +268,20 @@
 					}
 				},
 				{
-					"cost": 10000.0,
+					"cost": 8366,
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00398,
-					"px_over": null,
+					"px_over": 0,
 					"route": "reduce",
-					"value": 0.855725
+					"value": 0.715899
 				}
 			],
 			"checked_at": 33,
 			"colour": {
 				"judge": "each part's share held to keep 1's at the band",
 				"tolerance": 0.0166,
-				"worst": 0.0147
+				"worst": 0.014700000000000001
 			},
 			"drawn": {
 				"below_failing_keep_1": true,
@@ -302,7 +302,7 @@
 			"look_past": {
 				"beaten": false,
 				"first": "KIT (its own build at the rung's pixel, keeping scale 0.240, each kept piece covering 1.00x)",
-				"looked": 1.0,
+				"looked": 1,
 				"order": [
 					"kit",
 					"child",
@@ -320,20 +320,20 @@
 				"coverage_rel": 0.01796,
 				"floor": 0.00398,
 				"part_shift": {},
-				"picture": 0.00797
+				"picture": 0.007970000000000001
 			},
 			"measured_of": 2,
 			"not_taken": [
 				"KIT: none holds at 0.0042 -- the finest tried (1.000) fails at {\"snout_vent_m\":0.024} seed 314: coverage changes +0.0180 against 0.0162 a derivation may change (its error read as a change of size)",
 				"REDUCE from rung 0 at {} seed 314: element 5's part 'dorsum' is 441 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 1 more groups)",
-				"THIN: skipped by the prior -- judged 6 times for solid subjects at band 1 across 6 record(s), never held (tools/derive-prior.py --form solid --band 1)",
+				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)",
 				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel, keeping scale 0.240, each kept piece covering 1.00x)) is 1 route(s), and the one looked at did not improve on it",
-				"REDUCE (every piece) to its error cap 0.25x the band's (0.856 kept) held at 10000, dearer than the 3704 taken"
+				"REDUCE (every piece) each group to its own cap, 0.25x the band's at the finest (0.716 kept) held at 8366, dearer than the 3704 taken"
 			],
-			"peak_mb": 376.0,
+			"peak_mb": 661.0,
 			"route": "kit",
-			"search_s": 15.4,
-			"searched": "replay",
+			"search_s": 347.1,
+			"searched": "search",
 			"surfaces": 7,
 			"surfaces_ceiling": 7,
 			"verdict": {
@@ -350,7 +350,7 @@
 	},
 	"source": {
 		"deriver": "1bdf0b47f70e9224d9d566f1845a92a1d4308ee3cd0517c3cbb9ba17fbe19bb0",
-		"generator": "69fd4d39b86a1c0da4f4f1dd6d5ded7619d917b47fab64d2312cc7159551459b",
+		"generator": "1341f84b851f7b49d7e8a4342828310679f944c866c6318f4605431ca3ac158b",
 		"outside": [
 			{
 				"commit": "local",
