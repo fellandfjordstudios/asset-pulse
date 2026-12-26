@@ -155,10 +155,23 @@ def pictured(new):
             and all((new / rel).exists() for rel in re.findall(r'src="(objects/[^"]+)"', card)))
 
 
+def listed(new):
+    """The index's list and count line agree with its cards, carried ones too."""
+    index = (new / "index.html").read_text()
+    rows = {r["id"]: r for r in json.loads(re.search(r'id="catalogData"[^>]*>(.*?)</script>', index, re.S)[1])}
+    cards = {a: 'data-downloadable="true"' in body for a, body in
+             re.findall(r'data-asset="([^"]+)">(.*?)</article>', index, re.S)}
+    free = index.count('data-downloadable="true"')
+    return ({a: r["available"] for a, r in rows.items()} == cards
+            and "%d assets · %d builds · %d free packages" % (len(cards), index.count("data-catalog-entry="), free) in index)
+
+
 def carried(new):
     """The carried subject is really in the build: its card on the index, its
     page and every object that page names."""
     page = new / "subject/built/vase/index.html"
+    if not listed(new):
+        return False
     if 'data-asset="built/vase"' not in (new / "index.html").read_text() or not page.exists():
         return False
     return all((new / rel).exists() for rel in re.findall(r'(?:\.\./)*((?:objects|attribution)/[^"\'#?\s)]+)', page.read_text()))

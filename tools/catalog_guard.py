@@ -35,6 +35,7 @@ run draws the new one. The live site is the store: it holds the last good pictur
 at any pin, whatever the runner's caches lost. Every carried card and page says
 plainly that it is older and names the library commit it was made at.
 """
+import json
 import re
 from html.parser import HTMLParser
 import sys
@@ -185,8 +186,33 @@ def carry(new_dir, live, live_html, new_html, assets):
             grid = html.find('<div id="assetGrid" class="grid">')
             at = grid + len('<div id="assetGrid" class="grid">')
             html = html[:at] + live_cards[asset] + html[at:]
+    html = recount(html, live_html, assets)
     (new_dir / "index.html").write_text(html, encoding="utf-8")
     return html
+
+
+CATALOG_DATA = re.compile(r'(<script id="catalogData" type="application/json">)(.*?)(</script>)', re.S)
+COUNTS = re.compile(r"\d+ assets · \d+ builds · \d+ free packages")
+
+
+def recount(html, live_html, assets):
+    """The index's own list, which its search and filters read, and its count
+    line, made true of the carried cards: without it a carried download is
+    hidden by "Downloadable assets only", and a carried subject this build does
+    not list is never shown."""
+    found, live = CATALOG_DATA.search(html), CATALOG_DATA.search(live_html)
+    if found:
+        rows = {row["id"]: row for row in json.loads(found.group(2))}
+        old = {row["id"]: row for row in json.loads(live.group(2))} if live else {}
+        cards = articles(html)
+        rows.update((asset, old[asset]) for asset in assets if asset in old)
+        for asset, row in rows.items():
+            row["available"] = bool(download_keys(cards.get(asset, "")))
+        text = json.dumps(sorted(rows.values(), key=lambda row: row["name"].lower()), ensure_ascii=True)
+        text = text.replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
+        html = html[:found.start(2)] + text + html[found.end(2):]
+    counts = "%d assets · %d builds · %d free packages" % (len(articles(html)), count(html), downloads(html))
+    return COUNTS.sub(counts, html, count=1)
 
 
 def asset_of(cards, key):
