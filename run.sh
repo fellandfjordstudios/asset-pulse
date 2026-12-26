@@ -194,9 +194,13 @@ if [ "${PULSE_RENDER:-1}" = "1" ] && [ "${1:-}" != "--no-render" ] && [ "${2:-}"
       echo "render $id: deferred (past the renders' budget of ${PULSE_RENDER_BUDGET_S}s)"; continue
     fi
     ( cd library && timeout "$CAP" python3 tools/rung-sheet.py "$id" --out "$dir/sheet.jpg" "${SHEET_ARGS[@]}" ) > "$dir/sheet.log" 2>&1 || status="sheet-failed"
-    if [ "$status" = "ok" ]; then
-      ( cd library && SHOT_DIR="$dir" timeout "$CAP" tools/closeup.sh "$id" ) > "$dir/closeup.log" 2>&1 || status="closeup-failed"
-    fi
+    # The close-up is the public picture and needs nothing of the sheet: a sheet
+    # that failed (past its measuring cap, say) does not cost the subject its picture.
+    # After a failed sheet it has five minutes, so one heavy subject does not spend
+    # the budget the others are drawn from.
+    close_cap="$CAP"; [ "$status" = "ok" ] || close_cap="${PULSE_CLOSEUP_AFTER_FAILURE_S:-300}"
+    ( cd library && SHOT_DIR="$dir" timeout "$close_cap" tools/closeup.sh "$id" ) > "$dir/closeup.log" 2>&1 \
+      || { [ "$status" = "ok" ] && status="closeup-failed" || status="sheet-and-closeup-failed"; }
     secs=$(( $(date +%s) - s )); n=$((n+1)); [ "$status" = "ok" ] || failed=$((failed+1))
     echo "$status" > "$dir/status"
     # INTO THE STORE, whole or not at all (a copy beside the entry, renamed).
