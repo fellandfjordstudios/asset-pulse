@@ -43,18 +43,28 @@ PIN="$(git -C "$LIB" rev-parse HEAD)"
 GODOT="$(godot --headless --version 2>/dev/null | tail -1)"
 # WHAT THE JOB WRITES THAT IS KEPT: the two tables and the records beside the
 # generators and fixtures (a pathspec `*` crosses directories). Anything else it
-# writes is not the pulse's to keep.
+# writes is not the pulse's to keep. The catalogue's subjects laid over library/
+# are ignored by its git, so their records are found against the catalogue's own.
+OVERLAY="$LIB/.git/info/catalogue-overlay"
 kept_paths() {
   git -C "$LIB" status --porcelain --untracked-files=all -- test/derive_bench.json test/derive_goal.json \
+    generators/derive_bench.json generators/derive_goal.json \
     'generators/*.derived.json' 'generators/*.drawn.json' 'test/fixtures/*.derived.json' \
     | grep -v '^ D \|^D  ' | sed 's/^...//'
+  [ -f "$OVERLAY" ] || return 0
+  grep -E '\.(derived|drawn)\.json$' "$OVERLAY" | while IFS= read -r f; do
+    [ ! -f "$LIB/$f" ] || cmp -s "$ROOT/catalogue/$f" "$LIB/$f" || echo "$f"
+  done
 }
 # The WHOLE tree back at the pin, not only generators/ and test/: the job also
 # files ladder demands under ladder-demands/ (row 594: one left there made the
 # push's pre-push check, `sync-library.sh --verify`, refuse the push). Ignored
-# files and library/.git/ag-logs, the checkpoints, are kept.
+# files and library/.git/ag-logs, the checkpoints, are kept. Ignored too are the
+# catalogue's files laid over it, which that leaves as the job wrote them, so the
+# sync lays the catalogue's own back: one record left changed made the same check
+# refuse every push of these results from 2026-11-16 to 2026-12-25.
 restore_library() {
-  git -C "$LIB" reset -q --hard "$PIN" && git -C "$LIB" clean -fdq
+  git -C "$LIB" reset -q --hard "$PIN" && git -C "$LIB" clean -fdq && "$ROOT/tools/sync-library.sh" >/dev/null
 }
 # THE RESULTS SO FAR, as a worktree of this repository's results branch.
 rm -rf "$KEEP"; git -C "$ROOT" worktree prune
