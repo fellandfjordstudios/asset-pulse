@@ -154,7 +154,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 11,
+				"candidates": 12,
 				"trace": "animal__quay-person#1.trace.jsonl"
 			},
 			"2": {
@@ -162,7 +162,7 @@
 				"trace": "animal__quay-person#2.trace.jsonl"
 			},
 			"3": {
-				"candidates": 0,
+				"candidates": 3,
 				"trace": "animal__quay-person#3.trace.jsonl"
 			}
 		}
@@ -178,7 +178,7 @@
 	},
 	"rungs": {
 		"3": {
-			"atlas_bytes": 2359296.0,
+			"atlas_bytes": 2359296,
 			"atlas_profiles": {
 				"native-desktop": {
 					"budget_mb": 2048.0,
@@ -203,25 +203,25 @@
 			"candidates": [
 				{
 					"cost": 2,
-					"holds": true,
+					"holds": false,
 					"judge": "impostor",
 					"picture": -1.0,
-					"px_over": null,
+					"px_over": 4,
 					"route": "impostor",
-					"value": 12.0
+					"value": 8
 				}
 			],
 			"checked_at": 18,
-			"draw_calls": 1.0,
+			"draw_calls": 1,
 			"drawn": {
-				"excess": 0.3741,
+				"excess": 0.37410000000000004,
 				"judge": "drawn",
 				"why": "an impostor is judged at the drawn size, its frames blended"
 			},
 			"error": 0.02962962962962963,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "8a29f03832e39b1854e63c6ec2a6e8588e6285552793abcb3b80dc731ac0a75d",
+			"judged": "3433f487bf513712a50ebf042c5b71b8633174ce0cd5e812ff321116a48fdea8",
 			"measured": {
 				"cost": 2,
 				"coverage_rel": 0.0,
@@ -233,14 +233,14 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 3, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 3613.0,
+			"peak_mb": 3989.0,
 			"route": "impostor",
-			"search_s": 139.1,
-			"searched": "replay",
+			"search_s": 176.70000000000002,
+			"searched": "search",
 			"source_pixel_scale": 32.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
-			"tiles": 12.0,
+			"tiles": 12,
 			"verdict": {
 				"code": "f4607a34c9c8fdb3",
 				"configurations": 18,
@@ -249,18 +249,18 @@
 				"over": null,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
-				"worst": 0.3194
+				"worst": 0.37410000000000004
 			}
 		}
 	},
 	"source": {
 		"children": "331eeede5965d8bf14386d85c3baa7eb237ab6e7941be7f4cf29d77e5786c402",
 		"deriver": "b4575b046ecc9118a39523e73032bd3f715e7eb6838f72b544f2878916150dc6",
-		"generator": "39d806e39f8c7a3b122e2f0f23881c1a800812db00d2677fb1f2bf187466a797",
+		"generator": "838c4a35b80219cf569543ec78acf91ed6c0e2d32471344e0982e83f1301d127",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "d35ef25e8098527a1e8dc08fe1831514663c09e91fdca8945752347053321ce1",
+				"hash": "d7837770f49f0b9cd6ae68e5d1b10a00e8f88e86c4443c0742e8e4736df16151",
 				"id": "sculpt-kit",
 				"kind": "kit"
 			},
