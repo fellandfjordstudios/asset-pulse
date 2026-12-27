@@ -83,7 +83,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 19,
+				"candidates": 0,
 				"trace": "animal__arctic-char#1.trace.jsonl"
 			},
 			"2": {
@@ -108,11 +108,11 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 7098,
+					"cost": 7098.0,
 					"holds": false,
 					"judge": "drawn",
-					"picture": 0.027590000000000003,
-					"px_over": 141,
+					"picture": 0.02759,
+					"px_over": 141.0,
 					"route": "kit",
 					"value": 1.0
 				},
@@ -121,16 +121,16 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00398,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "reduce",
 					"value": 0.13014
 				}
 			],
-			"cap": 0.001074122453871999,
+			"cap": 0.00107412245387199,
 			"chain": "group",
 			"chain_beaten": {
 				"chain": "fraction",
-				"cost": 4782,
+				"cost": 4782.0,
 				"fraction": 0.3429999999999999
 			},
 			"chains": {
@@ -142,7 +142,7 @@
 				"excess": 0.4375,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"pixel_m": 0.001291
 			},
 			"error": 0.002148244907743998,
@@ -150,13 +150,13 @@
 			"fraction": 0.13014,
 			"from_rung": 0,
 			"group_caps": {
-				"1:1": 0.002148244907743998
+				"1:1": 0.00214824490774399
 			},
 			"judged": "5539d4f806c15b354105a24518ef7c6188d4a048d881966ffde450eec7630107",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE (every piece) each group to its own cap, 0.5x the band's at the finest (0.130 kept)",
-				"looked": 0,
+				"looked": 0.0,
 				"order": [
 					"kit",
 					"child",
@@ -171,14 +171,14 @@
 			},
 			"measured": {
 				"cost": 1728,
-				"coverage_rel": -0.0024700000000000004,
+				"coverage_rel": -0.00247,
 				"floor": 0.00398,
 				"part_shift": {
 					"body": -0.00042,
 					"dark": -0.00022,
 					"dorsal_fin": 0.00019,
 					"eye": 2e-05,
-					"fin": 0.00047000000000000004,
+					"fin": 0.00047,
 					"fin_edge": 0.00011,
 					"head": -0.00076,
 					"tail": 0.00017
@@ -191,13 +191,13 @@
 				"REDUCE from rung 0 at {\"cooked\":1} seed 314: element 0's part 'body' is 125 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 485.0,
+			"peak_mb": 361.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 26
+				"reduce": 26.0
 			},
-			"search_s": 134.4,
-			"searched": "search",
+			"search_s": 30.1,
+			"searched": "replay",
 			"surfaces": 8,
 			"surfaces_ceiling": 8,
 			"verdict": {
@@ -205,7 +205,7 @@
 				"configurations": 10,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.4375
@@ -270,6 +270,9 @@
 					"impostor",
 					"merged",
 					"thin"
+				],
+				"skipped_by_prior": [
+					"THIN"
 				]
 			},
 			"material_transfer": {
@@ -541,14 +544,15 @@
 				"KIT at 2 pixels: none holds at 0.0086 -- the finest tried (1.000) fails at {\"cooked\":1} seed 314: the picture changes at the drawn size: 13 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.62), one pixel 0.00516 m",
 				"REDUCE from rung 1, the derived band above at {\"cooked\":1} seed 314: element 0's part 'body' is 125 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's",
 				"REDUCE from rung 0 at {\"cooked\":1} seed 314: element 0's part 'body' is 125 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's",
+				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 2 across 3 record(s), never held (tools/derive-prior.py --form solid --band 2)",
 				"REDUCE (every piece) each group to its own cap, 0.125x the band's at the finest (0.130 kept), carried from rung 1 held at 1728, dearer than the 954 taken"
 			],
-			"peak_mb": 486.0,
+			"peak_mb": 375.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 26
 			},
-			"search_s": 193.4,
+			"search_s": 205.10000000000002,
 			"searched": "search",
 			"surfaces": 4,
 			"surfaces_ceiling": 1,
@@ -565,7 +569,7 @@
 		}
 	},
 	"source": {
-		"deriver": "1bdf0b47f70e9224d9d566f1845a92a1d4308ee3cd0517c3cbb9ba17fbe19bb0",
+		"deriver": "b4575b046ecc9118a39523e73032bd3f715e7eb6838f72b544f2878916150dc6",
 		"generator": "982284cdb068551ccdcb6314196142ea35cb60f77f2e31c83199e933748e2026",
 		"outside": [
 			{

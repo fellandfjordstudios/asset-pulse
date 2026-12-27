@@ -324,7 +324,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 30,
+				"candidates": 0,
 				"trace": "plant__birch-clump#1.trace.jsonl"
 			}
 		}
@@ -344,20 +344,20 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 2,
+					"cost": 2.0,
 					"holds": false,
 					"judge": "impostor",
 					"picture": -1.0,
-					"px_over": 39205,
+					"px_over": 39205.0,
 					"route": "impostor",
-					"value": 32
+					"value": 32.0
 				},
 				{
-					"cost": 15992,
+					"cost": 15992.0,
 					"holds": false,
 					"judge": "drawn",
 					"picture": 0.00398,
-					"px_over": 1,
+					"px_over": 1.0,
 					"route": "kit",
 					"value": 1.0
 				},
@@ -366,21 +366,21 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00453,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "reduce",
-					"value": 0.9485439999999999
+					"value": 0.948544
 				},
 				{
-					"cost": 11744,
+					"cost": 11744.0,
 					"holds": false,
 					"judge": "drawn",
 					"picture": 0.01617,
-					"px_over": 11805,
+					"px_over": 11805.0,
 					"route": "thin",
 					"value": 0.7
 				}
 			],
-			"cap": 0.0004629629629629629,
+			"cap": 0.00046296296296296,
 			"chain": "error",
 			"chains": {
 				"error": "kept"
@@ -390,18 +390,18 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"pixel_m": 0.0054989999999999995
 			},
 			"error": 0.0018518518518518517,
 			"every_piece": true,
-			"fraction": 0.9485439999999999,
+			"fraction": 0.948544,
 			"from_rung": 0,
 			"judged": "752c05fed8ad76035c0b52896c7d01fc6eaac41969ac04d40fe397ee8b5ad82c",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE (every piece) to its error cap 0.25x the band's (0.949 kept)",
-				"looked": 1,
+				"looked": 1.0,
 				"order": [
 					"kit",
 					"child",
@@ -413,7 +413,7 @@
 			},
 			"measured": {
 				"cost": 16334,
-				"coverage_rel": -0.0016400000000000002,
+				"coverage_rel": -0.00164,
 				"floor": 0.00453,
 				"part_shift": {
 					"bark": -0.01051,
@@ -443,14 +443,14 @@
 				"THIN: none holds at 0.0019 -- the finest tried (0.700) fails at {} seed 314: the picture changes at the drawn size: 11805 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 1.00), one pixel 0.00550 m; coverage changes +0.0319 against 0.0232 allowed (a one-pixel shrink all round)",
 				"MERGED: not searched -- the look past the first that held (REDUCE (every piece) to its error cap 0.25x the band's (0.949 kept)) is 1 route(s), and the one looked at did not improve on it"
 			],
-			"peak_mb": 1735.0,
+			"peak_mb": 423.0,
 			"route": "reduce",
 			"routes": {
-				"carry": 9,
-				"reduce": 9
+				"carry": 9.0,
+				"reduce": 9.0
 			},
-			"search_s": 604.0,
-			"searched": "search",
+			"search_s": 30.1,
+			"searched": "replay",
 			"surfaces": 2,
 			"surfaces_ceiling": 2,
 			"verdict": {
@@ -458,7 +458,7 @@
 				"configurations": 45,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.5
@@ -467,7 +467,7 @@
 	},
 	"source": {
 		"children": "4ef80061a1f373b1cf367a0988e11afb8ab64e09c99cb79912d435295ab1f839",
-		"deriver": "ec31774d218b7d1e650b48b06833f5185ca7a314ca82090e0eabacaf987088dd",
+		"deriver": "5c62c03798890fa334e5d88bff2fcfda9b7f4141c4806eabdcb0e612052c542c",
 		"generator": "05cdf1d89ffebadcb9c0869de644e46c662f798f7b9ca534d913fdeb1c23fd94",
 		"outside": [
 			{

@@ -20,7 +20,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 1,
+				"candidates": 0,
 				"trace": "built__hanging-lamp#1.trace.jsonl"
 			},
 			"2": {
@@ -58,7 +58,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00398,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "reduce",
 					"value": 0.8511799999999999
 				}
@@ -74,7 +74,7 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"pixel_m": 0.001284
 			},
 			"error": 0.0022462184077885116,
@@ -109,7 +109,7 @@
 				"part_shift": {
 					"brass": 0.00042,
 					"chimney": 0.00031,
-					"enamel": 0.0014800000000000002,
+					"enamel": 0.00148,
 					"iron": -0.00108,
 					"rim": -0.00055,
 					"wick": 1e-05,
@@ -125,13 +125,13 @@
 				"REDUCE from rung 0 at {} seed 314: element 2's part 'brass' is 103 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 1 more groups)",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 311.0,
+			"peak_mb": 284.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 7.0
 			},
-			"search_s": 3.3000000000000003,
-			"searched": "recheck",
+			"search_s": 0.7000000000000001,
+			"searched": "replay",
 			"surfaces": 7,
 			"surfaces_ceiling": 7,
 			"verdict": {
@@ -185,7 +185,7 @@
 				]
 			},
 			"material_transfer": {
-				"checked_at": 1,
+				"checked_at": 1.0,
 				"checks": [
 					{
 						"holds": true,
@@ -203,12 +203,12 @@
 						"variance_after": [
 							0.08085760474205017,
 							0.08921580016613007,
-							0.10277828574180603
+							0.10277828574180604
 						],
 						"variance_before": [
 							0.08085760474205017,
 							0.08921580016613007,
-							0.10277828574180603
+							0.10277828574180604
 						]
 					}
 				],
@@ -217,10 +217,10 @@
 			"materials": "merged",
 			"measured": {
 				"cost": 2249,
-				"coverage_rel": -0.005900000000000001,
+				"coverage_rel": -0.0059,
 				"floor": 0.00398,
 				"part_shift": {},
-				"picture": 0.007970000000000001
+				"picture": 0.00797
 			},
 			"measured_of": 2,
 			"not_taken": [
@@ -228,10 +228,10 @@
 				"REDUCE (every piece) each group to its own cap, 0.0625x the band's at the finest (0.851 kept), carried from rung 1 held at 7504: rung 2 requires KIT (`required_routes`)",
 				"KIT (its own build at 2 of the band's pixels) held at 2249, the same cost as the route taken, found first"
 			],
-			"peak_mb": 303.0,
+			"peak_mb": 283.0,
 			"route": "kit",
-			"search_s": 1.4000000000000001,
-			"searched": "recheck",
+			"search_s": 0.4,
+			"searched": "replay",
 			"surfaces": 5,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -247,7 +247,7 @@
 		}
 	},
 	"source": {
-		"deriver": "1bdf0b47f70e9224d9d566f1845a92a1d4308ee3cd0517c3cbb9ba17fbe19bb0",
+		"deriver": "b4575b046ecc9118a39523e73032bd3f715e7eb6838f72b544f2878916150dc6",
 		"generator": "71d9d7a9fccfdebd4738e8d23035163a542710076272a25c6791be8bc6916640",
 		"outside": [
 			{

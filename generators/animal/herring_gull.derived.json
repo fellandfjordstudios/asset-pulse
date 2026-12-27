@@ -41,15 +41,15 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 2,
+				"candidates": 0,
 				"trace": "animal__herring-gull#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 3,
+				"candidates": 0,
 				"trace": "animal__herring-gull#2.trace.jsonl"
 			},
 			"3": {
-				"candidates": 3,
+				"candidates": 0,
 				"trace": "animal__herring-gull#3.trace.jsonl"
 			}
 		}
@@ -60,7 +60,7 @@
 	},
 	"replay": {
 		"1": "83b31c52864e0ea1777966483a2275a0c29a25a79a96a398791c2a034254c23f",
-		"2": "2c19bf1008c0686ffbe6d640f979928c478ac3f6cb33efcf5e55bd81b0c6c4d3",
+		"2": "948aaef791c0dc5e96bda79d8a38457de5a5934fa0a96f58742a309db86b018a",
 		"3": "c7aaabf1b14e66b9570081cd36b8eb637d7559a8570fb85a1a7e2268e4437afe"
 	},
 	"rungs": {
@@ -72,10 +72,10 @@
 					"cost": 26833,
 					"holds": false,
 					"judge": "drawn",
-					"picture": 0.010270000000000001,
-					"px_over": 129,
+					"picture": 0.012870000000000001,
+					"px_over": 129.0,
 					"route": "kit",
-					"value": 1.0
+					"value": {}
 				}
 			],
 			"checked_at": 4,
@@ -83,42 +83,27 @@
 				"excess": 0.8906000000000001,
 				"holds": false,
 				"judge": "drawn",
-				"over": 129,
+				"over": 129.0,
 				"pixel_m": 0.001439
 			},
-			"error": 0.0023662055224713085,
+			"error": 0.0023662055224713,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "c4d0449deaee15d14e3e6889151659b81984d5e76e4e8fd8b4d7871ea7ac1ad8",
+			"judged": "9d3e5c6fef4f68dd76812c95716d54d9ff6ddd327eaed4c5b0ea0440f5953729",
 			"keep": {},
 			"measured": {
 				"cost": 26833,
-				"coverage_rel": -0.01366,
+				"coverage_rel": -0.027500000000000004,
 				"floor": 0.00398,
-				"part_shift": {
-					"bill": 0.0006100000000000001,
-					"black": 0.00305,
-					"claw": 0.00012000000000000002,
-					"contour_grey": -0.15063000000000001,
-					"contour_white": -0.40927,
-					"eye": 6.000000000000001e-05,
-					"gonys": 9e-05,
-					"legs": 0.00318,
-					"mantle": 0.11128,
-					"orbital": 2e-05,
-					"pupil": 1e-05,
-					"quill_black": -0.014020000000000001,
-					"quill_white": -0.0015700000000000002,
-					"underwing": 0.014940000000000002,
-					"white": 0.43222000000000005
-				},
-				"picture": 0.010270000000000001
+				"part_shift": {},
+				"picture": 0.012870000000000001
 			},
+			"measured_of": 1,
 			"miss": {
 				"cost_of_ceiling": 0.8331677327206111,
 				"judge": "drawn",
-				"picture_over": 4.340282322253151,
-				"px_over": 129,
+				"picture_over": 5.4390879734564805,
+				"px_over": 129.0,
 				"route": "kit",
 				"tier": 3
 			},
@@ -126,12 +111,12 @@
 				"IMPOSTOR: not offered -- rung 1 requires KIT (`required_routes`)",
 				"KIT: none holds at 0.0024 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 129 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.89), one pixel 0.00144 m; part 'white' changes its share of the picture by +0.4322 against 0.0252 allowed (its colour's share of the subject); part 'mantle' changes its share of the picture by +0.1113 against 0.0252 allowed (its colour's share of the subject); part 'contour_white' changes its share of the picture by -0.4093 against 0.0252 allowed (its colour's share of the subject); part 'contour_grey' changes its share of the picture by -0.1506 against 0.0252 allowed (its colour's share of the subject)"
 			],
-			"peak_mb": 483.0,
+			"peak_mb": 476.0,
 			"required": "kit",
 			"route": "kit",
-			"search_s": 26.8,
-			"searched": "search",
-			"surfaces": 15,
+			"search_s": 42.5,
+			"searched": "recheck",
+			"surfaces": 11,
 			"surfaces_ceiling": 15,
 			"tolerance": 0.0023662055224713085,
 			"verdict": {
@@ -139,10 +124,10 @@
 				"configurations": 4,
 				"holds": false,
 				"judge": "drawn",
-				"over": 129,
+				"over": 129.0,
 				"tolerance": 0.0,
 				"unit": "pixels over",
-				"worst": 129
+				"worst": 129.0
 			}
 		},
 		"2": {
@@ -153,10 +138,10 @@
 					"cost": 12586,
 					"holds": false,
 					"judge": "drawn",
-					"picture": 0.01246,
-					"px_over": 2,
+					"picture": 0.013280000000000002,
+					"px_over": 2.0,
 					"route": "kit",
-					"value": 1.0
+					"value": {}
 				}
 			],
 			"checked_at": 4,
@@ -164,13 +149,13 @@
 				"excess": 0.5625,
 				"holds": false,
 				"judge": "drawn",
-				"over": 2,
+				"over": 2.0,
 				"pixel_m": 0.005757
 			},
-			"error": 0.009464822089885234,
+			"error": 0.00946482208988523,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "64668457e4545b47e55dbfe8ef23d638082a441dd07596871d7bb21a45834b73",
+			"judged": "65232196bc847953310bcef1ecb0c36551d9fcb08277cc01afc1328df7a20dce",
 			"keep": {},
 			"material_transfer": {
 				"checked_at": 4,
@@ -178,130 +163,116 @@
 					{
 						"holds": true,
 						"mean_after": [
-							0.5361344218254089,
-							0.5424822568893433,
-							0.5506336688995361
+							0.567858099937439,
+							0.563885509967804,
+							0.5628782510757446
 						],
 						"mean_before": [
-							0.5361344218254089,
-							0.5424822568893433,
-							0.5506336688995361
+							0.567858099937439,
+							0.563885509967804,
+							0.5628782510757446
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.06703934073448181,
-							0.06751483678817749,
-							0.06788420677185059
+							0.0710631012916565,
+							0.06986773014068604,
+							0.06789296865463257
 						],
 						"variance_before": [
-							0.06703934073448181,
-							0.06751483678817749,
-							0.06788420677185059
+							0.0710631012916565,
+							0.06986773014068604,
+							0.06789296865463257
 						]
 					},
 					{
 						"holds": true,
 						"mean_after": [
-							0.5362768769264221,
-							0.5425565838813782,
-							0.5506983399391174
+							0.5678606033325195,
+							0.5638900995254517,
+							0.5628861784934998
 						],
 						"mean_before": [
-							0.5362768769264221,
-							0.5425565838813782,
-							0.5506983399391174
+							0.5678606033325195,
+							0.5638900995254517,
+							0.5628861784934998
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.06703627109527588,
-							0.06750291585922241,
-							0.06787163019180298
+							0.07105287909507751,
+							0.0698530375957489,
+							0.06788769364356995
 						],
 						"variance_before": [
-							0.06703627109527588,
-							0.06750291585922241,
-							0.06787163019180298
+							0.07105287909507751,
+							0.0698530375957489,
+							0.06788769364356995
 						]
 					},
 					{
 						"holds": true,
 						"mean_after": [
-							0.5361701846122742,
-							0.5424766540527344,
-							0.5507238507270813
+							0.5678601861000061,
+							0.5638957619667053,
+							0.5628929734230042
 						],
 						"mean_before": [
-							0.5361701846122742,
-							0.5424766540527344,
-							0.5507238507270813
+							0.5678601861000061,
+							0.5638957619667053,
+							0.5628929734230042
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.06703826785087585,
-							0.06752485036849976,
-							0.0678510069847107
+							0.07105350494384766,
+							0.0698418915271759,
+							0.06788268685340881
 						],
 						"variance_before": [
-							0.06703826785087585,
-							0.06752485036849976,
-							0.0678510069847107
+							0.07105350494384766,
+							0.0698418915271759,
+							0.06788268685340881
 						]
 					},
 					{
 						"holds": true,
 						"mean_after": [
-							0.546322762966156,
-							0.554938554763794,
-							0.5632838010787964
+							0.597776472568512,
+							0.5955730676651001,
+							0.5942532420158386
 						],
 						"mean_before": [
-							0.546322762966156,
-							0.554938554763794,
-							0.5632838010787964
+							0.597776472568512,
+							0.5955730676651001,
+							0.5942532420158386
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.07336345314979553,
-							0.07493016123771667,
-							0.07545721530914307
+							0.08186224102973938,
+							0.08315104246139526,
+							0.0824211835861206
 						],
 						"variance_before": [
-							0.07336345314979553,
-							0.07493016123771667,
-							0.07545721530914307
+							0.08186224102973938,
+							0.08315104246139526,
+							0.0824211835861206
 						]
 					}
 				],
 				"holds": true
 			},
+			"materials": "merged",
 			"measured": {
 				"cost": 12586,
-				"coverage_rel": -0.029160000000000002,
+				"coverage_rel": -0.05129,
 				"floor": 0.00398,
-				"part_shift": {
-					"bill": 0.0008100000000000001,
-					"black": 0.00062,
-					"claw": 0.0007700000000000001,
-					"contour_grey": -0.15063000000000001,
-					"contour_white": -0.40927,
-					"eye": 6.000000000000001e-05,
-					"gonys": 0.0005700000000000001,
-					"legs": 0.00561,
-					"mantle": 0.11888000000000001,
-					"orbital": 2e-05,
-					"pupil": 1e-05,
-					"quill_black": -0.014020000000000001,
-					"quill_white": -0.0015700000000000002,
-					"underwing": 0.01981,
-					"white": 0.42021000000000003
-				},
-				"picture": 0.01246
+				"part_shift": {},
+				"picture": 0.013280000000000002
 			},
+			"measured_of": 1,
 			"miss": {
 				"cost_of_ceiling": 1.5632840640914172,
 				"judge": "drawn",
-				"picture_over": 1.3164536936532194,
-				"px_over": 2,
+				"picture_over": 1.4030902930750206,
+				"px_over": 2.0,
 				"route": "kit",
 				"tier": 3
 			},
@@ -310,11 +281,11 @@
 				"KIT: none holds at 0.0095 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 2 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.56), one pixel 0.00576 m; part 'white' changes its share of the picture by +0.4202 against 0.0531 allowed (its colour's share of the subject); part 'mantle' changes its share of the picture by +0.1189 against 0.0531 allowed (its colour's share of the subject); part 'contour_white' changes its share of the picture by -0.4093 against 0.0531 allowed (its colour's share of the subject); part 'contour_grey' changes its share of the picture by -0.1506 against 0.0531 allowed (its colour's share of the subject)",
 				"KIT at 2 pixels: none holds at 0.0095 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 2 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.56), one pixel 0.00576 m; part 'white' changes its share of the picture by +0.4202 against 0.0531 allowed (its colour's share of the subject); part 'mantle' changes its share of the picture by +0.1189 against 0.0531 allowed (its colour's share of the subject); part 'contour_white' changes its share of the picture by -0.4093 against 0.0531 allowed (its colour's share of the subject); part 'contour_grey' changes its share of the picture by -0.1506 against 0.0531 allowed (its colour's share of the subject)"
 			],
-			"peak_mb": 495.0,
+			"peak_mb": 476.0,
 			"required": "kit",
 			"route": "kit",
-			"search_s": 82.7,
-			"searched": "search",
+			"search_s": 39.2,
+			"searched": "recheck",
 			"surfaces": 2,
 			"surfaces_ceiling": 1,
 			"tolerance": 0.009464822089885234,
@@ -323,14 +294,14 @@
 				"configurations": 4,
 				"holds": false,
 				"judge": "drawn",
-				"over": 2,
+				"over": 2.0,
 				"tolerance": 0.0,
 				"unit": "pixels over",
-				"worst": 2
+				"worst": 2.0
 			}
 		},
 		"3": {
-			"atlas_bytes": 2359296,
+			"atlas_bytes": 2359296.0,
 			"atlas_profiles": {
 				"native-desktop": {
 					"budget_mb": 2048.0,
@@ -355,18 +326,18 @@
 			"candidates": [
 				{
 					"cost": 2,
-					"holds": false,
+					"holds": true,
 					"judge": "impostor",
 					"picture": -1.0,
-					"px_over": 1,
+					"px_over": null,
 					"route": "impostor",
-					"value": 8
+					"value": 12.0
 				}
 			],
 			"checked_at": 4,
-			"draw_calls": 1,
+			"draw_calls": 1.0,
 			"drawn": {
-				"excess": 0.44830000000000003,
+				"excess": 0.4483,
 				"judge": "drawn",
 				"why": "an impostor is judged at the drawn size, its frames blended"
 			},
@@ -385,14 +356,14 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 3, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 488.0,
+			"peak_mb": 476.0,
 			"route": "impostor",
-			"search_s": 17.7,
-			"searched": "search",
+			"search_s": 16.2,
+			"searched": "replay",
 			"source_pixel_scale": 32.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
-			"tiles": 12,
+			"tiles": 12.0,
 			"verdict": {
 				"code": "f4607a34c9c8fdb3",
 				"configurations": 4,
@@ -401,17 +372,17 @@
 				"over": null,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
-				"worst": 0.44830000000000003
+				"worst": 0.4483
 			}
 		}
 	},
 	"source": {
-		"deriver": "1bdf0b47f70e9224d9d566f1845a92a1d4308ee3cd0517c3cbb9ba17fbe19bb0",
+		"deriver": "b4575b046ecc9118a39523e73032bd3f715e7eb6838f72b544f2878916150dc6",
 		"generator": "7fc15bf50d1e179cd05c0470b8e6d045faf68558a232486eac4d68a740a97d15",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "9c05e9ced70b2cd1063b762251a50373ffa29c3aad1e8797ba909a408046c9b8",
+				"hash": "d35ef25e8098527a1e8dc08fe1831514663c09e91fdca8945752347053321ce1",
 				"id": "sculpt-kit",
 				"kind": "kit"
 			},

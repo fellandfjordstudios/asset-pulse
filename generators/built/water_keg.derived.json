@@ -72,11 +72,11 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 37,
+				"candidates": 0,
 				"trace": "built__water-keg#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 8,
+				"candidates": 0,
 				"trace": "built__water-keg#2.trace.jsonl"
 			}
 		}
@@ -97,11 +97,11 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 13374,
+					"cost": 13374.0,
 					"holds": false,
 					"judge": "drawn",
 					"picture": 0.00449,
-					"px_over": 1,
+					"px_over": 1.0,
 					"route": "kit",
 					"value": 1.0
 				},
@@ -110,12 +110,12 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.0045000000000000005,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "reduce",
 					"value": 0.608982
 				}
 			],
-			"cap": 0.0004210002033487913,
+			"cap": 0.00042100020334879,
 			"chain": "group",
 			"chains": {
 				"error": "kept",
@@ -126,7 +126,7 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"pixel_m": 0.0012799999999999999
 			},
 			"error": 0.0033680016267903304,
@@ -134,18 +134,18 @@
 			"fraction": 0.608982,
 			"from_rung": 0,
 			"group_caps": {
-				"0:0": 0.0016840008133951652,
-				"100:2": 0.0033680016267903304,
-				"101:2": 0.0033680016267903304,
-				"102:2": 0.0016840008133951652,
-				"200:3": 0.0033680016267903304,
-				"220:4": 0.0033680016267903304
+				"0:0": 0.00168400081339516,
+				"100:2": 0.00336800162679033,
+				"101:2": 0.00336800162679033,
+				"102:2": 0.00168400081339516,
+				"200:3": 0.00336800162679033,
+				"220:4": 0.00336800162679033
 			},
 			"judged": "0038f29bd4d3e4ac5f90e20bb236b84da9a2425038fd43dde1417c08c6748c60",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE (every piece) each group to its own cap, 0.125x the band's at the finest (0.609 kept)",
-				"looked": 0,
+				"looked": 0.0,
 				"order": [
 					"kit",
 					"child",
@@ -160,18 +160,18 @@
 			},
 			"measured": {
 				"cost": 14048,
-				"coverage_rel": -0.0018200000000000002,
-				"floor": 0.0045000000000000005,
+				"coverage_rel": -0.00182,
+				"floor": 0.0045,
 				"part_shift": {
 					"binding": -0.0001,
 					"bung": -0.00054,
 					"eye": 2e-05,
-					"head": 0.0006100000000000001,
+					"head": 0.00061,
 					"hoop": -0.00093,
 					"rope": -0.00055,
 					"stave": 0.00118
 				},
-				"picture": 0.0045000000000000005
+				"picture": 0.0045
 			},
 			"measured_of": 1,
 			"not_taken": [
@@ -181,13 +181,13 @@
 				"REDUCE from rung 0 at {} seed 314: element 0's part 'stave' is 22 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 2 more groups)",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 427.0,
+			"peak_mb": 306.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 57
+				"reduce": 57.0
 			},
-			"search_s": 228.5,
-			"searched": "search",
+			"search_s": 10.9,
+			"searched": "replay",
 			"surfaces": 7,
 			"surfaces_ceiling": 7,
 			"verdict": {
@@ -195,14 +195,14 @@
 				"configurations": 9,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.5
 			}
 		},
 		"2": {
-			"atlas_bytes": 16777216,
+			"atlas_bytes": 16777216.0,
 			"atlas_profiles": {
 				"native-desktop": {
 					"budget_mb": 2048.0,
@@ -227,16 +227,16 @@
 			"candidates": [
 				{
 					"cost": 2,
-					"holds": false,
+					"holds": true,
 					"judge": "impostor",
 					"picture": -1.0,
-					"px_over": 1,
+					"px_over": null,
 					"route": "impostor",
-					"value": 16
+					"value": 16.0
 				}
 			],
 			"checked_at": 9,
-			"draw_calls": 1,
+			"draw_calls": 1.0,
 			"drawn": {
 				"excess": 0.4998,
 				"judge": "drawn",
@@ -257,14 +257,14 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 2, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 427.0,
+			"peak_mb": 308.0,
 			"route": "impostor",
-			"search_s": 11.600000000000001,
-			"searched": "search",
+			"search_s": 3.5,
+			"searched": "replay",
 			"source_pixel_scale": 4.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
-			"tiles": 16,
+			"tiles": 16.0,
 			"verdict": {
 				"code": "f4607a34c9c8fdb3",
 				"configurations": 9,
@@ -278,7 +278,7 @@
 		}
 	},
 	"source": {
-		"deriver": "1bdf0b47f70e9224d9d566f1845a92a1d4308ee3cd0517c3cbb9ba17fbe19bb0",
+		"deriver": "b4575b046ecc9118a39523e73032bd3f715e7eb6838f72b544f2878916150dc6",
 		"generator": "938778e7a56d1887172adaa836e8df763bb8c1b8095895adcafbae0993a97466",
 		"outside": [
 			{

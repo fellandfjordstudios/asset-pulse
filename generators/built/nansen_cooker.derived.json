@@ -30,15 +30,15 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 37,
+				"candidates": 0,
 				"trace": "built__nansen-cooker#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 53,
+				"candidates": 0,
 				"trace": "built__nansen-cooker#2.trace.jsonl"
 			},
 			"3": {
-				"candidates": 3,
+				"candidates": 0,
 				"trace": "built__nansen-cooker#3.trace.jsonl"
 			}
 		}
@@ -60,11 +60,11 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 10072,
+					"cost": 10072.0,
 					"holds": false,
 					"judge": "drawn",
 					"picture": 0.00412,
-					"px_over": 2,
+					"px_over": 2.0,
 					"route": "kit",
 					"value": 1.0
 				},
@@ -73,16 +73,16 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00412,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "reduce",
 					"value": 0.25959099999999996
 				}
 			],
-			"cap": 0.0009259259259259259,
+			"cap": 0.00092592592592592,
 			"chain": "group",
 			"chain_beaten": {
 				"chain": "fraction",
-				"cost": 12968,
+				"cost": 12968.0,
 				"fraction": 0.48999999999999994
 			},
 			"chains": {
@@ -94,26 +94,26 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"pixel_m": 0.0014739999999999998
 			},
 			"error": 0.0018518518518518517,
 			"fraction": 0.25959099999999996,
 			"from_rung": 0,
 			"group_caps": {
-				"100:0": 0.0018518518518518517,
-				"101:0": 0.0018518518518518517,
-				"102:0": 0.014814814814814814,
-				"103:0": 0.014814814814814814,
-				"104:0": 0.0018518518518518517,
-				"110:0": 0.0018518518518518517,
-				"111:0": 0.0018518518518518517
+				"100:0": 0.00185185185185185,
+				"101:0": 0.00185185185185185,
+				"102:0": 0.01481481481481481,
+				"103:0": 0.01481481481481481,
+				"104:0": 0.00185185185185185,
+				"110:0": 0.00185185185185185,
+				"111:0": 0.00185185185185185
 			},
 			"judged": "4690faa3fd6e6d690b026b68d6f2c71fb29ec029f3ceb6f5242e3058b26b0a17",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE each group to its own cap, 0.5x the band's at the finest (0.260 kept)",
-				"looked": 0,
+				"looked": 0.0,
 				"order": [
 					"kit",
 					"child",
@@ -128,13 +128,13 @@
 			},
 			"measured": {
 				"cost": 6780,
-				"coverage_rel": -0.0032700000000000003,
+				"coverage_rel": -0.00327,
 				"floor": 0.00412,
 				"part_shift": {
-					"aluminium": 0.0013100000000000002,
+					"aluminium": 0.00131,
 					"brass": 0.00051,
 					"iron": 7.000000000000001e-05,
-					"rim": -0.0019500000000000001,
+					"rim": -0.00195,
 					"soot": 7.000000000000001e-05
 				},
 				"picture": 0.00412
@@ -147,13 +147,13 @@
 				"CHILD: no welded child has a coarser rung at slot 1: {\"built/nansen-cooker-cup\":0,\"built/nansen-cooker-vessel\":0}",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 410.0,
+			"peak_mb": 320.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 43
+				"reduce": 43.0
 			},
-			"search_s": 130.6,
-			"searched": "search",
+			"search_s": 6.9,
+			"searched": "replay",
 			"surfaces": 5,
 			"surfaces_ceiling": 5,
 			"verdict": {
@@ -161,7 +161,7 @@
 				"configurations": 3,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.5
@@ -171,13 +171,13 @@
 			"budget": 9779,
 			"candidates": [
 				{
-					"cost": 2,
+					"cost": 2.0,
 					"holds": false,
 					"judge": "impostor",
 					"picture": -1.0,
-					"px_over": 8,
+					"px_over": 8.0,
 					"route": "impostor",
-					"value": 32
+					"value": 32.0
 				},
 				{
 					"cost": 5986,
@@ -195,11 +195,11 @@
 					}
 				},
 				{
-					"cost": 6780,
+					"cost": 6780.0,
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00412,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "reduce",
 					"value": 0.25959099999999996
 				}
@@ -225,7 +225,7 @@
 			"look_past": {
 				"beaten": false,
 				"first": "KIT (its own build at the rung's pixel, keeping rivet 0.031, support 0.031, fitting 0.031, vessel 0.031, cup 0.031)",
-				"looked": 1,
+				"looked": 1.0,
 				"order": [
 					"kit",
 					"child",
@@ -239,7 +239,7 @@
 				]
 			},
 			"material_transfer": {
-				"checked_at": 3,
+				"checked_at": 3.0,
 				"checks": [
 					{
 						"holds": true,
@@ -255,14 +255,14 @@
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.013862192630767822,
-							0.022328495979309082,
-							0.038824379444122314
+							0.01386219263076782,
+							0.02232849597930908,
+							0.03882437944412231
 						],
 						"variance_before": [
-							0.013862192630767822,
-							0.022328495979309082,
-							0.038824379444122314
+							0.01386219263076782,
+							0.02232849597930908,
+							0.03882437944412231
 						]
 					},
 					{
@@ -279,14 +279,14 @@
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.013861894607543945,
+							0.01386189460754394,
 							0.02232915163040161,
-							0.038823843002319336
+							0.03882384300231933
 						],
 						"variance_before": [
-							0.013861894607543945,
+							0.01386189460754394,
 							0.02232915163040161,
-							0.038823843002319336
+							0.03882384300231933
 						]
 					},
 					{
@@ -303,13 +303,13 @@
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.013862073421478271,
-							0.022329390048980713,
+							0.01386207342147827,
+							0.02232939004898071,
 							0.03882431983947754
 						],
 						"variance_before": [
-							0.013862073421478271,
-							0.022329390048980713,
+							0.01386207342147827,
+							0.02232939004898071,
 							0.03882431983947754
 						]
 					}
@@ -319,7 +319,7 @@
 			"materials": "merged",
 			"measured": {
 				"cost": 5986,
-				"coverage_rel": -0.014230000000000001,
+				"coverage_rel": -0.01423,
 				"floor": 0.00412,
 				"part_shift": {},
 				"picture": 0.00412
@@ -351,10 +351,10 @@
 				"REDUCE, MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel, keeping rivet 0.031, support 0.031, fitting 0.031, vessel 0.031, cup 0.031)) is 1 route(s), and the one looked at did not improve on it",
 				"REDUCE each group to its own cap, 0.125x the band's at the finest (0.260 kept), carried from rung 1 held at 6780, dearer than the 5986 taken"
 			],
-			"peak_mb": 410.0,
+			"peak_mb": 320.0,
 			"route": "kit",
-			"search_s": 78.0,
-			"searched": "search",
+			"search_s": 3.0,
+			"searched": "replay",
 			"surfaces": 2,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -369,7 +369,7 @@
 			}
 		},
 		"3": {
-			"atlas_bytes": 9437184,
+			"atlas_bytes": 9437184.0,
 			"atlas_profiles": {
 				"native-desktop": {
 					"budget_mb": 2048.0,
@@ -394,16 +394,16 @@
 			"candidates": [
 				{
 					"cost": 2,
-					"holds": false,
+					"holds": true,
 					"judge": "impostor",
 					"picture": -1.0,
-					"px_over": 4,
+					"px_over": null,
 					"route": "impostor",
-					"value": 8
+					"value": 12.0
 				}
 			],
 			"checked_at": 3,
-			"draw_calls": 1,
+			"draw_calls": 1.0,
 			"drawn": {
 				"excess": 0.5,
 				"judge": "drawn",
@@ -424,14 +424,14 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 3, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 410.0,
+			"peak_mb": 320.0,
 			"route": "impostor",
-			"search_s": 3.8000000000000003,
-			"searched": "search",
+			"search_s": 2.2,
+			"searched": "replay",
 			"source_pixel_scale": 32.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
-			"tiles": 12,
+			"tiles": 12.0,
 			"verdict": {
 				"code": "f4607a34c9c8fdb3",
 				"configurations": 3,
@@ -446,7 +446,7 @@
 	},
 	"source": {
 		"children": "856be8778a1cdbcd8bd4b788d792ea8eadc6e0957ed55048c2858c29189e9863",
-		"deriver": "1bdf0b47f70e9224d9d566f1845a92a1d4308ee3cd0517c3cbb9ba17fbe19bb0",
+		"deriver": "b4575b046ecc9118a39523e73032bd3f715e7eb6838f72b544f2878916150dc6",
 		"generator": "49b49c58df9575a4f72061eba1b4ed907106648e5c0470ecc0626923287da87c",
 		"outside": [
 			{

@@ -44,7 +44,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 1,
+				"candidates": 0,
 				"trace": "built__supply-depot-ballast#1.trace.jsonl"
 			},
 			"2": {
@@ -87,7 +87,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.004050000000000001,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "reduce",
 					"value": 0.16806999999999994
 				}
@@ -105,7 +105,7 @@
 				"excess": 0.25,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"pixel_m": 0.00132
 			},
 			"error": 0.005186722505257109,
@@ -130,10 +130,10 @@
 			},
 			"measured": {
 				"cost": 444,
-				"coverage_rel": -0.009210000000000001,
+				"coverage_rel": -0.00921,
 				"floor": 0.00398,
 				"part_shift": {},
-				"picture": 0.004050000000000001
+				"picture": 0.00405
 			},
 			"measured_of": 2,
 			"not_taken": [
@@ -141,13 +141,13 @@
 				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel)) is 1 route(s)",
 				"KIT (its own build at the rung's pixel) held at 1174, dearer than the 444 taken"
 			],
-			"peak_mb": 311.0,
+			"peak_mb": 279.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 1.0
 			},
-			"search_s": 6.1000000000000005,
-			"searched": "recheck",
+			"search_s": 0.5,
+			"searched": "replay",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -217,6 +217,9 @@
 					"impostor",
 					"merged",
 					"thin"
+				],
+				"skipped_by_prior": [
+					"THIN"
 				]
 			},
 			"measured": {
@@ -229,16 +232,17 @@
 			"measured_of": 3,
 			"not_taken": [
 				"KIT at 2 pixels: none holds at 0.0207 -- the finest tried (1.000) fails at {\"length_m\":0.15} seed 314: coverage changes -0.0585 against 0.0489 a derivation may change (its error read as a change of size)",
-				"MERGED, THIN: not searched -- the look past the first that held (KIT (its own build at the rung's pixel)) is 1 route(s)",
+				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 2 across 3 record(s), never held (tools/derive-prior.py --form solid --band 2)",
+				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel)) is 1 route(s)",
 				"KIT (its own build at the rung's pixel) held at 536, dearer than the 152 taken",
 				"REDUCE to 0.168, carried from rung 1 held at 350, dearer than the 152 taken"
 			],
-			"peak_mb": 313.0,
+			"peak_mb": 298.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 1
 			},
-			"search_s": 22.6,
+			"search_s": 26.0,
 			"searched": "search",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
@@ -326,12 +330,12 @@
 				"REDUCE to 0.168, carried from rung 1 held at 350, dearer than the 36 taken",
 				"REDUCE to 0.343, carried from rung 2 held at 152, dearer than the 36 taken"
 			],
-			"peak_mb": 313.0,
+			"peak_mb": 298.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 1
 			},
-			"search_s": 31.400000000000002,
+			"search_s": 33.5,
 			"searched": "search",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
@@ -348,7 +352,7 @@
 		}
 	},
 	"source": {
-		"deriver": "1bdf0b47f70e9224d9d566f1845a92a1d4308ee3cd0517c3cbb9ba17fbe19bb0",
+		"deriver": "b4575b046ecc9118a39523e73032bd3f715e7eb6838f72b544f2878916150dc6",
 		"generator": "50ca0b4043fb32c3c11448d0184ffc1e64f13e12f97aab35e7ebac8a4104674e",
 		"outside": [
 			{

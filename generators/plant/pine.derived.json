@@ -396,7 +396,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 21,
+				"candidates": 0,
 				"trace": "plant__pine#1.trace.jsonl"
 			}
 		}
@@ -428,16 +428,16 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00805,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "reduce",
 					"value": 0.276071
 				}
 			],
-			"cap": 0.00023148148148148146,
+			"cap": 0.00023148148148148,
 			"chain": "error",
 			"chain_beaten": {
 				"chain": "fraction",
-				"cost": 4998,
+				"cost": 4998.0,
 				"fraction": 0.48999999999999994
 			},
 			"chains": {
@@ -448,7 +448,7 @@
 				"excess": 0.4375,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"pixel_m": 0.007357
 			},
 			"error": 0.0018518518518518517,
@@ -459,7 +459,7 @@
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE (every piece) to its error cap 0.125x the band's (0.276 kept)",
-				"looked": 0,
+				"looked": 0.0,
 				"order": [
 					"kit",
 					"child",
@@ -477,8 +477,8 @@
 				"coverage_rel": -0.00555,
 				"floor": 0.00479,
 				"part_shift": {
-					"bark": -0.0041400000000000005,
-					"needle": 0.0041400000000000005
+					"bark": -0.00414,
+					"needle": 0.00414
 				},
 				"picture": 0.00805
 			},
@@ -490,14 +490,14 @@
 				"REDUCE from rung 0 at {\"branches_per_whorl\":2,\"branchlets_per_limb\":1,\"crown_duty_cycle\":0.2,\"height_m\":3.0,\"tuft_over_crown\":0.05,\"twigs_per_branchlet\":1,\"whorls\":40} seed 314: element 0's part 'bark' is 40 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's",
 				"THIN: skipped by the prior -- judged 3 times for crown subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form crown --band 1)"
 			],
-			"peak_mb": 1170.0,
+			"peak_mb": 344.0,
 			"route": "reduce",
 			"routes": {
-				"carry": 3,
-				"reduce": 4
+				"carry": 3.0,
+				"reduce": 4.0
 			},
-			"search_s": 372.40000000000003,
-			"searched": "search",
+			"search_s": 15.200000000000001,
+			"searched": "replay",
 			"surfaces": 2,
 			"surfaces_ceiling": 2,
 			"verdict": {
@@ -505,7 +505,7 @@
 				"configurations": 28,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.4375
@@ -514,7 +514,7 @@
 	},
 	"source": {
 		"children": "5cf7baf88ed59bc67eecaa13b6a28ff3282567d6ea1980d64dab79004339091e",
-		"deriver": "ec31774d218b7d1e650b48b06833f5185ca7a314ca82090e0eabacaf987088dd",
+		"deriver": "5c62c03798890fa334e5d88bff2fcfda9b7f4141c4806eabdcb0e612052c542c",
 		"generator": "55ea76bf3aa8ef74e9f9a040c17384cdbbfc8011868119cd16b6680cb2183beb"
 	}
 }
