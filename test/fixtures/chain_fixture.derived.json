@@ -13,7 +13,7 @@
 	],
 	"effort": "full",
 	"id": "fixture/chain",
-	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
+	"judge": "fd057434411a650e6d01cc63c780bdf0dfb512c24b29f571316d6fff6adc2737",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -27,11 +27,11 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 1,
 				"trace": "fixture__chain#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 0,
+				"candidates": 1,
 				"trace": "fixture__chain#2.trace.jsonl"
 			}
 		}
@@ -56,7 +56,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.03186,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.15625
 				}
@@ -76,13 +76,13 @@
 				"excess": 0.0,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.06
 			},
 			"error": 0.03,
 			"fraction": 0.15625,
 			"from_rung": 0,
-			"judged": "7fd8c2e4ae921f628f64d4130c0774e07a2f45d0570b5f2ab7c247b142d327df",
+			"judged": "cde7aca9c2dd218eeb91dec66f7326b5df55c0b8d7b713505a17229139d9ad0c",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE to its error cap 1.0x the band's (0.156 kept)",
@@ -98,7 +98,7 @@
 			},
 			"measured": {
 				"cost": 200,
-				"coverage_rel": -0.06152,
+				"coverage_rel": -0.061520000000000005,
 				"floor": 0.00398,
 				"part_shift": {
 					"base": 0.00011,
@@ -107,13 +107,13 @@
 				"picture": 0.03186
 			},
 			"measured_of": 1,
-			"peak_mb": 270.0,
+			"peak_mb": 281.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 2.0
 			},
-			"search_s": 0.1,
-			"searched": "replay",
+			"search_s": 1.2000000000000002,
+			"searched": "recheck",
 			"surfaces": 2,
 			"surfaces_ceiling": 2,
 			"verdict": {
@@ -138,7 +138,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.12744,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.3429999999999999
 				}
@@ -157,13 +157,13 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.24
 			},
 			"error": 0.12,
 			"fraction": 0.3429999999999999,
 			"from_rung": 1,
-			"judged": "f4f387110ada1808a73fcf1566c96035ff7999f6013d1a06629b5020b195af8e",
+			"judged": "bee0d121ac4efe858a01400961966c0c49f999a97c36bad9eeee5fd4e344a8b4",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE to 0.343",
@@ -191,13 +191,13 @@
 			"not_taken": [
 				"REDUCE to its error cap 0.25x the band's (0.156 kept), carried from rung 1 held at 200, dearer than the 112 taken"
 			],
-			"peak_mb": 267.0,
+			"peak_mb": 281.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 2.0
 			},
-			"search_s": 0.0,
-			"searched": "replay",
+			"search_s": 0.8,
+			"searched": "recheck",
 			"surfaces": 2,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -213,7 +213,7 @@
 		}
 	},
 	"source": {
-		"deriver": "b4575b046ecc9118a39523e73032bd3f715e7eb6838f72b544f2878916150dc6",
+		"deriver": "f328ba604ad8d2be5ba52ebfa5844fa2ff7613308eb174a0d433a280222e3d42",
 		"generator": "17af95c5696d564fed0328d0f68bd9b0599f23a69e9b23a5c397aa3270ed4810"
 	}
 }

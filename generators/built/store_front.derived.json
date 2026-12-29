@@ -324,11 +324,11 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 1,
+				"candidates": 14,
 				"trace": "built__store-front#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 0,
+				"candidates": 21,
 				"trace": "built__store-front#2.trace.jsonl"
 			},
 			"3": {
@@ -354,11 +354,11 @@
 			"budget": 39117,
 			"candidates": [
 				{
-					"cost": 51104.0,
+					"cost": 51104,
 					"holds": false,
 					"judge": "drawn",
 					"picture": -1.0,
-					"px_over": 5.0,
+					"px_over": 5,
 					"route": "kit",
 					"value": 0.7
 				},
@@ -383,7 +383,7 @@
 			"error": 0.0018518518518518517,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "bb2a7842097cb9ed06d99da30399fd09289a5698791ed2ee8eabd3d29fd9bcec",
+			"judged": "4cdebad9b5e9417d51b294e9cb563e51bd99392ccf63b3203ce78a6c1cc083c1",
 			"measured": {
 				"cost": 61207,
 				"coverage_rel": 0.0,
@@ -411,15 +411,16 @@
 			},
 			"measured_of": 1,
 			"not_taken": [
-				"IMPOSTOR: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)",
+				"IMPOSTOR: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)",
 				"KIT: none holds at 0.0019 -- the finest tried (1.000) fails at {\"door_open\":0.5,\"eave_overhang_m\":0.2,\"interior\":1} seed 314: the picture changes at the drawn size: 519 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.55), one pixel 0.01954 m",
 				"KIT keep below 1: none holds from 1/2 to 0.0312; the nearest, keep 0.7000, cover 1.00: 5 pixel(s) differ at the drawn size at {\"door_open\":0.5,\"interior\":1,\"length_m\":7.0} seed 314 (worst 0.56)",
-				"REDUCE from rung 0: rung 0 places its parts, and a composite is not simplified as their merge (fleet/composite-derivation.md)"
+				"REDUCE from rung 0: rung 0 places its parts, and a composite is not simplified as their merge (fleet/composite-derivation.md)",
+				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 2156.0,
+			"peak_mb": 2678.0,
 			"route": "merged",
-			"search_s": 407.8,
-			"searched": "recheck",
+			"search_s": 434.0,
+			"searched": "search",
 			"surfaces": 17,
 			"surfaces_ceiling": 17,
 			"verdict": {
@@ -427,7 +428,7 @@
 				"configurations": 35,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.0
@@ -441,25 +442,25 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.005370000000000001,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "kit",
 					"value": {}
 				},
 				{
-					"cost": 61207.0,
+					"cost": 61207,
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.0,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "merged",
 					"value": 1.0
 				},
 				{
-					"cost": 33433.0,
+					"cost": 33433,
 					"holds": true,
 					"judge": "drawn",
-					"picture": 0.00537,
-					"px_over": 0.0,
+					"picture": 0.005370000000000001,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.5462279999999999
 				}
@@ -469,18 +470,18 @@
 				"excess": 0.4375,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.080519
 			},
 			"error": 0.007407407407407407,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "64d5f3e0a27755a12bb0af2f483981973bbc96b33101234d31ee3d8ef2420b6f",
+			"judged": "6cc625afcf393eef849aa93134eabe810098a114b39a52ccb349a59fdaf3a74a",
 			"keep": {},
 			"look_past": {
 				"beaten": false,
 				"first": "KIT (its own build at 2 of the band's pixels)",
-				"looked": 1.0,
+				"looked": 1,
 				"order": [
 					"kit",
 					"child",
@@ -1358,11 +1359,11 @@
 				"REDUCE (every piece) each group to its own cap, 0.125x the band's at the finest (0.546 kept) held at 33433, dearer than the 13165 taken",
 				"MERGED (its parts at their own rungs, joined), carried from rung 1 held at 61207, dearer than the 13165 taken"
 			],
-			"peak_mb": 2169.0,
+			"peak_mb": 2979.0,
 			"pixel_scale": 2.0,
 			"route": "kit",
-			"search_s": 311.5,
-			"searched": "recheck",
+			"search_s": 747.1,
+			"searched": "search",
 			"surfaces": 3,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -1370,7 +1371,7 @@
 				"configurations": 35,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.4375
@@ -1436,7 +1437,7 @@
 			"group_caps": {
 				"1:0": 0.23703703703703702
 			},
-			"judged": "130f8196b1a4b53251af55b544df8e4aa638434e5524bb0c30f52fea1d9bc7b6",
+			"judged": "6f43f291451bd7a096d5f722a5aef4447bba1706b0e658d2cf72d07b49ba3e5b",
 			"look_past": {
 				"beaten": true,
 				"first": "KIT (its own build at 4 of the band's pixels)",
@@ -2313,12 +2314,12 @@
 				"KIT (its own build at 4 of the band's pixels) held at 2331, dearer than the 2077 taken",
 				"MERGED (its parts at their own rungs, joined), carried from rung 1 held at 61207, dearer than the 2077 taken"
 			],
-			"peak_mb": 2313.0,
+			"peak_mb": 2685.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 17
 			},
-			"search_s": 556.0,
+			"search_s": 503.40000000000003,
 			"searched": "search",
 			"surfaces": 3,
 			"surfaces_ceiling": 1,
@@ -2337,11 +2338,11 @@
 	"source": {
 		"children": "2c399ada192693c35f9e3c078941cd8542f761cbb08ccefc36f738e7199a97c8",
 		"deriver": "f328ba604ad8d2be5ba52ebfa5844fa2ff7613308eb174a0d433a280222e3d42",
-		"generator": "65b41c9ea03438ee7203d1701c2b6e62b254dfbb519823d0e9a5dde7225b203c",
+		"generator": "6f9c2e07313cff8b48018253110912dc7cb614084e5bfacff15d18a5bb11b860",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "87e765fde7c22bf14b62cd16b6259a5df2e1813c4917bf8d3078dd9b9bd13303",
+				"hash": "7946b553650fdbdcb332248de65528ceb31ed6db858a9c1feae07b9c5c2d41e8",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

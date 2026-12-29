@@ -18,12 +18,6 @@
 		},
 		{
 			"params": {
-				"tins": 0
-			},
-			"seed": 314
-		},
-		{
-			"params": {
 				"tins": 16
 			},
 			"seed": 314
@@ -48,7 +42,7 @@
 		},
 		{
 			"params": {
-				"stones": 16
+				"stones": 60
 			},
 			"seed": 314
 		},
@@ -61,12 +55,6 @@
 		{
 			"params": {
 				"cover": 2
-			},
-			"seed": 314
-		},
-		{
-			"params": {
-				"tins_on_top": 1
 			},
 			"seed": 314
 		},
@@ -93,11 +81,19 @@
 				"flag_size_m": 0.6
 			},
 			"seed": 314
+		},
+		{
+			"params": {},
+			"seed": 315
+		},
+		{
+			"params": {},
+			"seed": 3
 		}
 	],
 	"effort": "full",
 	"id": "built/supply-depot",
-	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
+	"judge": "fd057434411a650e6d01cc63c780bdf0dfb512c24b29f571316d6fff6adc2737",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -114,8 +110,8 @@
 			"structural",
 			"structural",
 			"structural",
-			"structural",
-			"structural"
+			"seed",
+			"seed"
 		],
 		"old_key_sets": 16,
 		"sampled": 16,
@@ -125,7 +121,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 14,
 				"trace": "built__supply-depot#1.trace.jsonl"
 			}
 		}
@@ -135,42 +131,47 @@
 		"seed": 314
 	},
 	"replay": {
-		"1": "438daa7c6cfb95429079d714b1b202b7637445dde483d8ebf65849ed6a2f833a"
+		"1": "1110bb3dfb9e447a6796489ceec039591a9494ea79128c95ee10f5d3be55acc6"
 	},
 	"rungs": {
 		"1": {
 			"budget": 39117,
 			"candidates": [
 				{
-					"cost": 33893,
+					"cost": 48797,
+					"holds": false,
+					"judge": "drawn",
+					"picture": 0.004860000000000001,
+					"px_over": 1,
+					"route": "kit",
+					"value": 1.0
+				},
+				{
+					"cost": 32101,
 					"holds": true,
 					"judge": "drawn",
-					"picture": 0.004900000000000001,
-					"px_over": null,
-					"route": "kit",
-					"value": {
-						"nail": 0.11764899999999996
-					}
+					"picture": 0.00483,
+					"px_over": 0,
+					"route": "merged",
+					"value": 1.0
 				}
 			],
 			"checked_at": 16,
 			"drawn": {
 				"excess": 0.5,
-				"gap": 0.6980000000000001,
+				"holds": true,
 				"judge": "drawn",
-				"pixel_m": 0.006678
+				"over": 0,
+				"pixel_m": 0.006973
 			},
 			"error": 0.001851851851851852,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "6c29b89d20b579ddf82469dfb5ae47badc6dae6cf5b7d7b1bcaa2a2f9cdca516",
-			"keep": {
-				"nail": 0.11764899999999996
-			},
+			"judged": "4b821b1412b4924b691594d292e9d7e4e5c020833f39399ac596e77917bd4e17",
 			"look_past": {
 				"beaten": false,
-				"first": "KIT (its own build at the rung's pixel, keeping nail 0.118)",
-				"looked": 1.0,
+				"first": "MERGED (its parts at their own rungs, joined)",
+				"looked": 0,
 				"order": [
 					"kit",
 					"child",
@@ -178,33 +179,38 @@
 					"merged",
 					"thin",
 					"impostor"
+				],
+				"skipped_by_prior": [
+					"THIN"
 				]
 			},
 			"measured": {
-				"cost": 33893,
-				"coverage_rel": -0.005600000000000001,
-				"floor": 0.004900000000000001,
+				"cost": 32101,
+				"coverage_rel": -0.0006100000000000001,
+				"floor": 0.004860000000000001,
 				"part_shift": {},
-				"picture": 0.004900000000000001
+				"picture": 0.00483
 			},
 			"measured_of": 1,
 			"not_taken": [
-				"IMPOSTOR: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)",
+				"IMPOSTOR: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)",
+				"KIT: none holds at 0.0019 -- the finest tried (1.000) fails at {} seed 3: the picture changes at the drawn size: 1 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.61), one pixel 0.00696 m",
+				"KIT keep below 1: none holds from 1/2 to 0.0312; the nearest, keep 0.7000, cover 1.00: 1 pixel(s) differ at the drawn size at {} seed 3 (worst 0.61)",
 				"REDUCE from rung 0: rung 0 places its parts, and a composite is not simplified as their merge (fleet/composite-derivation.md)",
-				"MERGED, THIN: not searched -- the look past the first that held (KIT (its own build at the rung's pixel, keeping nail 0.118)) is 1 route(s), and the one looked at did not improve on it"
+				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 440.0,
-			"route": "kit",
-			"search_s": 158.5,
-			"searched": "recheck",
-			"surfaces": 25,
-			"surfaces_ceiling": 25,
+			"peak_mb": 1434.0,
+			"route": "merged",
+			"search_s": 772.1,
+			"searched": "search",
+			"surfaces": 20,
+			"surfaces_ceiling": 27,
 			"verdict": {
 				"code": "f4607a34c9c8fdb3",
 				"configurations": 16,
 				"holds": true,
 				"judge": "drawn",
-				"over": null,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.5
@@ -212,13 +218,13 @@
 		}
 	},
 	"source": {
-		"children": "03d750a8f82dd3cfb3e4572d48f7f048a00a21e4d9281ca17d7a9c3982eeeb44",
-		"deriver": "b4575b046ecc9118a39523e73032bd3f715e7eb6838f72b544f2878916150dc6",
-		"generator": "aa347fc8b4df1ed9818cb5cf2c27494274d8fc1a4779ada7e825a44443a9edb5",
+		"children": "982633bab4d606e0863621fc30d294fa0050680795b50a369f66edda98267a31",
+		"deriver": "f328ba604ad8d2be5ba52ebfa5844fa2ff7613308eb174a0d433a280222e3d42",
+		"generator": "341a9577c773f93f1953adb8b2246b712b941c4590cb317a78eec3a1291a1bcb",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"hash": "7946b553650fdbdcb332248de65528ceb31ed6db858a9c1feae07b9c5c2d41e8",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

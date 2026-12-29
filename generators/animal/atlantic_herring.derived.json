@@ -55,7 +55,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 7,
+				"candidates": 0,
 				"trace": "animal__atlantic-herring#1.trace.jsonl"
 			}
 		}
@@ -75,11 +75,11 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 2856,
+					"cost": 2856.0,
 					"holds": false,
 					"judge": "drawn",
 					"picture": 0.00398,
-					"px_over": 1,
+					"px_over": 1.0,
 					"route": "kit",
 					"value": 1.0
 				},
@@ -88,7 +88,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00398,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "reduce",
 					"value": 0.48999999999999994
 				}
@@ -101,7 +101,7 @@
 				"excess": 0.25,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"pixel_m": 0.001291
 			},
 			"error": 0.004052126957232116,
@@ -112,7 +112,7 @@
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE (every piece) to 0.490",
-				"looked": 0,
+				"looked": 0.0,
 				"order": [
 					"kit",
 					"child",
@@ -127,14 +127,14 @@
 			},
 			"measured": {
 				"cost": 2970,
-				"coverage_rel": -0.0011500000000000002,
+				"coverage_rel": -0.00115,
 				"floor": 0.00398,
 				"part_shift": {
-					"back": 0.00043000000000000004,
+					"back": 0.00043,
 					"belly": 0.00023,
 					"eye": -0.00088,
 					"fin": 0.00027,
-					"flank": -0.00024000000000000003,
+					"flank": -0.00024,
 					"gill": 3.0000000000000004e-05
 				},
 				"picture": 0.00398
@@ -145,13 +145,13 @@
 				"REDUCE from rung 0 at {} seed 314: element 18's part 'fin' is 19 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's",
 				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 337.0,
+			"peak_mb": 302.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 19
+				"reduce": 19.0
 			},
-			"search_s": 20.8,
-			"searched": "search",
+			"search_s": 4.9,
+			"searched": "replay",
 			"surfaces": 6,
 			"surfaces_ceiling": 6,
 			"verdict": {
@@ -159,7 +159,7 @@
 				"configurations": 6,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.25
@@ -172,13 +172,13 @@
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "f609da3761cbd8ae562d2b4b633fb40ab1d571d47b4b0dc2a50fbb7f0e528ea7",
+				"hash": "8059c8e8540cc5b20b2730c11e2d6adbaaec396cec94aa9cd21b42596ad3665a",
 				"id": "sculpt-kit",
 				"kind": "kit"
 			},
 			{
 				"commit": "local",
-				"hash": "87e765fde7c22bf14b62cd16b6259a5df2e1813c4917bf8d3078dd9b9bd13303",
+				"hash": "7946b553650fdbdcb332248de65528ceb31ed6db858a9c1feae07b9c5c2d41e8",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

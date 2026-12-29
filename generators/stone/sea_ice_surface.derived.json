@@ -160,7 +160,7 @@
 	],
 	"effort": "full",
 	"id": "stone/sea-ice-surface",
-	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
+	"judge": "fd057434411a650e6d01cc63c780bdf0dfb512c24b29f571316d6fff6adc2737",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -195,11 +195,11 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 17,
+				"candidates": 1,
 				"trace": "stone__sea-ice-surface#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 39,
+				"candidates": 0,
 				"trace": "stone__sea-ice-surface#2.trace.jsonl"
 			},
 			"3": {
@@ -227,11 +227,11 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 40074,
+					"cost": 40074.0,
 					"holds": false,
 					"judge": "drawn",
 					"picture": 0.00529,
-					"px_over": 16,
+					"px_over": 16.0,
 					"route": "kit",
 					"value": 1.0
 				},
@@ -257,11 +257,11 @@
 			"every_piece": true,
 			"fraction": 0.16806999999999994,
 			"from_rung": 0,
-			"judged": "8ca0842d61adfc1b66550d2609bfdf0e44d7ff31ba88af89e1df85fdb4955ac1",
+			"judged": "06287666fb8abeec4b862286d52bab6a0502cac6a6659a7517e020b2beec2eff",
 			"look_past": {
 				"beaten": false,
 				"first": "MERGED (its parts at their own rungs, joined, then REDUCED every piece to 0.168)",
-				"looked": 0,
+				"looked": 0.0,
 				"order": [
 					"kit",
 					"child",
@@ -295,13 +295,13 @@
 				"REDUCE from rung 0: rung 0 places its parts, and a composite is not simplified as their merge (fleet/composite-derivation.md)",
 				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 1810.0,
+			"peak_mb": 1352.0,
 			"route": "merged",
 			"routes": {
-				"reduce": 6
+				"reduce": 6.0
 			},
-			"search_s": 572.6,
-			"searched": "search",
+			"search_s": 252.60000000000002,
+			"searched": "recheck",
 			"surfaces": 6,
 			"surfaces_ceiling": 6,
 			"verdict": {
@@ -309,7 +309,7 @@
 				"configurations": 23,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.375
@@ -330,20 +330,20 @@
 					}
 				},
 				{
-					"cost": 22904,
+					"cost": 22904.0,
 					"holds": false,
 					"judge": "drawn",
-					"picture": 0.015580000000000002,
-					"px_over": 0,
+					"picture": 0.01558,
+					"px_over": 0.0,
 					"route": "merged",
 					"value": 0.16806999999999994
 				},
 				{
-					"cost": 22678,
+					"cost": 22678.0,
 					"holds": true,
 					"judge": "drawn",
-					"picture": 0.008820000000000001,
-					"px_over": 0,
+					"picture": 0.00882,
+					"px_over": 0.0,
 					"route": "reduce",
 					"value": 0.81511
 				}
@@ -358,14 +358,14 @@
 			"error": 0.007407407407407408,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "18c56eee53ae998251fa61de0247a8ed9ee238769de35b5b561608f6f4620281",
+			"judged": "e21f035a9ff0fb17e7429330c4d87920f873fc0be17751c301e9c3674440b28a",
 			"keep": {
 				"frost_flower": 0.03125
 			},
 			"look_past": {
 				"beaten": false,
 				"first": "KIT (its own build at 2 of the band's pixels, keeping frost_flower 0.031)",
-				"looked": 1,
+				"looked": 1.0,
 				"order": [
 					"kit",
 					"child",
@@ -954,11 +954,11 @@
 				"KIT (its own build at the rung's pixel, keeping frost_flower 0.031) held at 16154, dearer than the 9260 taken",
 				"REDUCE (every piece) to its error cap 2.0x the band's (0.815 kept) held at 22678, dearer than the 9260 taken"
 			],
-			"peak_mb": 1813.0,
+			"peak_mb": 1392.0,
 			"pixel_scale": 2.0,
 			"route": "kit",
-			"search_s": 631.9000000000001,
-			"searched": "search",
+			"search_s": 109.5,
+			"searched": "recheck",
 			"surfaces": 2,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -998,12 +998,12 @@
 			"candidates": [
 				{
 					"cost": 2,
-					"holds": false,
+					"holds": true,
 					"judge": "impostor",
 					"picture": -1.0,
-					"px_over": 1,
+					"px_over": null,
 					"route": "impostor",
-					"value": 12
+					"value": 16
 				}
 			],
 			"checked_at": 23,
@@ -1016,7 +1016,7 @@
 			"error": 0.02962962962962963,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "075af9fe3d3d16a98b8df25ace8dd3dd7fb192b3b7181b4c70a1859b4d38f7c2",
+			"judged": "c0d86d16db6a08538a57b5b6b612534761833bd9df961c47afc99f1add66ffb3",
 			"measured": {
 				"cost": 2,
 				"coverage_rel": 0.0,
@@ -1028,10 +1028,10 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 3, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 1745.0,
+			"peak_mb": 1474.0,
 			"route": "impostor",
-			"search_s": 64.8,
-			"searched": "search",
+			"search_s": 74.2,
+			"searched": "recheck",
 			"source_pixel_scale": 32.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
@@ -1050,12 +1050,12 @@
 	},
 	"source": {
 		"children": "c899089cb8bcfe1c9125a75a435c01c4d850dacda78e325c4d3f55a1a680fb2a",
-		"deriver": "b4575b046ecc9118a39523e73032bd3f715e7eb6838f72b544f2878916150dc6",
+		"deriver": "f328ba604ad8d2be5ba52ebfa5844fa2ff7613308eb174a0d433a280222e3d42",
 		"generator": "5ea947d51f97b0de7cb58a1e0041eafd1eaf65bede3c54309076b16a72129d60",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"hash": "7946b553650fdbdcb332248de65528ceb31ed6db858a9c1feae07b9c5c2d41e8",
 				"id": "shape-kit",
 				"kind": "kit"
 			}
