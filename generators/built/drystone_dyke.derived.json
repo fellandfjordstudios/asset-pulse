@@ -45,7 +45,7 @@
 	],
 	"effort": "full",
 	"id": "built/drystone-dyke",
-	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
+	"judge": "fd057434411a650e6d01cc63c780bdf0dfb512c24b29f571316d6fff6adc2737",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -69,7 +69,7 @@
 				"trace": "built__drystone-dyke#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 0,
+				"candidates": 1,
 				"trace": "built__drystone-dyke#2.trace.jsonl"
 			},
 			"3": {
@@ -121,7 +121,7 @@
 			"error": 0.001851851851851852,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "f009e4586a931688e960f46b394932eab16ea24b2e9f0739ffdbe220c97adc46",
+			"judged": "3fbbd9d986a42d9ac620d9dc9631d20ca7c488fdf2d70fd7efdd1fd33080f784",
 			"keep": {},
 			"look_past": {
 				"beaten": false,
@@ -142,9 +142,9 @@
 			"measured": {
 				"cost": 18580,
 				"coverage_rel": 0.0,
-				"floor": 0.00465,
+				"floor": 0.0046500000000000005,
 				"part_shift": {},
-				"picture": 0.00418
+				"picture": 0.0041800000000000006
 			},
 			"measured_of": 2,
 			"not_taken": [
@@ -153,10 +153,10 @@
 				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel)) is 1 route(s), and the one looked at did not improve on it",
 				"REDUCE to its error cap 0.125x the band's (0.918 kept) held at 31766, dearer than the 18580 taken"
 			],
-			"peak_mb": 352.0,
+			"peak_mb": 385.0,
 			"route": "kit",
-			"search_s": 19.1,
-			"searched": "replay",
+			"search_s": 104.7,
+			"searched": "recheck",
 			"surfaces": 1,
 			"surfaces_ceiling": 2,
 			"verdict": {
@@ -199,7 +199,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.007970000000000001,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.25845
 				}
@@ -219,13 +219,13 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.022008999999999997
 			},
 			"error": 0.007407407407407408,
 			"fraction": 0.25845,
 			"from_rung": 1,
-			"judged": "b2bba56a6c87db56cdc81cfd5cda4ef8b538fe7f6220962d0cbae55006a8e786",
+			"judged": "dccfe8c229d7652f8687f6727050cd0a9128b4c3f56cd96fe9c18d428f191311",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE to its error cap 1.0x the band's (0.258 kept)",
@@ -245,9 +245,9 @@
 			"measured": {
 				"cost": 4802,
 				"coverage_rel": -0.02188,
-				"floor": 0.00465,
+				"floor": 0.0046500000000000005,
 				"part_shift": {},
-				"picture": 0.00797
+				"picture": 0.007970000000000001
 			},
 			"measured_of": 1,
 			"not_taken": [
@@ -273,13 +273,13 @@
 				"KIT at 2 pixels: none holds at 0.0074 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 7 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.62), one pixel 0.02201 m",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 2 across 3 record(s), never held (tools/derive-prior.py --form solid --band 2)"
 			],
-			"peak_mb": 359.0,
+			"peak_mb": 382.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 365.0
 			},
-			"search_s": 20.8,
-			"searched": "replay",
+			"search_s": 86.0,
+			"searched": "recheck",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -334,7 +334,7 @@
 			"error": 0.02962962962962963,
 			"fraction": 0.760516,
 			"from_rung": 2,
-			"judged": "5b87efef25c61fae97ae2cf944c64d5f50535d71a49b2f0ca1a7ac78e509a60f",
+			"judged": "2f2dd3cba8000e33570fc0a4b9809a31163295834c5f854128dad8e309aececd",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE to its error cap 0.5x the band's (0.761 kept)",
@@ -361,12 +361,12 @@
 				"KIT (its own build at 4 of the band's pixels) held at 5023, dearer than the 3652 taken",
 				"REDUCE to its error cap 0.25x the band's (0.258 kept), carried from rung 2 held at 4802, dearer than the 3652 taken"
 			],
-			"peak_mb": 378.0,
+			"peak_mb": 390.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 365
 			},
-			"search_s": 91.60000000000001,
+			"search_s": 149.5,
 			"searched": "search",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
@@ -383,7 +383,7 @@
 		}
 	},
 	"source": {
-		"deriver": "b4575b046ecc9118a39523e73032bd3f715e7eb6838f72b544f2878916150dc6",
+		"deriver": "ada9b9776a2e28da7f8af94ea52043662a39d64530b867822be6aeb3ab83d74d",
 		"generator": "64acd59d43318e6ace2a9d7f7743bba2a1efb9105b0847db3ff1f80899fe9398",
 		"outside": [
 			{

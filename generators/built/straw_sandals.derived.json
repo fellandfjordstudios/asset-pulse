@@ -1,0 +1,153 @@
+{
+	"checked_at": [
+		{
+			"params": {},
+			"seed": 314
+		},
+		{
+			"params": {
+				"length_m": 0.2
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"length_m": 0.32
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"loose": 0.0
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"loose": 1.0
+			},
+			"seed": 314
+		},
+		{
+			"params": {},
+			"seed": 315
+		},
+		{
+			"params": {},
+			"seed": 3
+		}
+	],
+	"effort": "full",
+	"id": "built/straw-sandals",
+	"judge": "fd057434411a650e6d01cc63c780bdf0dfb512c24b29f571316d6fff6adc2737",
+	"keyed_on": {
+		"moves": [
+			"probe",
+			"shape",
+			"shape",
+			"structural",
+			"structural",
+			"seed",
+			"seed"
+		],
+		"old_key_sets": 7,
+		"sampled": 7,
+		"sets": 5
+	},
+	"made_by": {
+		"tool": "tools/derive.sh",
+		"traces": {
+			"1": {
+				"candidates": 0,
+				"trace": "built__straw-sandals#1.trace.jsonl"
+			}
+		}
+	},
+	"probe": {
+		"params": {},
+		"seed": 314
+	},
+	"replay": {
+		"1": "7f5492822cb97bb2cedd07171d031d604b2523c598d34fbd706b2321819fda90"
+	},
+	"rungs": {
+		"1": {
+			"budget": 7202,
+			"candidates": [
+				{
+					"cost": 33406,
+					"holds": true,
+					"judge": "drawn",
+					"picture": 0.00445,
+					"px_over": 0.0,
+					"route": "kit",
+					"value": {}
+				},
+				{
+					"cost": 47250.0,
+					"holds": true,
+					"judge": "drawn",
+					"picture": 0.00445,
+					"px_over": 0.0,
+					"route": "reduce",
+					"value": 0.8615349999999999
+				}
+			],
+			"checked_at": 7,
+			"drawn": {
+				"excess": 0.5,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0.0,
+				"pixel_m": 0.001297
+			},
+			"error": 0.004156027648443196,
+			"fraction": 1.0,
+			"from_rung": 0,
+			"judged": "67eafb74ef0bd3fa3b31f354dcf58d6d076c35c311ec4f12a6e7143f36326af9",
+			"keep": {},
+			"measured": {
+				"cost": 33406,
+				"coverage_rel": -0.0015600000000000002,
+				"floor": 0.00445,
+				"part_shift": {},
+				"picture": 0.00445
+			},
+			"measured_of": 2,
+			"not_taken": [
+				"IMPOSTOR: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)",
+				"REDUCE from rung 0 at {} seed 314: element 0's part 'straw' is 18 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 50 more groups)",
+				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)",
+				"REDUCE (every piece) each group to its own cap, 0.25x the band's at the finest (0.862 kept) held at 47250, dearer than the 33406 taken"
+			],
+			"peak_mb": 386.0,
+			"route": "kit",
+			"search_s": 70.7,
+			"searched": "recheck",
+			"surfaces": 7,
+			"surfaces_ceiling": 7,
+			"verdict": {
+				"code": "f4607a34c9c8fdb3",
+				"configurations": 7,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0.0,
+				"tolerance": 0.5,
+				"unit": "a pixel's coverage",
+				"worst": 0.5
+			}
+		}
+	},
+	"source": {
+		"deriver": "ada9b9776a2e28da7f8af94ea52043662a39d64530b867822be6aeb3ab83d74d",
+		"generator": "3248c7567325c3e462a2ee08ed3ff7fb07af8e7cf6e8eaf419c6f03d828562d2",
+		"outside": [
+			{
+				"commit": "local",
+				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"id": "shape-kit",
+				"kind": "kit"
+			}
+		]
+	}
+}

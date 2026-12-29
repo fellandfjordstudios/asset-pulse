@@ -1,0 +1,312 @@
+{
+	"checked_at": [
+		{
+			"params": {},
+			"seed": 314
+		},
+		{
+			"params": {
+				"side": -1
+			},
+			"seed": 314
+		}
+	],
+	"effort": "full",
+	"id": "built/bronze-gate-door",
+	"judge": "fd057434411a650e6d01cc63c780bdf0dfb512c24b29f571316d6fff6adc2737",
+	"keyed_on": {
+		"moves": [
+			"probe",
+			"structural"
+		],
+		"old_key_sets": 2,
+		"sampled": 2,
+		"sets": 2
+	},
+	"made_by": {
+		"tool": "tools/derive.sh",
+		"traces": {
+			"1": {
+				"candidates": 11,
+				"trace": "built__bronze-gate-door#1.trace.jsonl"
+			},
+			"2": {
+				"candidates": 13,
+				"trace": "built__bronze-gate-door#2.trace.jsonl"
+			}
+		}
+	},
+	"probe": {
+		"params": {},
+		"seed": 314
+	},
+	"replay": {
+		"1": "4653c3c8bbb118a2750937914897dcca5e9d27e59fe03b12eec1c7a6cc3a6a02",
+		"2": "3b8143869944ebdf7988d7aaa30df17e9a6854650918c1171b7ea5b16028db2c"
+	},
+	"rungs": {
+		"1": {
+			"budget": 39117,
+			"cancel_across": true,
+			"cancel_near": true,
+			"cancel_opposed": true,
+			"candidates": [
+				{
+					"cost": 8042,
+					"holds": true,
+					"judge": "drawn",
+					"picture": 0.0,
+					"px_over": 0,
+					"route": "kit",
+					"value": {}
+				},
+				{
+					"cost": 4324,
+					"holds": true,
+					"judge": "drawn",
+					"picture": 0.0043100000000000005,
+					"px_over": 0,
+					"route": "reduce",
+					"value": 0.480658
+				}
+			],
+			"cap": 0.001851851851851852,
+			"chain": "group",
+			"chain_beaten": {
+				"chain": "fraction",
+				"cost": 5608,
+				"fraction": 0.48999999999999994
+			},
+			"chains": {
+				"error": "lost",
+				"group": "kept"
+			},
+			"checked_at": 2,
+			"drawn": {
+				"excess": 0.125,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0,
+				"pixel_m": 0.002574
+			},
+			"error": 0.001851851851851852,
+			"every_piece": true,
+			"fraction": 0.480658,
+			"from_rung": 0,
+			"group_caps": {
+				"-1:2": 0.014814814814814815
+			},
+			"judged": "67f2fec89bf488495292c411c0b6e7bc5cb9c8c6261a6eec0ef9aee1695197a9",
+			"look_past": {
+				"beaten": true,
+				"first": "KIT (its own build at the rung's pixel)",
+				"looked": 1,
+				"order": [
+					"kit",
+					"child",
+					"reduce",
+					"merged",
+					"thin",
+					"impostor"
+				],
+				"skipped_by_prior": [
+					"THIN"
+				]
+			},
+			"measured": {
+				"cost": 4324,
+				"coverage_rel": -2e-05,
+				"floor": 0.0043100000000000005,
+				"part_shift": {
+					"bronze": 0.00062,
+					"gilt": -0.0014900000000000002,
+					"green": 0.0008600000000000001
+				},
+				"picture": 0.0043100000000000005
+			},
+			"measured_of": 2,
+			"not_taken": [
+				"REDUCE from rung 0 at {} seed 314: part 'bronze' is 11 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 1 more groups)",
+				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)",
+				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel)) is 1 route(s)",
+				"KIT (its own build at the rung's pixel) held at 8042, dearer than the 4324 taken"
+			],
+			"peak_mb": 372.0,
+			"route": "reduce",
+			"routes": {
+				"reduce": 3
+			},
+			"search_s": 38.300000000000004,
+			"searched": "search",
+			"surfaces": 3,
+			"surfaces_ceiling": 3,
+			"verdict": {
+				"code": "f4607a34c9c8fdb3",
+				"configurations": 2,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0,
+				"tolerance": 0.5,
+				"unit": "a pixel's coverage",
+				"worst": 0.125
+			}
+		},
+		"2": {
+			"budget": 9779,
+			"candidates": [
+				{
+					"cost": 1131,
+					"holds": true,
+					"judge": "drawn",
+					"picture": 0.0043100000000000005,
+					"px_over": 0,
+					"route": "kit",
+					"value": {}
+				},
+				{
+					"cost": 3968,
+					"holds": true,
+					"judge": "drawn",
+					"picture": 0.0043100000000000005,
+					"px_over": 0,
+					"route": "reduce",
+					"value": 0.24009999999999992
+				}
+			],
+			"checked_at": 2,
+			"drawn": {
+				"excess": 0.0,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0,
+				"pixel_m": 0.010296
+			},
+			"error": 0.007407407407407408,
+			"fraction": 1.0,
+			"from_rung": 0,
+			"judged": "70900fab7434abf2801477419163ffc1278ba593b8973087c553cbe182e5ed94",
+			"keep": {},
+			"look_past": {
+				"beaten": false,
+				"first": "KIT (its own build at 2 of the band's pixels)",
+				"looked": 1,
+				"order": [
+					"kit",
+					"child",
+					"reduce",
+					"impostor",
+					"merged",
+					"thin"
+				],
+				"skipped_by_prior": [
+					"THIN"
+				]
+			},
+			"material_transfer": {
+				"checked_at": 2,
+				"checks": [
+					{
+						"holds": true,
+						"mean_after": [
+							0.17233480513095856,
+							0.26459431648254395,
+							0.2225642055273056
+						],
+						"mean_before": [
+							0.17233480513095856,
+							0.26459431648254395,
+							0.2225642055273056
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.008397527039051056,
+							0.022539913654327393,
+							0.01981639489531517
+						],
+						"variance_before": [
+							0.008397527039051056,
+							0.022539913654327393,
+							0.01981639489531517
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.17115917801856995,
+							0.26316922903060913,
+							0.2213471233844757
+						],
+						"mean_before": [
+							0.17115917801856995,
+							0.26316922903060913,
+							0.2213471233844757
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.008539212867617607,
+							0.022521838545799255,
+							0.019732855260372162
+						],
+						"variance_before": [
+							0.008539212867617607,
+							0.022521838545799255,
+							0.019732855260372162
+						]
+					}
+				],
+				"holds": true
+			},
+			"materials": "merged",
+			"measured": {
+				"cost": 1131,
+				"coverage_rel": 0.0045000000000000005,
+				"floor": 0.0043100000000000005,
+				"part_shift": {
+					"bronze": 0.019610000000000002,
+					"gilt": -0.02695,
+					"green": 0.0045000000000000005
+				},
+				"picture": 0.0043100000000000005
+			},
+			"measured_of": 4,
+			"not_taken": [
+				"REDUCE from rung 1, the derived band above at {} seed 314: part 'bronze' is 11 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 1 more groups)",
+				"REDUCE from rung 0 at {} seed 314: part 'bronze' is 11 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 1 more groups)",
+				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 2 across 3 record(s), never held (tools/derive-prior.py --form solid --band 2)",
+				"MERGED: not searched -- the look past the first that held (KIT (its own build at 2 of the band's pixels)) is 1 route(s), and the one looked at did not improve on it",
+				"KIT (its own build at the rung's pixel) held at 7331, dearer than the 1131 taken",
+				"REDUCE (every piece) to 0.240 held at 3968, dearer than the 1131 taken",
+				"REDUCE (every piece) each group to its own cap, 0.25x the band's at the finest (0.481 kept), carried from rung 1 held at 4324, dearer than the 1131 taken"
+			],
+			"peak_mb": 366.0,
+			"pixel_scale": 2.0,
+			"route": "kit",
+			"search_s": 34.5,
+			"searched": "search",
+			"surfaces": 2,
+			"surfaces_ceiling": 1,
+			"verdict": {
+				"code": "f4607a34c9c8fdb3",
+				"configurations": 2,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0,
+				"tolerance": 0.5,
+				"unit": "a pixel's coverage",
+				"worst": 0.0
+			}
+		}
+	},
+	"source": {
+		"deriver": "ada9b9776a2e28da7f8af94ea52043662a39d64530b867822be6aeb3ab83d74d",
+		"generator": "ea2da13716576b880d53c7af9c971bf3bb250b673c3556f4e4ebe3a66c35b002",
+		"outside": [
+			{
+				"commit": "local",
+				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"id": "shape-kit",
+				"kind": "kit"
+			}
+		]
+	}
+}

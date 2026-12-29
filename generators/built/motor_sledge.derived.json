@@ -49,7 +49,7 @@
 	],
 	"effort": "full",
 	"id": "built/motor-sledge",
-	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
+	"judge": "fd057434411a650e6d01cc63c780bdf0dfb512c24b29f571316d6fff6adc2737",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -69,15 +69,15 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 1,
 				"trace": "built__motor-sledge#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 0,
+				"candidates": 1,
 				"trace": "built__motor-sledge#2.trace.jsonl"
 			},
 			"3": {
-				"candidates": 0,
+				"candidates": 15,
 				"trace": "built__motor-sledge#3.trace.jsonl"
 			}
 		}
@@ -109,7 +109,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.0,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "merged",
 					"value": 1.0
 				}
@@ -119,13 +119,13 @@
 				"excess": 0.0,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.0056619999999999995
 			},
 			"error": 0.001851851851851852,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "da6e6f0882dceeceb4bcf3905baf59866840090d9a8e18dd66d42ac9e34c3911",
+			"judged": "64160563fa45d0126af62474bd9cc5ec8c5a495c32f407aa9aace86c02f365f1",
 			"look_past": {
 				"beaten": false,
 				"first": "MERGED (its parts at their own rungs, joined)",
@@ -145,7 +145,7 @@
 			"measured": {
 				"cost": 43546,
 				"coverage_rel": 0.0,
-				"floor": 0.00469,
+				"floor": 0.004690000000000001,
 				"part_shift": {
 					"cowl": 0.0,
 					"engine": 0.0,
@@ -162,10 +162,10 @@
 				"REDUCE from rung 0: rung 0 places its parts, and a composite is not simplified as their merge (fleet/composite-derivation.md)",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 304.0,
+			"peak_mb": 586.0,
 			"route": "merged",
-			"search_s": 10.100000000000001,
-			"searched": "replay",
+			"search_s": 76.2,
+			"searched": "recheck",
 			"surfaces": 5,
 			"surfaces_ceiling": 5,
 			"verdict": {
@@ -217,7 +217,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.004690000000000001,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.328297
 				}
@@ -233,7 +233,7 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.022647999999999998
 			},
 			"error": 0.007407407407407408,
@@ -245,7 +245,7 @@
 				"-1:1": 0.0074074074074074,
 				"-1:4": 0.00185185185185185
 			},
-			"judged": "ca29fe45ca778fbeb253b6a6d834d54718df233e6b80df4a2228a08a7c5adfb3",
+			"judged": "40ab2bc0b59c2b66b942d59ca9316236461ff3c52dc5cdd1bcc45dc9fb383862",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE (every piece) each group to its own cap, 0.125x the band's at the finest (0.328 kept)",
@@ -263,30 +263,30 @@
 				]
 			},
 			"material_transfer": {
-				"checked_at": 8.0,
+				"checked_at": 8,
 				"checks": [
 					{
 						"holds": true,
 						"mean_after": [
 							0.24158278107643127,
-							0.2218851149082184,
+							0.22188511490821838,
 							0.1949307769536972
 						],
 						"mean_before": [
 							0.24158278107643127,
-							0.2218851149082184,
+							0.22188511490821838,
 							0.1949307769536972
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.00732216611504554,
-							0.00866803899407386,
-							0.01192851364612579
+							0.0073221661150455475,
+							0.008668038994073868,
+							0.011928513646125793
 						],
 						"variance_before": [
-							0.00732216611504554,
-							0.00866803899407386,
-							0.01192851364612579
+							0.0073221661150455475,
+							0.008668038994073868,
+							0.011928513646125793
 						]
 					},
 					{
@@ -294,23 +294,23 @@
 						"mean_after": [
 							0.23950037360191345,
 							0.2194739282131195,
-							0.1919864118099213
+							0.19198641180992126
 						],
 						"mean_before": [
 							0.23950037360191345,
 							0.2194739282131195,
-							0.1919864118099213
+							0.19198641180992126
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.00737969204783439,
-							0.00865264609456062,
-							0.01185214146971702
+							0.007379692047834396,
+							0.008652646094560623,
+							0.011852141469717026
 						],
 						"variance_before": [
-							0.00737969204783439,
-							0.00865264609456062,
-							0.01185214146971702
+							0.007379692047834396,
+							0.008652646094560623,
+							0.011852141469717026
 						]
 					},
 					{
@@ -327,14 +327,14 @@
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.00686555728316307,
+							0.006865557283163071,
 							0.00839851051568985,
-							0.01184635981917381
+							0.011846359819173813
 						],
 						"variance_before": [
-							0.00686555728316307,
+							0.006865557283163071,
 							0.00839851051568985,
-							0.01184635981917381
+							0.011846359819173813
 						]
 					},
 					{
@@ -351,38 +351,38 @@
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.00789979845285415,
+							0.007899798452854156,
 							0.00900820642709732,
-							0.01201952621340751
+							0.012019526213407516
 						],
 						"variance_before": [
-							0.00789979845285415,
+							0.007899798452854156,
 							0.00900820642709732,
-							0.01201952621340751
+							0.012019526213407516
 						]
 					},
 					{
 						"holds": true,
 						"mean_after": [
 							0.24540823698043823,
-							0.22465911507606504,
+							0.22465911507606506,
 							0.19714859127998352
 						],
 						"mean_before": [
 							0.24540823698043823,
-							0.22465911507606504,
+							0.22465911507606506,
 							0.19714859127998352
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.00685355067253112,
-							0.00839306414127349,
-							0.01184194907546043
+							0.006853550672531128,
+							0.008393064141273499,
+							0.011841949075460434
 						],
 						"variance_before": [
-							0.00685355067253112,
-							0.00839306414127349,
-							0.01184194907546043
+							0.006853550672531128,
+							0.008393064141273499,
+							0.011841949075460434
 						]
 					},
 					{
@@ -390,47 +390,47 @@
 						"mean_after": [
 							0.24347969889640808,
 							0.2243213653564453,
-							0.198033943772316
+							0.19803394377231598
 						],
 						"mean_before": [
 							0.24347969889640808,
 							0.2243213653564453,
-							0.198033943772316
+							0.19803394377231598
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.00733391195535659,
+							0.007333911955356598,
 							0.00871223583817482,
-							0.01200369372963905
+							0.012003693729639053
 						],
 						"variance_before": [
-							0.00733391195535659,
+							0.007333911955356598,
 							0.00871223583817482,
-							0.01200369372963905
+							0.012003693729639053
 						]
 					},
 					{
 						"holds": true,
 						"mean_after": [
-							0.24120596051216123,
+							0.24120596051216125,
 							0.22141265869140625,
 							0.194358229637146
 						],
 						"mean_before": [
-							0.24120596051216123,
+							0.24120596051216125,
 							0.22141265869140625,
 							0.194358229637146
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.00733211264014244,
-							0.0086694024503231,
-							0.01191704720258712
+							0.007332112640142441,
+							0.008669402450323105,
+							0.011917047202587128
 						],
 						"variance_before": [
-							0.00733211264014244,
-							0.0086694024503231,
-							0.01191704720258712
+							0.007332112640142441,
+							0.008669402450323105,
+							0.011917047202587128
 						]
 					},
 					{
@@ -447,14 +447,14 @@
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.02605369687080383,
-							0.02095302194356918,
-							0.01516862213611602
+							0.026053696870803833,
+							0.020953021943569183,
+							0.015168622136116028
 						],
 						"variance_before": [
-							0.02605369687080383,
-							0.02095302194356918,
-							0.01516862213611602
+							0.026053696870803833,
+							0.020953021943569183,
+							0.015168622136116028
 						]
 					}
 				],
@@ -463,17 +463,17 @@
 			"materials": "merged",
 			"measured": {
 				"cost": 14296,
-				"coverage_rel": -0.00129,
-				"floor": 0.00469,
+				"coverage_rel": -0.0012900000000000001,
+				"floor": 0.004690000000000001,
 				"part_shift": {
-					"canvas": 0.00349,
+					"canvas": 0.0034900000000000005,
 					"cowl": 0.00371,
 					"engine": -0.00521,
 					"iron": 0.00289,
-					"track": 0.01219,
-					"wood": -0.01401
+					"track": 0.012190000000000001,
+					"wood": -0.014010000000000002
 				},
-				"picture": 0.00469
+				"picture": 0.004690000000000001
 			},
 			"measured_of": 4,
 			"not_taken": [
@@ -503,13 +503,13 @@
 				"MERGED (its parts at their own rungs, joined) held at 43546, dearer than the 14296 taken",
 				"MERGED (its parts at their own rungs, joined), carried from rung 1 held at 43546, dearer than the 14296 taken"
 			],
-			"peak_mb": 311.0,
+			"peak_mb": 619.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 5.0
 			},
-			"search_s": 15.4,
-			"searched": "replay",
+			"search_s": 104.10000000000001,
+			"searched": "recheck",
 			"surfaces": 2,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -524,7 +524,7 @@
 			}
 		},
 		"3": {
-			"atlas_bytes": 37748736.0,
+			"atlas_bytes": 37748736,
 			"atlas_profiles": {
 				"native-desktop": {
 					"budget_mb": 2048.0,
@@ -554,11 +554,11 @@
 					"picture": -1.0,
 					"px_over": null,
 					"route": "impostor",
-					"value": 24.0
+					"value": 24
 				}
 			],
 			"checked_at": 8,
-			"draw_calls": 1.0,
+			"draw_calls": 1,
 			"drawn": {
 				"excess": 0.4554,
 				"judge": "drawn",
@@ -567,7 +567,7 @@
 			"error": 0.02962962962962963,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "db4e44f2f63356c7148a3698d7fc7c61042d3e527962000eb7fea81b9038f9ab",
+			"judged": "c8c691280383bfc4ada25cd6522bfb22a2c61a9d09e748e5c4f42bb7c09e8c93",
 			"measured": {
 				"cost": 2,
 				"coverage_rel": 0.0,
@@ -579,13 +579,13 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 3, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 295.0,
+			"peak_mb": 622.0,
 			"route": "impostor",
-			"search_s": 4.0,
-			"searched": "replay",
+			"search_s": 112.10000000000001,
+			"searched": "recheck",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
-			"tiles": 24.0,
+			"tiles": 24,
 			"verdict": {
 				"code": "f4607a34c9c8fdb3",
 				"configurations": 8,
@@ -600,7 +600,7 @@
 	},
 	"source": {
 		"children": "905677a57853d1f9f007c14b0c26fc8366a6d0bdd5d77a5fdcd50e38070fb43f",
-		"deriver": "b4575b046ecc9118a39523e73032bd3f715e7eb6838f72b544f2878916150dc6",
+		"deriver": "ada9b9776a2e28da7f8af94ea52043662a39d64530b867822be6aeb3ab83d74d",
 		"generator": "8dd9469fcb1b51b88800029e5069ba709716c40716899113234b7e0248493b37",
 		"outside": [
 			{

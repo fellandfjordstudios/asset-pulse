@@ -87,7 +87,7 @@
 	],
 	"effort": "full",
 	"id": "alga/bladderwrack",
-	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
+	"judge": "fd057434411a650e6d01cc63c780bdf0dfb512c24b29f571316d6fff6adc2737",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -114,11 +114,11 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 31,
+				"candidates": 1,
 				"trace": "alga__bladderwrack#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 38,
+				"candidates": 0,
 				"trace": "alga__bladderwrack#2.trace.jsonl"
 			}
 		}
@@ -139,11 +139,11 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 1514,
+					"cost": 1514.0,
 					"holds": false,
 					"judge": "drawn",
 					"picture": 0.00412,
-					"px_over": 1,
+					"px_over": 1.0,
 					"route": "kit",
 					"value": 1.0
 				},
@@ -157,7 +157,7 @@
 					"value": 0.75895
 				}
 			],
-			"cap": 0.0006753544928720194,
+			"cap": 0.00067535449287201,
 			"chain": "group",
 			"chains": {
 				"error": "kept",
@@ -175,20 +175,20 @@
 			"fraction": 0.75895,
 			"from_rung": 0,
 			"group_caps": {
-				"11:0": 0.0013507089857440389,
-				"14:0": 0.0013507089857440389,
-				"19:0": 0.0013507089857440389,
-				"22:0": 0.0013507089857440389,
-				"25:0": 0.0013507089857440389,
-				"26:0": 0.0013507089857440389,
-				"3:0": 0.0013507089857440389,
-				"7:0": 0.0013507089857440389
+				"11:0": 0.00135070898574403,
+				"14:0": 0.00135070898574403,
+				"19:0": 0.00135070898574403,
+				"22:0": 0.00135070898574403,
+				"25:0": 0.00135070898574403,
+				"26:0": 0.00135070898574403,
+				"3:0": 0.00135070898574403,
+				"7:0": 0.00135070898574403
 			},
-			"judged": "6cbcde4eee30f5c632d57dadce353772100f317ba6a6ed91a50d6f08a97a47fd",
+			"judged": "8a433f7cda7257e94fdaee42ea562baef177b512417ab86c68477b9a6d21802f",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE each group to its own cap, 0.25x the band's at the finest (0.759 kept)",
-				"looked": 0,
+				"looked": 0.0,
 				"order": [
 					"kit",
 					"child",
@@ -213,13 +213,13 @@
 				"KIT: none holds at 0.0027 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 1 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.55), one pixel 0.00141 m",
 				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 492.0,
+			"peak_mb": 490.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 32
+				"reduce": 32.0
 			},
-			"search_s": 131.0,
-			"searched": "search",
+			"search_s": 32.7,
+			"searched": "recheck",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -227,7 +227,7 @@
 				"configurations": 15,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.5
@@ -241,16 +241,16 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.009330000000000001,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "kit",
 					"value": {}
 				},
 				{
-					"cost": 1150,
+					"cost": 1150.0,
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.01118,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "reduce",
 					"value": 0.6861579999999999
 				}
@@ -260,18 +260,18 @@
 				"excess": 0.3125,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
-				"pixel_m": 0.005652
+				"over": 0.0,
+				"pixel_m": 0.005187
 			},
 			"error": 0.01080567188595231,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "7ee6eba817cf83c4cf42f4e10879c851401c3211f35ee6246e278e4261270dab",
+			"judged": "4e85cae82b4787d6885516883fff314863c387fd798533394b8b47ef09c2d3d8",
 			"keep": {},
 			"look_past": {
 				"beaten": false,
 				"first": "KIT (its own build at the rung's pixel)",
-				"looked": 1,
+				"looked": 1.0,
 				"order": [
 					"kit",
 					"child",
@@ -300,10 +300,10 @@
 				"REDUCE each group to its own cap, 0.0625x the band's at the finest (0.686 kept) held at 1150, dearer than the 1140 taken",
 				"REDUCE each group to its own cap, 0.0625x the band's at the finest (0.759 kept), carried from rung 1 held at 1272, dearer than the 1140 taken"
 			],
-			"peak_mb": 493.0,
+			"peak_mb": 482.0,
 			"route": "kit",
-			"search_s": 153.8,
-			"searched": "search",
+			"search_s": 15.5,
+			"searched": "recheck",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -311,7 +311,7 @@
 				"configurations": 15,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.3125
@@ -319,7 +319,7 @@
 		}
 	},
 	"source": {
-		"deriver": "b4575b046ecc9118a39523e73032bd3f715e7eb6838f72b544f2878916150dc6",
+		"deriver": "ada9b9776a2e28da7f8af94ea52043662a39d64530b867822be6aeb3ab83d74d",
 		"generator": "5856aab4929187dd124302c8571193eb7619ecce45eaaca7a07109ed2931d720",
 		"outside": [
 			{

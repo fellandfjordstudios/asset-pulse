@@ -15,7 +15,7 @@
 	],
 	"effort": "full",
 	"id": "built/nansen-cooker",
-	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
+	"judge": "fd057434411a650e6d01cc63c780bdf0dfb512c24b29f571316d6fff6adc2737",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -30,7 +30,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 1,
 				"trace": "built__nansen-cooker#1.trace.jsonl"
 			},
 			"2": {
@@ -38,7 +38,7 @@
 				"trace": "built__nansen-cooker#2.trace.jsonl"
 			},
 			"3": {
-				"candidates": 0,
+				"candidates": 3,
 				"trace": "built__nansen-cooker#3.trace.jsonl"
 			}
 		}
@@ -49,7 +49,7 @@
 	},
 	"replay": {
 		"1": "a29903c171f9489f292a20e33438d881d12cacc475044b99f195ce92a9b1de7c",
-		"2": "1fa7f08b90526516b1860d5b1a3ab2d2bf8916dcbc11afd278e85be7ba2b2330",
+		"2": "32ac60bbdde2e1b4cc51426ff3f7a366eb90761d3083faa1f1a21d688b75ab24",
 		"3": "1513f59785baad70868089ce3b1123ece0781eb4214dc5d3f05660b089f3d153"
 	},
 	"rungs": {
@@ -73,7 +73,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00412,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.25959099999999996
 				}
@@ -94,7 +94,7 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.0014739999999999998
 			},
 			"error": 0.0018518518518518517,
@@ -109,7 +109,7 @@
 				"110:0": 0.00185185185185185,
 				"111:0": 0.00185185185185185
 			},
-			"judged": "4690faa3fd6e6d690b026b68d6f2c71fb29ec029f3ceb6f5242e3058b26b0a17",
+			"judged": "19042ac3c4aa1912be1c24fc7fd4daf25cc5ee4c62d206c7957752608051d42d",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE each group to its own cap, 0.5x the band's at the finest (0.260 kept)",
@@ -128,13 +128,13 @@
 			},
 			"measured": {
 				"cost": 6780,
-				"coverage_rel": -0.00327,
+				"coverage_rel": -0.0032700000000000003,
 				"floor": 0.00412,
 				"part_shift": {
-					"aluminium": 0.00131,
+					"aluminium": 0.0013100000000000002,
 					"brass": 0.00051,
 					"iron": 7.000000000000001e-05,
-					"rim": -0.00195,
+					"rim": -0.0019500000000000001,
 					"soot": 7.000000000000001e-05
 				},
 				"picture": 0.00412
@@ -147,13 +147,13 @@
 				"CHILD: no welded child has a coarser rung at slot 1: {\"built/nansen-cooker-cup\":0,\"built/nansen-cooker-vessel\":0}",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 320.0,
+			"peak_mb": 407.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 43.0
 			},
-			"search_s": 6.9,
-			"searched": "replay",
+			"search_s": 33.300000000000004,
+			"searched": "recheck",
 			"surfaces": 5,
 			"surfaces_ceiling": 5,
 			"verdict": {
@@ -214,7 +214,7 @@
 			"error": 0.007407407407407407,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "40feaac3e8ad0f768bbddf8f0c1a0e9a4f9267509bb3e9ddfd7dc7b34418a99e",
+			"judged": "0c5736c0cd6df21d8bd7212815328c642f6d12dcbe1b714608db2f7749c9b92f",
 			"keep": {
 				"cup": 0.03125,
 				"fitting": 0.03125,
@@ -239,7 +239,7 @@
 				]
 			},
 			"material_transfer": {
-				"checked_at": 3.0,
+				"checked_at": 3,
 				"checks": [
 					{
 						"holds": true,
@@ -255,14 +255,14 @@
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.01386219263076782,
-							0.02232849597930908,
-							0.03882437944412231
+							0.013862192630767822,
+							0.022328495979309082,
+							0.038824379444122314
 						],
 						"variance_before": [
-							0.01386219263076782,
-							0.02232849597930908,
-							0.03882437944412231
+							0.013862192630767822,
+							0.022328495979309082,
+							0.038824379444122314
 						]
 					},
 					{
@@ -279,14 +279,14 @@
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.01386189460754394,
+							0.013861894607543945,
 							0.02232915163040161,
-							0.03882384300231933
+							0.038823843002319336
 						],
 						"variance_before": [
-							0.01386189460754394,
+							0.013861894607543945,
 							0.02232915163040161,
-							0.03882384300231933
+							0.038823843002319336
 						]
 					},
 					{
@@ -303,23 +303,22 @@
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.01386207342147827,
-							0.02232939004898071,
+							0.013862073421478271,
+							0.022329390048980713,
 							0.03882431983947754
 						],
 						"variance_before": [
-							0.01386207342147827,
-							0.02232939004898071,
+							0.013862073421478271,
+							0.022329390048980713,
 							0.03882431983947754
 						]
 					}
 				],
 				"holds": true
 			},
-			"materials": "merged",
 			"measured": {
 				"cost": 5986,
-				"coverage_rel": -0.01423,
+				"coverage_rel": -0.014230000000000001,
 				"floor": 0.00412,
 				"part_shift": {},
 				"picture": 0.00412
@@ -351,10 +350,10 @@
 				"REDUCE, MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel, keeping rivet 0.031, support 0.031, fitting 0.031, vessel 0.031, cup 0.031)) is 1 route(s), and the one looked at did not improve on it",
 				"REDUCE each group to its own cap, 0.125x the band's at the finest (0.260 kept), carried from rung 1 held at 6780, dearer than the 5986 taken"
 			],
-			"peak_mb": 320.0,
+			"peak_mb": 407.0,
 			"route": "kit",
-			"search_s": 3.0,
-			"searched": "replay",
+			"search_s": 14.600000000000001,
+			"searched": "recheck",
 			"surfaces": 2,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -369,7 +368,7 @@
 			}
 		},
 		"3": {
-			"atlas_bytes": 9437184.0,
+			"atlas_bytes": 9437184,
 			"atlas_profiles": {
 				"native-desktop": {
 					"budget_mb": 2048.0,
@@ -399,11 +398,11 @@
 					"picture": -1.0,
 					"px_over": null,
 					"route": "impostor",
-					"value": 12.0
+					"value": 12
 				}
 			],
 			"checked_at": 3,
-			"draw_calls": 1.0,
+			"draw_calls": 1,
 			"drawn": {
 				"excess": 0.5,
 				"judge": "drawn",
@@ -412,7 +411,7 @@
 			"error": 0.029629629629629627,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "56d4130463ed9e599196cc74725741fe0cf9bc14979f546e0e6e1b509906475a",
+			"judged": "eb10259ca2d28b6ee23efadfb5d668fc0bb15520b5704e5ffd0f1026e7904f2d",
 			"measured": {
 				"cost": 2,
 				"coverage_rel": 0.0,
@@ -424,14 +423,14 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 3, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 320.0,
+			"peak_mb": 407.0,
 			"route": "impostor",
-			"search_s": 2.2,
-			"searched": "replay",
+			"search_s": 9.4,
+			"searched": "recheck",
 			"source_pixel_scale": 32.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
-			"tiles": 12.0,
+			"tiles": 12,
 			"verdict": {
 				"code": "f4607a34c9c8fdb3",
 				"configurations": 3,
@@ -446,7 +445,7 @@
 	},
 	"source": {
 		"children": "856be8778a1cdbcd8bd4b788d792ea8eadc6e0957ed55048c2858c29189e9863",
-		"deriver": "b4575b046ecc9118a39523e73032bd3f715e7eb6838f72b544f2878916150dc6",
+		"deriver": "ada9b9776a2e28da7f8af94ea52043662a39d64530b867822be6aeb3ab83d74d",
 		"generator": "49b49c58df9575a4f72061eba1b4ed907106648e5c0470ecc0626923287da87c",
 		"outside": [
 			{

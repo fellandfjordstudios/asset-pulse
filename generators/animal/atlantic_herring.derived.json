@@ -37,7 +37,7 @@
 	],
 	"effort": "full",
 	"id": "animal/atlantic-herring",
-	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
+	"judge": "fd057434411a650e6d01cc63c780bdf0dfb512c24b29f571316d6fff6adc2737",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -55,7 +55,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 24,
 				"trace": "animal__atlantic-herring#1.trace.jsonl"
 			}
 		}
@@ -65,7 +65,7 @@
 		"seed": 314
 	},
 	"replay": {
-		"1": "3e030687f7d34c7594fc2126c948c7b33fd76a7c0982116cbf517f69d788de6c"
+		"1": "2a0ecb226282e816c769d10c38fea460935111ab02ed592d9ceb80a0b1f69c13"
 	},
 	"rungs": {
 		"1": {
@@ -75,49 +75,58 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 2598.0,
+					"cost": 2598,
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00398,
-					"px_over": null,
+					"px_over": 0,
 					"route": "kit",
 					"value": {}
 				},
 				{
-					"cost": 1396,
+					"cost": 842,
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00398,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
-					"value": 0.24009999999999992
+					"value": 0.160015
 				}
 			],
+			"cap": 0.0005065158696540145,
+			"chain": "group",
 			"chain_beaten": {
-				"cap": 0.00050651586965401,
-				"chain": "error",
-				"cost": 1766.0
+				"chain": "fraction",
+				"cost": 1396,
+				"fraction": 0.24009999999999992
 			},
 			"chains": {
-				"error": "lost"
+				"error": "lost",
+				"group": "kept"
 			},
 			"checked_at": 6,
 			"drawn": {
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.001291
 			},
 			"error": 0.004052126957232116,
 			"every_piece": true,
-			"fraction": 0.24009999999999992,
+			"fraction": 0.160015,
 			"from_rung": 0,
-			"judged": "0ad0b2579075fcd6352bff1a89de5ea2ee860418cbc2244e9dd6c3ee2cfdcf82",
+			"group_caps": {
+				"0:0": 0.002026063478616058,
+				"18:3": 0.002026063478616058,
+				"1:1": 0.001013031739308029,
+				"3:2": 0.004052126957232116
+			},
+			"judged": "fd0ab4b76c4d0ba0113e4d36a7ce4680a63f63bf145a9314a8e55d6271c2084a",
 			"look_past": {
 				"beaten": true,
 				"first": "KIT (its own build at the rung's pixel)",
-				"looked": 1.0,
+				"looked": 1,
 				"order": [
 					"kit",
 					"child",
@@ -131,16 +140,16 @@
 				]
 			},
 			"measured": {
-				"cost": 1396,
-				"coverage_rel": -0.0047,
+				"cost": 842,
+				"coverage_rel": -0.0059700000000000005,
 				"floor": 0.00398,
 				"part_shift": {
-					"back": 0.0021,
-					"belly": 0.00092,
-					"eye": -0.00081,
-					"fin": -0.0007,
-					"flank": -0.00148,
-					"gill": -0.00014
+					"back": 0.0038300000000000005,
+					"belly": -0.00485,
+					"eye": 0.00022,
+					"fin": 0.0005700000000000001,
+					"flank": 0.00152,
+					"gill": 0.00027
 				},
 				"picture": 0.00398
 			},
@@ -149,15 +158,15 @@
 				"REDUCE from rung 0 at {} seed 314: element 18's part 'fin' is 19 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's",
 				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)",
 				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel)) is 1 route(s)",
-				"KIT (its own build at the rung's pixel) held at 2598, dearer than the 1396 taken"
+				"KIT (its own build at the rung's pixel) held at 2598, dearer than the 842 taken"
 			],
-			"peak_mb": 289.0,
+			"peak_mb": 336.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 19.0
+				"reduce": 19
 			},
-			"search_s": 7.5,
-			"searched": "replay",
+			"search_s": 115.2,
+			"searched": "search",
 			"surfaces": 6,
 			"surfaces_ceiling": 6,
 			"verdict": {
@@ -165,7 +174,7 @@
 				"configurations": 6,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.5
@@ -173,9 +182,15 @@
 		}
 	},
 	"source": {
-		"deriver": "b4575b046ecc9118a39523e73032bd3f715e7eb6838f72b544f2878916150dc6",
-		"generator": "eb1df50c81d9e2cd3639d9f04758ee96e01af02c7ccd1bcae32af5ecb25ac262",
+		"deriver": "ada9b9776a2e28da7f8af94ea52043662a39d64530b867822be6aeb3ab83d74d",
+		"generator": "68bfd54cecca17d4a064ef29e0f9bbff39ac198dfcce18144101833d34c16abd",
 		"outside": [
+			{
+				"commit": "local",
+				"hash": "99fc563ec0178e24ccdc18a44a063775fe220bccfee938ac3a41dfe59ad8be54",
+				"id": "sculpt-kit",
+				"kind": "kit"
+			},
 			{
 				"commit": "local",
 				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",

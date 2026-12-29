@@ -69,7 +69,7 @@
 	],
 	"effort": "full",
 	"id": "stone/sea-ice-block",
-	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
+	"judge": "fd057434411a650e6d01cc63c780bdf0dfb512c24b29f571316d6fff6adc2737",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -93,11 +93,11 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 12,
+				"candidates": 1,
 				"trace": "stone__sea-ice-block#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 14,
+				"candidates": 0,
 				"trace": "stone__sea-ice-block#2.trace.jsonl"
 			}
 		}
@@ -118,11 +118,11 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 344,
+					"cost": 344.0,
 					"holds": false,
 					"judge": "drawn",
 					"picture": 0.00412,
-					"px_over": 14,
+					"px_over": 14.0,
 					"route": "kit",
 					"value": 1.0
 				},
@@ -136,7 +136,7 @@
 					"value": 0.8867309999999999
 				}
 			],
-			"cap": 0.000925925925925926,
+			"cap": 0.00092592592592592,
 			"chain": "error",
 			"chains": {
 				"error": "kept"
@@ -152,11 +152,11 @@
 			"error": 0.001851851851851852,
 			"fraction": 0.8867309999999999,
 			"from_rung": 0,
-			"judged": "37facb27cd682d6ebed047534837155f2600abb2f7030f048f03c24e115cd60f",
+			"judged": "360694aeb76c4dc3f2d4a4175fb533d1f638baa2addc20dcdeff8ffdbf732317",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE to its error cap 0.5x the band's (0.887 kept)",
-				"looked": 0,
+				"looked": 0.0,
 				"order": [
 					"kit",
 					"child",
@@ -185,13 +185,13 @@
 				"KIT: none holds at 0.0019 -- the finest tried (1.000) fails at {\"length_m\":0.15} seed 314: the picture changes at the drawn size: 14 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.69), one pixel 0.00056 m",
 				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 641.0,
+			"peak_mb": 626.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 3
+				"reduce": 3.0
 			},
-			"search_s": 57.1,
-			"searched": "search",
+			"search_s": 36.6,
+			"searched": "recheck",
 			"surfaces": 3,
 			"surfaces_ceiling": 3,
 			"verdict": {
@@ -199,7 +199,7 @@
 				"configurations": 12,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.0625
@@ -213,16 +213,16 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.0058000000000000005,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "kit",
 					"value": {}
 				},
 				{
-					"cost": 274,
+					"cost": 274.0,
 					"holds": true,
 					"judge": "drawn",
-					"picture": 0.004430000000000001,
-					"px_over": 0,
+					"picture": 0.00443,
+					"px_over": 0.0,
 					"route": "reduce",
 					"value": 0.3429999999999999
 				}
@@ -232,18 +232,18 @@
 				"excess": 0.0,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
-				"pixel_m": 0.004874
+				"over": 0.0,
+				"pixel_m": 0.005187
 			},
 			"error": 0.007407407407407408,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "5b7df846593de2b1c08f6268553585e9ee34d762e1e3bf0b72f0869f2f2466e5",
+			"judged": "7c54c5f1bda61edc9de6bb4da543a090f1d3f420c7241417360f0dd38833de87",
 			"keep": {},
 			"look_past": {
 				"beaten": false,
 				"first": "KIT (its own build at the rung's pixel)",
-				"looked": 1,
+				"looked": 1.0,
 				"order": [
 					"kit",
 					"child",
@@ -554,11 +554,7 @@
 				"cost": 192,
 				"coverage_rel": 0.00134,
 				"floor": 0.004430000000000001,
-				"part_shift": {
-					"block_face": 0.00833,
-					"ice": 0.00197,
-					"snow": -0.00941
-				},
+				"part_shift": {},
 				"picture": 0.0058000000000000005
 			},
 			"measured_of": 3,
@@ -569,10 +565,10 @@
 				"REDUCE to 0.343 held at 274, dearer than the 192 taken",
 				"REDUCE to its error cap 0.125x the band's (0.887 kept), carried from rung 1 held at 548, dearer than the 192 taken"
 			],
-			"peak_mb": 633.0,
+			"peak_mb": 615.0,
 			"route": "kit",
-			"search_s": 62.6,
-			"searched": "search",
+			"search_s": 21.1,
+			"searched": "recheck",
 			"surfaces": 3,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -580,7 +576,7 @@
 				"configurations": 12,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.0
@@ -588,7 +584,7 @@
 		}
 	},
 	"source": {
-		"deriver": "b4575b046ecc9118a39523e73032bd3f715e7eb6838f72b544f2878916150dc6",
+		"deriver": "ada9b9776a2e28da7f8af94ea52043662a39d64530b867822be6aeb3ab83d74d",
 		"generator": "f20e59d42b4477d8632f408b314dde7a47e825fb877c70be5d2ff64956448241",
 		"outside": [
 			{

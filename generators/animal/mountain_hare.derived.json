@@ -135,7 +135,7 @@
 	],
 	"effort": "full",
 	"id": "animal/mountain-hare",
-	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
+	"judge": "fd057434411a650e6d01cc63c780bdf0dfb512c24b29f571316d6fff6adc2737",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -170,7 +170,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 19,
 				"trace": "animal__mountain-hare#1.trace.jsonl"
 			},
 			"2": {
@@ -195,11 +195,11 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 12960.0,
+					"cost": 12960,
 					"holds": true,
 					"judge": "drawn",
-					"picture": 0.0039,
-					"px_over": 0.0,
+					"picture": 0.0039000000000000003,
+					"px_over": 0,
 					"route": "kit",
 					"value": {}
 				},
@@ -208,16 +208,16 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.0046500000000000005,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.358824
 				}
 			],
-			"cap": 0.00111821371706991,
+			"cap": 0.0011182137170699183,
 			"chain": "group",
 			"chain_beaten": {
 				"chain": "fraction",
-				"cost": 6830.0,
+				"cost": 6830,
 				"fraction": 0.48999999999999994
 			},
 			"chains": {
@@ -229,22 +229,22 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.000972
 			},
 			"error": 0.0022364274341398365,
 			"fraction": 0.358824,
 			"from_rung": 0,
 			"group_caps": {
-				"0:0": 0.00223642743413983,
-				"0:2": 0.00223642743413983,
-				"8:7": 0.00223642743413983
+				"0:0": 0.0022364274341398365,
+				"0:2": 0.0022364274341398365,
+				"8:7": 0.0022364274341398365
 			},
-			"judged": "6d1043fa11eabf78e3c847b260a38f22701cea28d51fe184bd84547b0266b82f",
+			"judged": "b0e6628dbac1b951621eb348c05852b7d21bdea2563ab7f65f2b1bf8c0b05649",
 			"look_past": {
 				"beaten": true,
 				"first": "KIT (its own build at the rung's pixel)",
-				"looked": 1.0,
+				"looked": 1,
 				"order": [
 					"kit",
 					"child",
@@ -260,19 +260,19 @@
 			"measured": {
 				"cost": 4880,
 				"coverage_rel": -0.00248,
-				"floor": 0.00465,
+				"floor": 0.0046500000000000005,
 				"part_shift": {
 					"belly": 0.00067,
 					"ear": 9e-05,
 					"ear_inner": 6.000000000000001e-05,
 					"ear_tip": -0.00016,
-					"eye": -0.00081,
+					"eye": -0.0008100000000000001,
 					"face": -0.00034,
 					"foot": 9e-05,
 					"nose": 0.0,
 					"pelage": 0.00054
 				},
-				"picture": 0.00465
+				"picture": 0.0046500000000000005
 			},
 			"measured_of": 2,
 			"not_taken": [
@@ -281,13 +281,13 @@
 				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel)) is 1 route(s)",
 				"KIT (its own build at the rung's pixel) held at 12960, dearer than the 4880 taken"
 			],
-			"peak_mb": 436.0,
+			"peak_mb": 926.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 23.0
+				"reduce": 23
 			},
-			"search_s": 51.5,
-			"searched": "replay",
+			"search_s": 572.4,
+			"searched": "search",
 			"surfaces": 9,
 			"surfaces_ceiling": 9,
 			"verdict": {
@@ -295,7 +295,7 @@
 				"configurations": 23,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.5
@@ -355,7 +355,7 @@
 			"error": 0.008945709736559346,
 			"fraction": 0.48999999999999994,
 			"from_rung": 1,
-			"judged": "6082562f808a8c7594fd5727f29c0444017602be52e6e688f20b10228da7b6c2",
+			"judged": "1c7f167fb6b9f5e08ce19b23488d636f4a54e95f193a99b31e47dcdf75606831",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE to 0.490",
@@ -973,12 +973,12 @@
 				"KIT (its own build at 2 of the band's pixels) held at 11840, dearer than the 2538 taken",
 				"REDUCE each group to its own cap, 0.125x the band's at the finest (0.359 kept), carried from rung 1 held at 4880, dearer than the 2538 taken"
 			],
-			"peak_mb": 526.0,
+			"peak_mb": 935.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 23
 			},
-			"search_s": 527.2,
+			"search_s": 826.5,
 			"searched": "search",
 			"surfaces": 7,
 			"surfaces_ceiling": 1,
@@ -995,12 +995,12 @@
 		}
 	},
 	"source": {
-		"deriver": "b4575b046ecc9118a39523e73032bd3f715e7eb6838f72b544f2878916150dc6",
-		"generator": "ea0ddd398771c8a4163bfd88d9fd6f66fa939c1c6685b4d006fbb6cb894857dc",
+		"deriver": "ada9b9776a2e28da7f8af94ea52043662a39d64530b867822be6aeb3ab83d74d",
+		"generator": "6005f4064cdd98b2ebad17d7cdc8825bb7833d41e7407529ac9bc6fce8fb2802",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "d35ef25e8098527a1e8dc08fe1831514663c09e91fdca8945752347053321ce1",
+				"hash": "99fc563ec0178e24ccdc18a44a063775fe220bccfee938ac3a41dfe59ad8be54",
 				"id": "sculpt-kit",
 				"kind": "kit"
 			},

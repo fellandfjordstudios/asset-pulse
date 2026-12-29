@@ -63,7 +63,7 @@
 	],
 	"effort": "full",
 	"id": "built/railed-footbridge",
-	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
+	"judge": "fd057434411a650e6d01cc63c780bdf0dfb512c24b29f571316d6fff6adc2737",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -86,11 +86,11 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 6,
+				"candidates": 0,
 				"trace": "built__railed-footbridge#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 11,
+				"candidates": 0,
 				"trace": "built__railed-footbridge#2.trace.jsonl"
 			},
 			"3": {
@@ -134,14 +134,14 @@
 			"error": 0.001851851851851852,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "ec7bc2ea00e44062d24f1af9e47e4463ac73dde80dfc60232c7ec9648810e1b8",
+			"judged": "04c16abb9e37239476f318c9bacd10e318ca4726ed1107737d3869769da4be9f",
 			"keep": {
 				"bolt": 0.03125
 			},
 			"look_past": {
 				"beaten": false,
 				"first": "KIT (its own build at the rung's pixel, keeping bolt 0.031)",
-				"looked": 1,
+				"looked": 1.0,
 				"order": [
 					"kit",
 					"child",
@@ -168,10 +168,10 @@
 				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)",
 				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel, keeping bolt 0.031)) is 1 route(s), and the one looked at did not improve on it"
 			],
-			"peak_mb": 1267.0,
+			"peak_mb": 393.0,
 			"route": "kit",
-			"search_s": 155.20000000000002,
-			"searched": "search",
+			"search_s": 137.6,
+			"searched": "recheck",
 			"surfaces": 3,
 			"surfaces_ceiling": 3,
 			"verdict": {
@@ -210,14 +210,14 @@
 			"error": 0.007407407407407408,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "9331902fb60215c7532c96ed2471b6522735b55303489c3f3a078d53e3c1a013",
+			"judged": "99d1540e0406e35287ee60b623b3edba3a2df5a3ad1d76ca4e9aa8c464c93af3",
 			"keep": {
 				"bolt": 0.03125
 			},
 			"look_past": {
 				"beaten": false,
 				"first": "KIT (its own build at the rung's pixel, keeping bolt 0.031)",
-				"looked": 0,
+				"looked": 0.0,
 				"order": [
 					"kit",
 					"child",
@@ -239,10 +239,10 @@
 				"IMPOSTOR: not offered -- rung 2 requires KIT (`required_routes`)",
 				"KIT (its own build at 2 of the band's pixels, keeping bolt 0.031) held at 1992, the same cost as the route taken, found first"
 			],
-			"peak_mb": 835.0,
+			"peak_mb": 350.0,
 			"route": "kit",
-			"search_s": 193.60000000000002,
-			"searched": "search",
+			"search_s": 107.0,
+			"searched": "recheck",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -282,12 +282,12 @@
 			"candidates": [
 				{
 					"cost": 2,
-					"holds": false,
+					"holds": true,
 					"judge": "impostor",
 					"picture": -1.0,
-					"px_over": 2,
+					"px_over": null,
 					"route": "impostor",
-					"value": 12
+					"value": 16
 				}
 			],
 			"checked_at": 11,
@@ -300,7 +300,7 @@
 			"error": 0.02962962962962963,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "98ac4db0e29d1e176aff030916437d0cba07709a166298f9b511ac6ab7fb4aa3",
+			"judged": "04ee7578ce5fbd163a90d3496238128959f6d144fe7c45df6c6d90b8cb0f9b6e",
 			"measured": {
 				"cost": 2,
 				"coverage_rel": 0.0,
@@ -312,10 +312,10 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 3, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 845.0,
+			"peak_mb": 397.0,
 			"route": "impostor",
-			"search_s": 45.2,
-			"searched": "search",
+			"search_s": 109.5,
+			"searched": "recheck",
 			"source_pixel_scale": 32.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
@@ -328,13 +328,13 @@
 				"over": null,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
-				"worst": 0.48550000000000004
+				"worst": 0.4855
 			}
 		}
 	},
 	"source": {
 		"children": "02cce3b2cec48673122a5e9406fa446ff7a72060ce0aa6a0e62bef3498455410",
-		"deriver": "b4575b046ecc9118a39523e73032bd3f715e7eb6838f72b544f2878916150dc6",
+		"deriver": "ada9b9776a2e28da7f8af94ea52043662a39d64530b867822be6aeb3ab83d74d",
 		"generator": "1f49f86ece8f6f967afee3a840f2894aa8293db52a02ac725a9c50f44d3d34d2",
 		"outside": [
 			{
