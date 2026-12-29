@@ -45,7 +45,7 @@
 	],
 	"effort": "full",
 	"id": "food/brunost-flatbread",
-	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
+	"judge": "fd057434411a650e6d01cc63c780bdf0dfb512c24b29f571316d6fff6adc2737",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -65,11 +65,11 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 1,
 				"trace": "food__brunost-flatbread#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 0,
+				"candidates": 13,
 				"trace": "food__brunost-flatbread#2.trace.jsonl"
 			}
 		}
@@ -103,7 +103,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00406,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "merged",
 					"value": 0.08235429999999996
 				}
@@ -113,14 +113,14 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.001297
 			},
 			"error": 0.004052126957232116,
 			"every_piece": true,
 			"fraction": 0.08235429999999996,
 			"from_rung": 0,
-			"judged": "66db9673618ec8fd2a09e8be8de60511a7901fa844d90b8eff9fb0b28f7e61d0",
+			"judged": "3da1f4366c4f9bd3ab30def914b15b9ce28b132c092ca239e3fddcf463579e97",
 			"look_past": {
 				"beaten": false,
 				"first": "MERGED (its parts at their own rungs, joined, then REDUCED every piece to 0.082)",
@@ -144,15 +144,15 @@
 				"part_shift": {
 					"berry_skin_0": -0.001,
 					"berry_skin_1": -0.00142,
-					"berry_skin_2": -0.00114,
+					"berry_skin_2": -0.0011400000000000002,
 					"board": 0.00534,
 					"calyx": 0.00011,
-					"end_grain": 0.00069,
+					"end_grain": 0.0006900000000000001,
 					"flatbread": 0.00372,
-					"rind": -0.00631,
-					"slice_0": 0.00077,
+					"rind": -0.0063100000000000005,
+					"slice_0": 0.0007700000000000001,
 					"slice_1": 0.00063,
-					"slice_2": 0.00045
+					"slice_2": 0.00045000000000000004
 				},
 				"picture": 0.00406
 			},
@@ -164,13 +164,13 @@
 				"REDUCE from rung 0: rung 0 places its parts, and a composite is not simplified as their merge (fleet/composite-derivation.md)",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 303.0,
+			"peak_mb": 370.0,
 			"route": "merged",
 			"routes": {
 				"reduce": 11.0
 			},
-			"search_s": 8.200000000000001,
-			"searched": "replay",
+			"search_s": 28.1,
+			"searched": "recheck",
 			"surfaces": 11,
 			"surfaces_ceiling": 11,
 			"verdict": {
@@ -185,7 +185,7 @@
 			}
 		},
 		"2": {
-			"atlas_bytes": 37748736.0,
+			"atlas_bytes": 37748736,
 			"atlas_profiles": {
 				"native-desktop": {
 					"budget_mb": 2048.0,
@@ -215,11 +215,11 @@
 					"picture": -1.0,
 					"px_over": null,
 					"route": "impostor",
-					"value": 24.0
+					"value": 24
 				}
 			],
 			"checked_at": 8,
-			"draw_calls": 1.0,
+			"draw_calls": 1,
 			"drawn": {
 				"excess": 0.3272,
 				"judge": "drawn",
@@ -228,7 +228,7 @@
 			"error": 0.016208507828928465,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "a2aeaa8f9926b82956865e278e09ecd628719af2b60cda458cd8342353b6696e",
+			"judged": "089c900b35a5532f84b679c90bdf504297372e45fb55907e14ed1850745c7d23",
 			"measured": {
 				"cost": 2,
 				"coverage_rel": 0.0,
@@ -240,14 +240,14 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 2, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 298.0,
+			"peak_mb": 392.0,
 			"route": "impostor",
-			"search_s": 2.5,
-			"searched": "replay",
+			"search_s": 19.400000000000002,
+			"searched": "recheck",
 			"source_pixel_scale": 8.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
-			"tiles": 24.0,
+			"tiles": 24,
 			"verdict": {
 				"code": "f4607a34c9c8fdb3",
 				"configurations": 8,
@@ -262,12 +262,12 @@
 	},
 	"source": {
 		"children": "cb51b65ba592095c36c8501bc984d0e0bccea378f3cf5f302896c11c5fde48db",
-		"deriver": "b4575b046ecc9118a39523e73032bd3f715e7eb6838f72b544f2878916150dc6",
+		"deriver": "f328ba604ad8d2be5ba52ebfa5844fa2ff7613308eb174a0d433a280222e3d42",
 		"generator": "6daf0ce8a7f6553563e74aeecb77f420b7041d1eb1a33357106f8e76d350ac2c",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"hash": "87e765fde7c22bf14b62cd16b6259a5df2e1813c4917bf8d3078dd9b9bd13303",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

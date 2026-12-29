@@ -80,7 +80,7 @@
 				"trace": "animal__brown-trout#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 16,
+				"candidates": 17,
 				"trace": "animal__brown-trout#2.trace.jsonl"
 			}
 		}
@@ -90,18 +90,18 @@
 		"seed": 314
 	},
 	"replay": {
-		"1": "623b8dae6ea61aa092f698191d00c7e52a49d8e9945499c7205b118a7e371dbd",
-		"2": "a9bd140025ada999d89e0d76935f290f099891da335cd0a9d1bee44fb3fe60ee"
+		"1": "39bd899c8f9a3fb326185e0783e962aa3bcffaa1dcf42b8b1cad88cdf94ee0c1",
+		"2": "b70dd3091a4c8aa26629a384b631b866431fd6248d391137e1519acd8913796b"
 	},
 	"rungs": {
 		"1": {
-			"budget": 10749,
+			"budget": 10760,
 			"cancel_across": true,
 			"cancel_near": true,
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 22242,
+					"cost": 22288,
 					"holds": false,
 					"judge": "drawn",
 					"picture": 0.00398,
@@ -110,20 +110,20 @@
 					"value": 1.0
 				},
 				{
-					"cost": 3780,
+					"cost": 4076,
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00398,
 					"px_over": 0,
 					"route": "reduce",
-					"value": 0.145195
+					"value": 0.155217
 				}
 			],
 			"cap": 0.00046310022368367047,
 			"chain": "error",
 			"chain_beaten": {
 				"chain": "fraction",
-				"cost": 18326,
+				"cost": 18498,
 				"fraction": 0.7
 			},
 			"chains": {
@@ -131,19 +131,19 @@
 			},
 			"checked_at": 9,
 			"drawn": {
-				"excess": 0.25,
+				"excess": 0.4375,
 				"holds": true,
 				"judge": "drawn",
 				"over": 0,
-				"pixel_m": 0.001302
+				"pixel_m": 0.001303
 			},
 			"error": 0.0037048017894693638,
-			"fraction": 0.145195,
+			"fraction": 0.155217,
 			"from_rung": 0,
-			"judged": "06b744d4ef3b0b56813d8097c384e849f718ebf19aa9779b7ee965bb86ab1170",
+			"judged": "6130bd4a62e206561509dd2e58f46be9a12df5980021d2731eea77a0d8de2070",
 			"look_past": {
 				"beaten": false,
-				"first": "REDUCE to its error cap 0.125x the band's (0.145 kept)",
+				"first": "REDUCE to its error cap 0.125x the band's (0.155 kept)",
 				"looked": 0,
 				"order": [
 					"kit",
@@ -158,50 +158,50 @@
 				]
 			},
 			"measured": {
-				"cost": 3780,
-				"coverage_rel": -0.0013200000000000002,
+				"cost": 4076,
+				"coverage_rel": -0.00142,
 				"floor": 0.00398,
 				"part_shift": {
-					"body": 0.0007000000000000001,
-					"body_aft": 0.00018,
-					"body_mid": 0.0009400000000000001,
-					"body_rear": 0.00029,
-					"cornea": 3.0000000000000004e-05,
+					"body": 0.0009400000000000001,
+					"body_aft": 0.00024000000000000003,
+					"body_mid": 0.00126,
+					"body_rear": 0.00038,
+					"cornea": 5e-05,
 					"dark": 4e-05,
-					"dorsal_aft": 0.00030000000000000003,
-					"dorsal_backmid": 0.00038,
-					"dorsal_fin": 0.00032,
-					"dorsal_front": 0.0005200000000000001,
-					"dorsal_mid": 0.00046,
-					"dorsal_rear": 0.00036,
-					"dorsal_skin": 0.0007700000000000001,
-					"fin": 0.00054,
+					"dorsal_aft": 0.00041000000000000005,
+					"dorsal_backmid": 0.00064,
+					"dorsal_fin": 0.00043000000000000004,
+					"dorsal_front": 0.00079,
+					"dorsal_mid": 0.00068,
+					"dorsal_rear": 0.00054,
+					"dorsal_skin": 0.00101,
+					"fin": 0.00071,
 					"fin_edge": 3.0000000000000004e-05,
-					"fin_ray": -0.0089,
-					"head": 0.00099,
+					"fin_ray": -0.013210000000000001,
+					"head": 0.0014800000000000002,
 					"iris_l": 1e-05,
 					"iris_r": 1e-05,
-					"lip": -0.00034,
-					"oral": 0.00034,
-					"socket": -0.00029,
-					"tail": 0.0007400000000000001,
-					"tongue": 4e-05,
-					"ventral_skin": 0.0020800000000000003
+					"lip": -0.00033000000000000005,
+					"oral": 0.00046,
+					"socket": -0.00025,
+					"tail": 0.00084,
+					"tongue": 6.000000000000001e-05,
+					"ventral_skin": 0.0025800000000000003
 				},
 				"picture": 0.00398
 			},
 			"measured_of": 1,
 			"not_taken": [
 				"IMPOSTOR: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)",
-				"KIT: none holds at 0.0037 -- the finest tried (1.000) fails at {\"girth_ratio\":0.4} seed 314: part 'ventral_skin' changes its share of the picture by -0.0461 against 0.0305 allowed (its colour's share of the subject)",
+				"KIT: none holds at 0.0037 -- the finest tried (1.000) fails at {\"girth_ratio\":0.4} seed 314: part 'ventral_skin' changes its share of the picture by -0.0466 against 0.0305 allowed (its colour's share of the subject)",
 				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 480.0,
+			"peak_mb": 482.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 132
 			},
-			"search_s": 226.3,
+			"search_s": 140.20000000000002,
 			"searched": "search",
 			"surfaces": 25,
 			"surfaces_ceiling": 25,
@@ -213,63 +213,57 @@
 				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
-				"worst": 0.25
+				"worst": 0.4375
 			}
 		},
 		"2": {
-			"budget": 2687,
+			"budget": 2690,
 			"cancel_across": true,
 			"cancel_near": true,
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 20232,
+					"cost": 20260,
 					"holds": true,
 					"judge": "drawn",
-					"picture": 0.00423,
+					"picture": 0.0049900000000000005,
 					"px_over": 0,
 					"route": "kit",
 					"value": {}
 				},
 				{
-					"cost": 2272,
+					"cost": 2318,
 					"holds": true,
 					"judge": "drawn",
-					"picture": 0.01119,
+					"picture": 0.02125,
 					"px_over": 0,
 					"route": "reduce",
-					"value": 0.601058
+					"value": 0.04035360699999998
 				}
 			],
-			"cap": 0.014819207157877455,
-			"chain": "group",
 			"chain_beaten": {
-				"chain": "fraction",
-				"cost": 2276,
-				"fraction": 0.08235429999999996
+				"cap": 0.014819207157877455,
+				"chain": "error",
+				"cost": 2518
 			},
 			"chains": {
-				"error": "lost",
-				"group": "kept"
+				"error": "lost"
 			},
 			"checked_at": 9,
 			"drawn": {
-				"excess": 0.3125,
+				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
 				"over": 0,
-				"pixel_m": 0.005208
+				"pixel_m": 0.0052109999999999995
 			},
 			"error": 0.014819207157877455,
-			"fraction": 0.601058,
+			"fraction": 0.04035360699999998,
 			"from_rung": 1,
-			"group_caps": {
-				"0:1": 0.02963841431575491
-			},
-			"judged": "ff57c48a72e5c803faa0d4bb30e54530ad46f16d391f46f4ea9b0de54fe098cf",
+			"judged": "2e554b37eb9f1bea20781ebfb066bd7a90efc44e29c3ce6cc62e36edcbeeb6e5",
 			"look_past": {
 				"beaten": false,
-				"first": "REDUCE each group to its own cap, 1.0x the band's at the finest (0.601 kept)",
+				"first": "REDUCE to 0.040",
 				"looked": 0,
 				"order": [
 					"kit",
@@ -289,217 +283,217 @@
 					{
 						"holds": true,
 						"mean_after": [
-							0.22176846861839294,
-							0.17279425263404846,
-							0.08862510323524475
+							0.2212076634168625,
+							0.17218005657196045,
+							0.0880645215511322
 						],
 						"mean_before": [
-							0.22176846861839294,
-							0.17279425263404846,
-							0.08862510323524475
+							0.2212076634168625,
+							0.17218005657196045,
+							0.0880645215511322
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.015095308423042297,
-							0.011500423774123192,
-							0.005129983648657799
+							0.015111427754163742,
+							0.011572781950235367,
+							0.005219029728323221
 						],
 						"variance_before": [
-							0.015095308423042297,
-							0.011500423774123192,
-							0.005129983648657799
+							0.015111427754163742,
+							0.011572781950235367,
+							0.005219029728323221
 						]
 					},
 					{
 						"holds": true,
 						"mean_after": [
-							0.2213776707649231,
-							0.17223376035690308,
-							0.0886322632431984
+							0.22104106843471527,
+							0.17184776067733765,
+							0.08824699372053146
 						],
 						"mean_before": [
-							0.2213776707649231,
-							0.17223376035690308,
-							0.0886322632431984
+							0.22104106843471527,
+							0.17184776067733765,
+							0.08824699372053146
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.01491548866033554,
-							0.01135990396142006,
-							0.0050477273762226105
+							0.015013489872217178,
+							0.011510265991091728,
+							0.005179820116609335
 						],
 						"variance_before": [
-							0.01491548866033554,
-							0.01135990396142006,
-							0.0050477273762226105
+							0.015013489872217178,
+							0.011510265991091728,
+							0.005179820116609335
 						]
 					},
 					{
 						"holds": true,
 						"mean_after": [
-							0.2189170867204666,
-							0.16943007707595825,
-							0.08591637760400772
+							0.219480499625206,
+							0.16985878348350525,
+							0.08598936349153519
 						],
 						"mean_before": [
-							0.2189170867204666,
-							0.16943007707595825,
-							0.08591637760400772
+							0.219480499625206,
+							0.16985878348350525,
+							0.08598936349153519
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.013278845697641373,
-							0.009876038879156113,
-							0.0042542447336018085
+							0.012770254164934158,
+							0.00941789336502552,
+							0.004011233802884817
 						],
 						"variance_before": [
-							0.013278845697641373,
-							0.009876038879156113,
-							0.0042542447336018085
+							0.012770254164934158,
+							0.00941789336502552,
+							0.004011233802884817
 						]
 					},
 					{
 						"holds": true,
 						"mean_after": [
-							0.22066256403923035,
-							0.17140862345695496,
-							0.08803126960992813
+							0.22155338525772095,
+							0.17222186923027039,
+							0.08848996460437775
 						],
 						"mean_before": [
-							0.22066256403923035,
-							0.17140862345695496,
-							0.08803126960992813
+							0.22155338525772095,
+							0.17222186923027039,
+							0.08848996460437775
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.014530301094055176,
-							0.011002326384186745,
-							0.004849155433475971
+							0.014894191175699234,
+							0.01139923743903637,
+							0.005125083029270172
 						],
 						"variance_before": [
-							0.014530301094055176,
-							0.011002326384186745,
-							0.004849155433475971
+							0.014894191175699234,
+							0.01139923743903637,
+							0.005125083029270172
 						]
 					},
 					{
 						"holds": true,
 						"mean_after": [
-							0.2128199338912964,
-							0.16407760977745056,
-							0.08287122845649719
+							0.21416763961315155,
+							0.1652640849351883,
+							0.08370740711688995
 						],
 						"mean_before": [
-							0.2128199338912964,
-							0.16407760977745056,
-							0.08287122845649719
+							0.21416763961315155,
+							0.1652640849351883,
+							0.08370740711688995
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.013020545244216919,
-							0.009823601692914963,
-							0.00425356812775135
+							0.0132700614631176,
+							0.010037491098046303,
+							0.00437071081250906
 						],
 						"variance_before": [
-							0.013020545244216919,
-							0.009823601692914963,
-							0.00425356812775135
+							0.0132700614631176,
+							0.010037491098046303,
+							0.00437071081250906
 						]
 					},
 					{
 						"holds": true,
 						"mean_after": [
-							0.2255842685699463,
-							0.17630906403064728,
-							0.09127259254455566
+							0.22611543536186218,
+							0.17663677036762238,
+							0.09141473472118378
 						],
 						"mean_before": [
-							0.2255842685699463,
-							0.17630906403064728,
-							0.09127259254455566
+							0.22611543536186218,
+							0.17663677036762238,
+							0.09141473472118378
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.01565726101398468,
-							0.01201854832470417,
-							0.005452635698020458
+							0.015940379351377487,
+							0.012292621657252312,
+							0.0056289127096533775
 						],
 						"variance_before": [
-							0.01565726101398468,
-							0.01201854832470417,
-							0.005452635698020458
+							0.015940379351377487,
+							0.012292621657252312,
+							0.0056289127096533775
 						]
 					},
 					{
 						"holds": true,
 						"mean_after": [
-							0.21775232255458832,
-							0.1678258180618286,
-							0.08444308489561081
+							0.21500413119792938,
+							0.16525179147720337,
+							0.08260133117437363
 						],
 						"mean_before": [
-							0.21775232255458832,
-							0.1678258180618286,
-							0.08444308489561081
+							0.21500413119792938,
+							0.16525179147720337,
+							0.08260133117437363
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.013134174048900604,
-							0.00986969843506813,
-							0.00431119604036212
+							0.012594029307365417,
+							0.00936933234333992,
+							0.0040641063824296
 						],
 						"variance_before": [
-							0.013134174048900604,
-							0.00986969843506813,
-							0.00431119604036212
+							0.012594029307365417,
+							0.00936933234333992,
+							0.0040641063824296
 						]
 					},
 					{
 						"holds": true,
 						"mean_after": [
-							0.22315849363803864,
-							0.17434948682785034,
-							0.09019622951745987
+							0.22002381086349487,
+							0.17138609290122986,
+							0.08792112022638321
 						],
 						"mean_before": [
-							0.22315849363803864,
-							0.17434948682785034,
-							0.09019622951745987
+							0.22002381086349487,
+							0.17138609290122986,
+							0.08792112022638321
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.015351112931966782,
-							0.01153857633471489,
-							0.005057794973254204
+							0.014340464025735855,
+							0.010649317875504494,
+							0.0046127112582325935
 						],
 						"variance_before": [
-							0.015351112931966782,
-							0.01153857633471489,
-							0.005057794973254204
+							0.014340464025735855,
+							0.010649317875504494,
+							0.0046127112582325935
 						]
 					},
 					{
 						"holds": true,
 						"mean_after": [
-							0.22144776582717896,
-							0.17217156291007996,
-							0.08794058859348297
+							0.22076188027858734,
+							0.17162133753299713,
+							0.08755715191364288
 						],
 						"mean_before": [
-							0.22144776582717896,
-							0.17217156291007996,
-							0.08794058859348297
+							0.22076188027858734,
+							0.17162133753299713,
+							0.08755715191364288
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.014974597841501236,
-							0.011429734528064728,
-							0.005118478089570999
+							0.014472443610429764,
+							0.010973667725920677,
+							0.004875951912254095
 						],
 						"variance_before": [
-							0.014974597841501236,
-							0.011429734528064728,
-							0.005118478089570999
+							0.014472443610429764,
+							0.010973667725920677,
+							0.004875951912254095
 						]
 					}
 				],
@@ -507,52 +501,52 @@
 			},
 			"materials": "merged",
 			"measured": {
-				"cost": 2272,
-				"coverage_rel": -0.028610000000000003,
+				"cost": 2318,
+				"coverage_rel": -0.034210000000000004,
 				"floor": 0.00398,
 				"part_shift": {
-					"body": 0.00299,
-					"body_aft": 0.00075,
-					"body_mid": 0.0034200000000000003,
-					"body_rear": 0.0012000000000000001,
-					"cornea": 0.0001,
-					"dark": -0.00017,
-					"dorsal_aft": 0.00125,
-					"dorsal_backmid": 0.00185,
-					"dorsal_fin": 0.00117,
-					"dorsal_front": 0.00233,
-					"dorsal_mid": 0.00197,
-					"dorsal_rear": 0.0015500000000000002,
-					"dorsal_skin": 0.00199,
-					"fin": 0.00197,
-					"fin_edge": 0.0001,
-					"fin_ray": -0.008660000000000001,
-					"head": -0.0039700000000000004,
-					"iris_l": 3.0000000000000004e-05,
+					"body": 0.0034800000000000005,
+					"body_aft": 0.0008300000000000001,
+					"body_mid": 0.00436,
+					"body_rear": 0.0013900000000000002,
+					"cornea": 0.00012000000000000002,
+					"dark": -0.00011,
+					"dorsal_aft": 0.0013200000000000002,
+					"dorsal_backmid": 0.00219,
+					"dorsal_fin": 0.0014000000000000002,
+					"dorsal_front": 0.0026300000000000004,
+					"dorsal_mid": 0.00236,
+					"dorsal_rear": 0.0018300000000000002,
+					"dorsal_skin": 0.00233,
+					"fin": 0.0023000000000000004,
+					"fin_edge": 0.00011,
+					"fin_ray": -0.01365,
+					"head": -0.0032600000000000003,
+					"iris_l": 4e-05,
 					"iris_r": 3.0000000000000004e-05,
-					"lip": -0.00288,
-					"oral": 0.0013200000000000002,
-					"socket": -0.00466,
-					"tail": 0.0027,
-					"tongue": -0.0074800000000000005,
-					"ventral_skin": -0.005350000000000001
+					"lip": -0.00289,
+					"oral": 0.00134,
+					"socket": -0.00464,
+					"tail": 0.0026400000000000004,
+					"tongue": -0.0074600000000000005,
+					"ventral_skin": -0.005280000000000001
 				},
-				"picture": 0.01119
+				"picture": 0.02125
 			},
 			"measured_of": 4,
 			"not_taken": [
 				"IMPOSTOR: the subject has a part seen through (plans/073 step 3); an opaque atlas would hide what shows through it",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 2 across 3 record(s), never held (tools/derive-prior.py --form solid --band 2)",
-				"KIT (its own build at the rung's pixel) held at 20232, dearer than the 2272 taken",
-				"KIT (its own build at 2 of the band's pixels) held at 20458, dearer than the 2272 taken",
-				"REDUCE to its error cap 0.0313x the band's (0.145 kept), carried from rung 1 held at 3780, dearer than the 2272 taken"
+				"KIT (its own build at the rung's pixel) held at 20260, dearer than the 2318 taken",
+				"KIT (its own build at 2 of the band's pixels) held at 20464, dearer than the 2318 taken",
+				"REDUCE to its error cap 0.0313x the band's (0.155 kept), carried from rung 1 held at 4076, dearer than the 2318 taken"
 			],
-			"peak_mb": 487.0,
+			"peak_mb": 493.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 99
+				"reduce": 86
 			},
-			"search_s": 1024.6000000000001,
+			"search_s": 602.8000000000001,
 			"searched": "search",
 			"surfaces": 5,
 			"surfaces_ceiling": 1,
@@ -564,23 +558,23 @@
 				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
-				"worst": 0.3125
+				"worst": 0.5
 			}
 		}
 	},
 	"source": {
-		"deriver": "ada9b9776a2e28da7f8af94ea52043662a39d64530b867822be6aeb3ab83d74d",
-		"generator": "a7c26f05c5c7c9b56119cc0fb4b57d1fb099e2170d4e43556f8910429f05f892",
+		"deriver": "f328ba604ad8d2be5ba52ebfa5844fa2ff7613308eb174a0d433a280222e3d42",
+		"generator": "d3367bc5be53968b667b0ca47b208d2415579d9e5254de92f7558b4b94f1dca0",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "99fc563ec0178e24ccdc18a44a063775fe220bccfee938ac3a41dfe59ad8be54",
+				"hash": "f609da3761cbd8ae562d2b4b633fb40ab1d571d47b4b0dc2a50fbb7f0e528ea7",
 				"id": "sculpt-kit",
 				"kind": "kit"
 			},
 			{
 				"commit": "local",
-				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"hash": "87e765fde7c22bf14b62cd16b6259a5df2e1813c4917bf8d3078dd9b9bd13303",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

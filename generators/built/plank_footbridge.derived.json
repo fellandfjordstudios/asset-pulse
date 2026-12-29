@@ -27,7 +27,7 @@
 	],
 	"effort": "full",
 	"id": "built/plank-footbridge",
-	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
+	"judge": "fd057434411a650e6d01cc63c780bdf0dfb512c24b29f571316d6fff6adc2737",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -44,7 +44,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 5,
+				"candidates": 17,
 				"trace": "built__plank-footbridge#1.trace.jsonl"
 			},
 			"2": {
@@ -71,6 +71,15 @@
 			"budget": 39117,
 			"candidates": [
 				{
+					"cost": 2,
+					"holds": false,
+					"judge": "impostor",
+					"picture": -1.0,
+					"px_over": 6249,
+					"route": "impostor",
+					"value": 32
+				},
+				{
 					"cost": 56334,
 					"holds": true,
 					"judge": "drawn",
@@ -91,7 +100,7 @@
 			"error": 0.001851851851851852,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "962c5592f588e6c79b9430d261149db8ea58d00528f309b2bca5416295a29af5",
+			"judged": "25df8ac839a8b0b04352266c9aaf3229c148e54d13ee1af3ed6ea8c9ae98e052",
 			"keep": {},
 			"look_past": {
 				"beaten": false,
@@ -123,14 +132,25 @@
 			},
 			"measured_of": 1,
 			"not_taken": [
-				"IMPOSTOR: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)",
+				"IMPOSTOR at 6x6 frames (atlas 1.8 MB) from rung 0 at 2x its pixel: 44093 pixel(s) differ at {} seed 314 (worst 0.79)",
+				"IMPOSTOR at 8x8 frames (atlas 3.2 MB) from rung 0 at 2x its pixel: 39011 pixel(s) differ at {} seed 314 (worst 0.71)",
+				"IMPOSTOR at 12x12 frames (atlas 7.2 MB) from rung 0 at 2x its pixel: 33765 pixel(s) differ at {} seed 314 (worst 0.69)",
+				"IMPOSTOR at 16x16 frames (atlas 12.8 MB) from rung 0 at 2x its pixel: 23466 pixel(s) differ at {} seed 314 (worst 0.67)",
+				"IMPOSTOR at 6x6 frames (atlas 1.8 MB) from rung 0: 44093 pixel(s) differ at {} seed 314 (worst 0.79)",
+				"IMPOSTOR at 8x8 frames (atlas 3.2 MB) from rung 0: 39011 pixel(s) differ at {} seed 314 (worst 0.71)",
+				"IMPOSTOR at 12x12 frames (atlas 7.2 MB) from rung 0: 33765 pixel(s) differ at {} seed 314 (worst 0.69)",
+				"IMPOSTOR at 16x16 frames (atlas 12.8 MB) from rung 0: 23466 pixel(s) differ at {} seed 314 (worst 0.67)",
+				"IMPOSTOR at 24x24 frames (atlas 28.9 MB) from rung 0 at 2x its pixel: 11420 pixel(s) differ at {} seed 314 (worst 0.71)",
+				"IMPOSTOR at 24x24 frames (atlas 28.9 MB) from rung 0: 11420 pixel(s) differ at {} seed 314 (worst 0.71)",
+				"IMPOSTOR at 32x32 frames (atlas 51.4 MB) from rung 0 at 2x its pixel: 6249 pixel(s) differ at {} seed 314 (worst 0.67)",
+				"IMPOSTOR at 32x32 frames (atlas 51.4 MB) from rung 0: 6249 pixel(s) differ at {} seed 314 (worst 0.67)",
 				"REDUCE from rung 0: rung 0 places its parts, and a composite is not simplified as their merge (fleet/composite-derivation.md)",
 				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)",
 				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel)) is 1 route(s), and the one looked at did not improve on it"
 			],
-			"peak_mb": 610.0,
+			"peak_mb": 618.0,
 			"route": "kit",
-			"search_s": 96.80000000000001,
+			"search_s": 176.5,
 			"searched": "search",
 			"surfaces": 4,
 			"surfaces_ceiling": 4,
@@ -169,7 +189,7 @@
 			"error": 0.007407407407407408,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "b34dc3e5260afa74e5b6db4cd542a3381ea878968c21756da3bdce7c2884b9a7",
+			"judged": "37c566aea531ca11bfe5fc633e78c11ae7cd8f2e3ed051d1987cd4a928774d8c",
 			"keep": {},
 			"look_past": {
 				"beaten": false,
@@ -196,9 +216,9 @@
 				"IMPOSTOR: not offered -- rung 2 requires KIT (`required_routes`)",
 				"KIT (its own build at 2 of the band's pixels) held at 2540, the same cost as the route taken, found first"
 			],
-			"peak_mb": 477.0,
+			"peak_mb": 481.0,
 			"route": "kit",
-			"search_s": 51.800000000000004,
+			"search_s": 50.800000000000004,
 			"searched": "search",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
@@ -257,7 +277,7 @@
 			"error": 0.02962962962962963,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "309801f3df7b47f3a7c8a81fce9daf3a080253496ffae58671329264c824be54",
+			"judged": "317c1a4be0a0647657a3eb6badf478695951214b78711eed3cf2ee37808ee209",
 			"measured": {
 				"cost": 2,
 				"coverage_rel": 0.0,
@@ -269,9 +289,9 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 3, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 496.0,
+			"peak_mb": 498.0,
 			"route": "impostor",
-			"search_s": 49.800000000000004,
+			"search_s": 50.5,
 			"searched": "search",
 			"source_pixel_scale": 32.0,
 			"surfaces": 1,
@@ -291,12 +311,12 @@
 	},
 	"source": {
 		"children": "ae95c9c0177c9b12fa2b43b093aa990d8f082a5ff641c868c8f4cb9443477f44",
-		"deriver": "b4575b046ecc9118a39523e73032bd3f715e7eb6838f72b544f2878916150dc6",
-		"generator": "bd1a426e4256e2fcfe2bf19b4dbabba1cd012f5bc4c3da8c56d955abbfd09975",
+		"deriver": "f328ba604ad8d2be5ba52ebfa5844fa2ff7613308eb174a0d433a280222e3d42",
+		"generator": "94d2dc5902d70915ee69fd1f437453aa6a22e09fd2489c6df1f6f40fbd4c9006",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"hash": "87e765fde7c22bf14b62cd16b6259a5df2e1813c4917bf8d3078dd9b9bd13303",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

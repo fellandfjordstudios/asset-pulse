@@ -226,7 +226,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 1,
+				"candidates": 23,
 				"trace": "animal__california-newt#1.trace.jsonl"
 			}
 		}
@@ -236,7 +236,7 @@
 		"seed": 314
 	},
 	"replay": {
-		"1": "3daee80c14825a78f6e253e60546503fdc59e7185338464bfe58130d7ff25b14"
+		"1": "d046249658b0ebfc99f8bbf097e09bcf279b9bd62eaa38250ba556129769f669"
 	},
 	"rungs": {
 		"1": {
@@ -246,50 +246,58 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 7212.0,
-					"holds": true,
+					"cost": 7304,
+					"holds": false,
 					"judge": "drawn",
-					"picture": 0.00398,
-					"px_over": 0.0,
+					"picture": 0.007970000000000001,
+					"px_over": 1,
 					"route": "kit",
-					"value": {}
+					"value": 1.0
 				},
 				{
-					"cost": 2586,
+					"cost": 2072,
 					"holds": true,
 					"judge": "drawn",
-					"picture": 0.00398,
+					"picture": 0.004260000000000001,
 					"px_over": 0,
 					"route": "reduce",
-					"value": 0.25244
+					"value": 0.20202799999999999
 				}
 			],
-			"cap": 0.00129668062631427,
-			"chain": "error",
+			"cap": 0.0025933612526285546,
+			"chain": "group",
 			"chain_beaten": {
 				"chain": "fraction",
-				"cost": 5012.0,
+				"cost": 5018,
 				"fraction": 0.48999999999999994
 			},
 			"chains": {
-				"error": "kept"
+				"error": "kept",
+				"group": "kept"
 			},
 			"checked_at": 31,
 			"drawn": {
-				"excess": 0.3125,
+				"excess": 0.4375,
 				"holds": true,
 				"judge": "drawn",
 				"over": 0,
 				"pixel_m": 0.0007779999999999999
 			},
 			"error": 0.005186722505257109,
-			"fraction": 0.25244,
+			"fraction": 0.20202799999999999,
 			"from_rung": 0,
-			"judged": "92d646ec07c53b01bb8d7557ab6dc4bb66e3b7c486fa44030cef4ce71dbe148b",
+			"group_caps": {
+				"1:1": 0.005186722505257109,
+				"2:1": 0.005186722505257109,
+				"5:0": 0.010373445010514218,
+				"5:1": 0.010373445010514218,
+				"5:2": 0.020746890021028436
+			},
+			"judged": "72b5ee8e5ac89b9b9eece421f40f1f1d22f904665634fe46cca785023db0fa49",
 			"look_past": {
 				"beaten": false,
-				"first": "REDUCE to its error cap 0.25x the band's (0.252 kept)",
-				"looked": 0.0,
+				"first": "REDUCE each group to its own cap, 0.5x the band's at the finest (0.202 kept)",
+				"looked": 0,
 				"order": [
 					"kit",
 					"child",
@@ -303,29 +311,29 @@
 				]
 			},
 			"measured": {
-				"cost": 2586,
-				"coverage_rel": -0.004260000000000001,
+				"cost": 2072,
+				"coverage_rel": -0.018170000000000002,
 				"floor": 0.00398,
 				"part_shift": {
-					"dorsum": 0.00215,
-					"eye": -0.00084,
-					"pupil": -9e-05,
-					"venter": -0.0011400000000000002
+					"dorsum": 0.00905,
+					"eye": -0.012730000000000002,
+					"pupil": -8e-05,
+					"venter": 0.00466
 				},
-				"picture": 0.00398
+				"picture": 0.004260000000000001
 			},
-			"measured_of": 2,
+			"measured_of": 1,
 			"not_taken": [
-				"THIN: skipped by the prior -- judged 6 times for solid subjects at band 1 across 6 record(s), never held (tools/derive-prior.py --form solid --band 1)",
-				"KIT (its own build at the rung's pixel) held at 7212, dearer than the 2586 taken"
+				"KIT: none holds at 0.0052 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 1 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.61), one pixel 0.00078 m",
+				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 506.0,
+			"peak_mb": 512.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 14.0
+				"reduce": 14
 			},
-			"search_s": 130.3,
-			"searched": "recheck",
+			"search_s": 281.6,
+			"searched": "search",
 			"surfaces": 4,
 			"surfaces_ceiling": 4,
 			"verdict": {
@@ -333,20 +341,26 @@
 				"configurations": 31,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
-				"worst": 0.3125
+				"worst": 0.4375
 			}
 		}
 	},
 	"source": {
-		"deriver": "ada9b9776a2e28da7f8af94ea52043662a39d64530b867822be6aeb3ab83d74d",
-		"generator": "1e9aa3347ace6fa6e0825e777dc72431398dfc30703e1842187747fbe46e1cbe",
+		"deriver": "f328ba604ad8d2be5ba52ebfa5844fa2ff7613308eb174a0d433a280222e3d42",
+		"generator": "e7ef6f3c172b468d45fe9fc1b25d3d4f22113e6197fb2cac34d2e7dae5106435",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"hash": "f609da3761cbd8ae562d2b4b633fb40ab1d571d47b4b0dc2a50fbb7f0e528ea7",
+				"id": "sculpt-kit",
+				"kind": "kit"
+			},
+			{
+				"commit": "local",
+				"hash": "87e765fde7c22bf14b62cd16b6259a5df2e1813c4917bf8d3078dd9b9bd13303",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

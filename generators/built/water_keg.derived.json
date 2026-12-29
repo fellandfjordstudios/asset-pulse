@@ -72,11 +72,11 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 1,
+				"candidates": 0,
 				"trace": "built__water-keg#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 8,
+				"candidates": 0,
 				"trace": "built__water-keg#2.trace.jsonl"
 			}
 		}
@@ -110,7 +110,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.0045000000000000005,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "reduce",
 					"value": 0.608982
 				}
@@ -126,7 +126,7 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"pixel_m": 0.0012799999999999999
 			},
 			"error": 0.0033680016267903304,
@@ -160,18 +160,18 @@
 			},
 			"measured": {
 				"cost": 14048,
-				"coverage_rel": -0.0018200000000000002,
-				"floor": 0.0045000000000000005,
+				"coverage_rel": -0.00182,
+				"floor": 0.0045,
 				"part_shift": {
 					"binding": -0.0001,
 					"bung": -0.00054,
 					"eye": 2e-05,
-					"head": 0.0006100000000000001,
+					"head": 0.00061,
 					"hoop": -0.00093,
 					"rope": -0.00055,
 					"stave": 0.00118
 				},
-				"picture": 0.0045000000000000005
+				"picture": 0.0045
 			},
 			"measured_of": 1,
 			"not_taken": [
@@ -181,13 +181,13 @@
 				"REDUCE from rung 0 at {} seed 314: element 0's part 'stave' is 22 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 2 more groups)",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 423.0,
+			"peak_mb": 310.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 57.0
 			},
-			"search_s": 64.9,
-			"searched": "recheck",
+			"search_s": 9.4,
+			"searched": "replay",
 			"surfaces": 7,
 			"surfaces_ceiling": 7,
 			"verdict": {
@@ -202,7 +202,7 @@
 			}
 		},
 		"2": {
-			"atlas_bytes": 16777216,
+			"atlas_bytes": 16777216.0,
 			"atlas_profiles": {
 				"native-desktop": {
 					"budget_mb": 2048.0,
@@ -232,11 +232,11 @@
 					"picture": -1.0,
 					"px_over": null,
 					"route": "impostor",
-					"value": 16
+					"value": 16.0
 				}
 			],
 			"checked_at": 9,
-			"draw_calls": 1,
+			"draw_calls": 1.0,
 			"drawn": {
 				"excess": 0.4998,
 				"judge": "drawn",
@@ -257,14 +257,14 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 2, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 428.0,
+			"peak_mb": 312.0,
 			"route": "impostor",
-			"search_s": 22.1,
-			"searched": "recheck",
+			"search_s": 3.1,
+			"searched": "replay",
 			"source_pixel_scale": 4.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
-			"tiles": 16,
+			"tiles": 16.0,
 			"verdict": {
 				"code": "f4607a34c9c8fdb3",
 				"configurations": 9,
@@ -278,12 +278,12 @@
 		}
 	},
 	"source": {
-		"deriver": "ada9b9776a2e28da7f8af94ea52043662a39d64530b867822be6aeb3ab83d74d",
+		"deriver": "f328ba604ad8d2be5ba52ebfa5844fa2ff7613308eb174a0d433a280222e3d42",
 		"generator": "938778e7a56d1887172adaa836e8df763bb8c1b8095895adcafbae0993a97466",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"hash": "87e765fde7c22bf14b62cd16b6259a5df2e1813c4917bf8d3078dd9b9bd13303",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

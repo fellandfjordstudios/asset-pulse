@@ -240,7 +240,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 14,
 				"trace": "animal__fence-lizard#1.trace.jsonl"
 			}
 		}
@@ -268,11 +268,11 @@
 					}
 				},
 				{
-					"cost": 8366.0,
+					"cost": 8366,
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00398,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.715899
 				}
@@ -281,7 +281,7 @@
 			"colour": {
 				"judge": "each part's share held to keep 1's at the band",
 				"tolerance": 0.0166,
-				"worst": 0.0147
+				"worst": 0.014700000000000001
 			},
 			"drawn": {
 				"below_failing_keep_1": true,
@@ -302,7 +302,7 @@
 			"look_past": {
 				"beaten": false,
 				"first": "KIT (its own build at the rung's pixel, keeping scale 0.240, each kept piece covering 1.00x)",
-				"looked": 1.0,
+				"looked": 1,
 				"order": [
 					"kit",
 					"child",
@@ -330,10 +330,10 @@
 				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel, keeping scale 0.240, each kept piece covering 1.00x)) is 1 route(s), and the one looked at did not improve on it",
 				"REDUCE (every piece) each group to its own cap, 0.25x the band's at the finest (0.716 kept) held at 8366, dearer than the 3704 taken"
 			],
-			"peak_mb": 445.0,
+			"peak_mb": 671.0,
 			"route": "kit",
-			"search_s": 117.80000000000001,
-			"searched": "recheck",
+			"search_s": 342.5,
+			"searched": "search",
 			"surfaces": 7,
 			"surfaces_ceiling": 7,
 			"verdict": {
@@ -349,12 +349,18 @@
 		}
 	},
 	"source": {
-		"deriver": "ada9b9776a2e28da7f8af94ea52043662a39d64530b867822be6aeb3ab83d74d",
-		"generator": "1341f84b851f7b49d7e8a4342828310679f944c866c6318f4605431ca3ac158b",
+		"deriver": "f328ba604ad8d2be5ba52ebfa5844fa2ff7613308eb174a0d433a280222e3d42",
+		"generator": "8750e59265d61bbadfb13d17ddf47358114502644c6b9c22d4d2168d578dfc98",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"hash": "f609da3761cbd8ae562d2b4b633fb40ab1d571d47b4b0dc2a50fbb7f0e528ea7",
+				"id": "sculpt-kit",
+				"kind": "kit"
+			},
+			{
+				"commit": "local",
+				"hash": "87e765fde7c22bf14b62cd16b6259a5df2e1813c4917bf8d3078dd9b9bd13303",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

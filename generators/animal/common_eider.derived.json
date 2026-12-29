@@ -49,7 +49,7 @@
 				"trace": "animal__common-eider#2.trace.jsonl"
 			},
 			"3": {
-				"candidates": 4,
+				"candidates": 0,
 				"trace": "animal__common-eider#3.trace.jsonl"
 			}
 		}
@@ -60,7 +60,7 @@
 	},
 	"replay": {
 		"1": "1c5e80611abee769f8fa1c3b0cc8210e86caf85b70be3062fd2068106916a5f8",
-		"2": "334b852c660827f0633447744ab1baf3036ab5fe629b8f2e0bdd28de122db4b2",
+		"2": "4e16f3c0f08d135f180233ed387b4ffb30862f1caa97bdba79315ba898d86524",
 		"3": "f14efe67ddff2000fe33bd3869961d4684bc5872f061a129e2df7c444425e850"
 	},
 	"rungs": {
@@ -86,14 +86,14 @@
 				"over": 729.0,
 				"pixel_m": 0.001316
 			},
-			"error": 0.00216113437719046,
+			"error": 0.0021611343771904623,
 			"fraction": 1.0,
 			"from_rung": 0,
 			"judged": "8cf2bf660d55e4a10f08898ebcb9910a7dfe13e27ca6954e409fb5712541981c",
 			"keep": {},
 			"measured": {
 				"cost": 12190,
-				"coverage_rel": -0.040440000000000004,
+				"coverage_rel": -0.04044,
 				"floor": 0.00398,
 				"part_shift": {},
 				"picture": 0.01829
@@ -111,11 +111,11 @@
 				"IMPOSTOR: not offered -- rung 1 requires KIT (`required_routes`)",
 				"KIT: none holds at 0.0022 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 729 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.66), one pixel 0.00132 m; part 'white' changes its share of the picture by +0.2638 against 0.0244 allowed (its colour's share of the subject); part 'black' changes its share of the picture by +0.0303 against 0.0244 allowed (its colour's share of the subject); part 'quill_black' changes its share of the picture by -0.0283 against 0.0244 allowed (its colour's share of the subject); part 'contour_white' changes its share of the picture by -0.2661 against 0.0244 allowed (its colour's share of the subject)"
 			],
-			"peak_mb": 437.0,
+			"peak_mb": 440.0,
 			"required": "kit",
 			"route": "kit",
-			"search_s": 49.800000000000004,
-			"searched": "recheck",
+			"search_s": 11.8,
+			"searched": "replay",
 			"surfaces": 9,
 			"surfaces_ceiling": 12,
 			"tolerance": 0.0021611343771904623,
@@ -259,6 +259,7 @@
 				],
 				"holds": true
 			},
+			"materials": "merged",
 			"measured": {
 				"cost": 3748,
 				"coverage_rel": -0.05577000000000001,
@@ -280,10 +281,10 @@
 				"KIT: none holds at 0.0086 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 1 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.69), one pixel 0.00526 m; part 'white' changes its share of the picture by +0.2725 against 0.0499 allowed (its colour's share of the subject); part 'contour_white' changes its share of the picture by -0.2661 against 0.0499 allowed (its colour's share of the subject)",
 				"KIT at 2 pixels: none holds at 0.0086 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 1 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.69), one pixel 0.00526 m; part 'white' changes its share of the picture by +0.2725 against 0.0499 allowed (its colour's share of the subject); part 'contour_white' changes its share of the picture by -0.2661 against 0.0499 allowed (its colour's share of the subject)"
 			],
-			"peak_mb": 437.0,
+			"peak_mb": 442.0,
 			"required": "kit",
 			"route": "kit",
-			"search_s": 45.1,
+			"search_s": 29.5,
 			"searched": "recheck",
 			"surfaces": 2,
 			"surfaces_ceiling": 1,
@@ -300,7 +301,7 @@
 			}
 		},
 		"3": {
-			"atlas_bytes": 4194304,
+			"atlas_bytes": 4194304.0,
 			"atlas_profiles": {
 				"native-desktop": {
 					"budget_mb": 2048.0,
@@ -330,13 +331,13 @@
 					"picture": -1.0,
 					"px_over": null,
 					"route": "impostor",
-					"value": 16
+					"value": 16.0
 				}
 			],
 			"checked_at": 4,
-			"draw_calls": 1,
+			"draw_calls": 1.0,
 			"drawn": {
-				"excess": 0.38530000000000003,
+				"excess": 0.3853,
 				"judge": "drawn",
 				"why": "an impostor is judged at the drawn size, its frames blended"
 			},
@@ -355,14 +356,14 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 3, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 437.0,
+			"peak_mb": 442.0,
 			"route": "impostor",
-			"search_s": 43.1,
-			"searched": "recheck",
+			"search_s": 11.0,
+			"searched": "replay",
 			"source_pixel_scale": 32.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
-			"tiles": 16,
+			"tiles": 16.0,
 			"verdict": {
 				"code": "f4607a34c9c8fdb3",
 				"configurations": 4,
@@ -376,18 +377,18 @@
 		}
 	},
 	"source": {
-		"deriver": "ada9b9776a2e28da7f8af94ea52043662a39d64530b867822be6aeb3ab83d74d",
+		"deriver": "f328ba604ad8d2be5ba52ebfa5844fa2ff7613308eb174a0d433a280222e3d42",
 		"generator": "8fd775eeeac2a9478d019ae05ccba13edcc5d757b3f7cdc11ecb21cbccdc7595",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "99fc563ec0178e24ccdc18a44a063775fe220bccfee938ac3a41dfe59ad8be54",
+				"hash": "f609da3761cbd8ae562d2b4b633fb40ab1d571d47b4b0dc2a50fbb7f0e528ea7",
 				"id": "sculpt-kit",
 				"kind": "kit"
 			},
 			{
 				"commit": "local",
-				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"hash": "87e765fde7c22bf14b62cd16b6259a5df2e1813c4917bf8d3078dd9b9bd13303",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

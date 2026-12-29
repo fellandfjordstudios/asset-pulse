@@ -45,7 +45,7 @@
 	],
 	"effort": "full",
 	"id": "built/lidded-straw-basket",
-	"judge": "77cc66fd847b768e62ed8e916fe37e7ae069e19fcc5518fea95f1fa2f799bc65",
+	"judge": "fd057434411a650e6d01cc63c780bdf0dfb512c24b29f571316d6fff6adc2737",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -65,11 +65,11 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 1,
 				"trace": "built__lidded-straw-basket#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 0,
+				"candidates": 18,
 				"trace": "built__lidded-straw-basket#2.trace.jsonl"
 			}
 		}
@@ -103,7 +103,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00479,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.719341
 				}
@@ -124,7 +124,7 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.0012929999999999999
 			},
 			"error": 0.002776618043499523,
@@ -136,10 +136,10 @@
 				"1:0": 0.00277661804349952,
 				"1:1": 0.00277661804349952
 			},
-			"judged": "c32a7ef25bf2306cb989f9d1af24d591b9650a7ae7920b0291d26863b49af1ac",
+			"judged": "af267944a624c7d0b20414505e7b09d815a99bc795d865e02acd76f5d6370608",
 			"measured": {
 				"cost": 39030,
-				"coverage_rel": -0.00091,
+				"coverage_rel": -0.0009100000000000001,
 				"floor": 0.00479,
 				"part_shift": {
 					"cord": 0.0,
@@ -157,13 +157,13 @@
 				"REDUCE from rung 0 at {} seed 314: element 0's part 'straw' is 554 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 5 more groups)",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 425.0,
+			"peak_mb": 538.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 10.0
 			},
-			"search_s": 31.700000000000003,
-			"searched": "replay",
+			"search_s": 96.30000000000001,
+			"searched": "recheck",
 			"surfaces": 5,
 			"surfaces_ceiling": 5,
 			"verdict": {
@@ -178,7 +178,7 @@
 			}
 		},
 		"2": {
-			"atlas_bytes": 67108864.0,
+			"atlas_bytes": 67108864,
 			"atlas_profiles": {
 				"native-desktop": {
 					"budget_mb": 2048.0,
@@ -208,20 +208,20 @@
 					"picture": -1.0,
 					"px_over": null,
 					"route": "impostor",
-					"value": 32.0
+					"value": 32
 				}
 			],
 			"checked_at": 8,
-			"draw_calls": 1.0,
+			"draw_calls": 1,
 			"drawn": {
-				"excess": 0.4256,
+				"excess": 0.42560000000000003,
 				"judge": "drawn",
 				"why": "an impostor is judged at the drawn size, its frames blended"
 			},
 			"error": 0.011106472173998091,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "a941cf37453ee65b9c747f1cf00787102f2f99c6ecfb16ecc7e0bb80a9ea4775",
+			"judged": "cf7b7b424a49a9952ad5bba474df0a5d62f228702010543401d4349b25c968b2",
 			"measured": {
 				"cost": 2,
 				"coverage_rel": 0.0,
@@ -233,13 +233,13 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 2, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 413.0,
+			"peak_mb": 593.0,
 			"route": "impostor",
-			"search_s": 14.200000000000001,
-			"searched": "replay",
+			"search_s": 63.7,
+			"searched": "recheck",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
-			"tiles": 32.0,
+			"tiles": 32,
 			"verdict": {
 				"code": "f4607a34c9c8fdb3",
 				"configurations": 8,
@@ -253,12 +253,12 @@
 		}
 	},
 	"source": {
-		"deriver": "b4575b046ecc9118a39523e73032bd3f715e7eb6838f72b544f2878916150dc6",
+		"deriver": "f328ba604ad8d2be5ba52ebfa5844fa2ff7613308eb174a0d433a280222e3d42",
 		"generator": "57f866de0c12484aa8fb858e9fe8d9b1ae271131d43c718989e98593a190a5e0",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"hash": "87e765fde7c22bf14b62cd16b6259a5df2e1813c4917bf8d3078dd9b9bd13303",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

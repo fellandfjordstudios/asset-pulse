@@ -170,7 +170,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 19,
+				"candidates": 0,
 				"trace": "animal__mountain-hare#1.trace.jsonl"
 			},
 			"2": {
@@ -195,11 +195,11 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 12960,
+					"cost": 12960.0,
 					"holds": true,
 					"judge": "drawn",
-					"picture": 0.0039000000000000003,
-					"px_over": 0,
+					"picture": 0.0039,
+					"px_over": 0.0,
 					"route": "kit",
 					"value": {}
 				},
@@ -208,16 +208,16 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.0046500000000000005,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "reduce",
 					"value": 0.358824
 				}
 			],
-			"cap": 0.0011182137170699183,
+			"cap": 0.00111821371706991,
 			"chain": "group",
 			"chain_beaten": {
 				"chain": "fraction",
-				"cost": 6830,
+				"cost": 6830.0,
 				"fraction": 0.48999999999999994
 			},
 			"chains": {
@@ -229,22 +229,22 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"pixel_m": 0.000972
 			},
 			"error": 0.0022364274341398365,
 			"fraction": 0.358824,
 			"from_rung": 0,
 			"group_caps": {
-				"0:0": 0.0022364274341398365,
-				"0:2": 0.0022364274341398365,
-				"8:7": 0.0022364274341398365
+				"0:0": 0.00223642743413983,
+				"0:2": 0.00223642743413983,
+				"8:7": 0.00223642743413983
 			},
 			"judged": "b0e6628dbac1b951621eb348c05852b7d21bdea2563ab7f65f2b1bf8c0b05649",
 			"look_past": {
 				"beaten": true,
 				"first": "KIT (its own build at the rung's pixel)",
-				"looked": 1,
+				"looked": 1.0,
 				"order": [
 					"kit",
 					"child",
@@ -260,19 +260,19 @@
 			"measured": {
 				"cost": 4880,
 				"coverage_rel": -0.00248,
-				"floor": 0.0046500000000000005,
+				"floor": 0.00465,
 				"part_shift": {
 					"belly": 0.00067,
 					"ear": 9e-05,
 					"ear_inner": 6.000000000000001e-05,
 					"ear_tip": -0.00016,
-					"eye": -0.0008100000000000001,
+					"eye": -0.00081,
 					"face": -0.00034,
 					"foot": 9e-05,
 					"nose": 0.0,
 					"pelage": 0.00054
 				},
-				"picture": 0.0046500000000000005
+				"picture": 0.00465
 			},
 			"measured_of": 2,
 			"not_taken": [
@@ -281,13 +281,13 @@
 				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel)) is 1 route(s)",
 				"KIT (its own build at the rung's pixel) held at 12960, dearer than the 4880 taken"
 			],
-			"peak_mb": 926.0,
+			"peak_mb": 441.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 23
+				"reduce": 23.0
 			},
-			"search_s": 572.4,
-			"searched": "search",
+			"search_s": 50.800000000000004,
+			"searched": "replay",
 			"surfaces": 9,
 			"surfaces_ceiling": 9,
 			"verdict": {
@@ -295,7 +295,7 @@
 				"configurations": 23,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.5
@@ -968,17 +968,17 @@
 				"IMPOSTOR at 32x32 frames (atlas 16.8 MB) from rung 0 at 8x its pixel: 4 pixel(s) differ at {} seed 314 (worst 0.59)",
 				"IMPOSTOR at 32x32 frames (atlas 16.8 MB) from rung 0 at 4x its pixel: 4 pixel(s) differ at {} seed 314 (worst 0.59)",
 				"IMPOSTOR at 32x32 frames (atlas 16.8 MB) from rung 0: 4 pixel(s) differ at {} seed 314 (worst 0.59)",
-				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 2 across 3 record(s), never held (tools/derive-prior.py --form solid --band 2)",
+				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 2 across 4 record(s), never held (tools/derive-prior.py --form solid --band 2)",
 				"KIT (its own build at the rung's pixel) held at 11840, dearer than the 2538 taken",
 				"KIT (its own build at 2 of the band's pixels) held at 11840, dearer than the 2538 taken",
 				"REDUCE each group to its own cap, 0.125x the band's at the finest (0.359 kept), carried from rung 1 held at 4880, dearer than the 2538 taken"
 			],
-			"peak_mb": 935.0,
+			"peak_mb": 539.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 23
 			},
-			"search_s": 826.5,
+			"search_s": 505.40000000000003,
 			"searched": "search",
 			"surfaces": 7,
 			"surfaces_ceiling": 1,
@@ -995,18 +995,18 @@
 		}
 	},
 	"source": {
-		"deriver": "ada9b9776a2e28da7f8af94ea52043662a39d64530b867822be6aeb3ab83d74d",
+		"deriver": "f328ba604ad8d2be5ba52ebfa5844fa2ff7613308eb174a0d433a280222e3d42",
 		"generator": "6005f4064cdd98b2ebad17d7cdc8825bb7833d41e7407529ac9bc6fce8fb2802",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "99fc563ec0178e24ccdc18a44a063775fe220bccfee938ac3a41dfe59ad8be54",
+				"hash": "f609da3761cbd8ae562d2b4b633fb40ab1d571d47b4b0dc2a50fbb7f0e528ea7",
 				"id": "sculpt-kit",
 				"kind": "kit"
 			},
 			{
 				"commit": "local",
-				"hash": "14f8a0f3029b1ffd81077b45fd2e71d0a298fba3c4240c917dea295a6b1652c2",
+				"hash": "87e765fde7c22bf14b62cd16b6259a5df2e1813c4917bf8d3078dd9b9bd13303",
 				"id": "shape-kit",
 				"kind": "kit"
 			}
