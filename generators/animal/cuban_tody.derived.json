@@ -1,0 +1,167 @@
+{
+	"checked_at": [
+		{
+			"params": {},
+			"seed": 314
+		},
+		{
+			"params": {
+				"body_length_m": 0.1
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"body_length_m": 0.12
+			},
+			"seed": 314
+		}
+	],
+	"effort": "full",
+	"id": "animal/cuban-tody",
+	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
+	"keyed_on": {
+		"moves": [
+			"probe",
+			"structural",
+			"structural"
+		],
+		"old_key_sets": 3,
+		"sampled": 3,
+		"sets": 3
+	},
+	"made_by": {
+		"tool": "tools/derive.sh",
+		"traces": {
+			"1": {
+				"candidates": 1,
+				"trace": "animal__cuban-tody#1.trace.jsonl"
+			}
+		}
+	},
+	"probe": {
+		"params": {},
+		"seed": 314
+	},
+	"replay": {
+		"1": "c775a49a38e8acc3b36a3ffea9312f26391c204389ef50d41b93de654d864160"
+	},
+	"rungs": {
+		"1": {
+			"budget": 1043,
+			"cancel_across": true,
+			"cancel_near": true,
+			"cancel_opposed": true,
+			"candidates": [
+				{
+					"cost": 4604.0,
+					"holds": true,
+					"judge": "drawn",
+					"picture": 0.00398,
+					"px_over": 0.0,
+					"route": "kit",
+					"value": {}
+				},
+				{
+					"cost": 1892,
+					"holds": true,
+					"judge": "drawn",
+					"picture": 0.014230000000000001,
+					"px_over": 0,
+					"route": "reduce",
+					"value": 0.301851
+				}
+			],
+			"cap": 0.00294700142344153,
+			"chain": "group",
+			"chain_beaten": {
+				"chain": "fraction",
+				"cost": 2178.0,
+				"fraction": 0.3429999999999999
+			},
+			"chains": {
+				"error": "lost",
+				"group": "kept"
+			},
+			"checked_at": 3,
+			"drawn": {
+				"excess": 0.5,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0,
+				"pixel_m": 0.001291
+			},
+			"error": 0.011788005693766156,
+			"every_piece": true,
+			"fraction": 0.301851,
+			"from_rung": 0,
+			"group_caps": {
+				"-1:0": 0.02357601138753231,
+				"-1:10": 0.00589400284688307,
+				"-1:5": 0.01178800569376615,
+				"-1:6": 0.02357601138753231,
+				"-1:9": 0.02357601138753231
+			},
+			"judged": "cdfc37ab1c01f4e4e1d8166742536a6b0dc58528e4c5918d55682129c155f3ad",
+			"measured": {
+				"cost": 1892,
+				"coverage_rel": -0.0274,
+				"floor": 0.00398,
+				"part_shift": {
+					"bib": -0.00549,
+					"breast": 0.012350000000000002,
+					"cheek": -0.0034900000000000005,
+					"collar": 0.00029,
+					"coral": -0.00175,
+					"edge": 0.00107,
+					"eye": -9e-05,
+					"gold": 0.0036100000000000004,
+					"horn": -0.01017,
+					"iris": -5e-05,
+					"mantle": -0.01105,
+					"rose": 0.0027600000000000003,
+					"wing": 0.01
+				},
+				"picture": 0.014230000000000001
+			},
+			"measured_of": 2,
+			"not_taken": [
+				"IMPOSTOR: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)",
+				"REDUCE from rung 0 at {} seed 314: part 'wing' is 21 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 3 more groups)",
+				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)",
+				"KIT (its own build at the rung's pixel) held at 4604, dearer than the 1892 taken"
+			],
+			"peak_mb": 306.0,
+			"route": "reduce",
+			"routes": {
+				"reduce": 13.0
+			},
+			"search_s": 8.1,
+			"searched": "recheck",
+			"surfaces": 13,
+			"surfaces_ceiling": 13,
+			"verdict": {
+				"code": "80821ab87119e5ef",
+				"configurations": 3,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0.0,
+				"tolerance": 0.5,
+				"unit": "a pixel's coverage",
+				"worst": 0.5
+			}
+		}
+	},
+	"source": {
+		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
+		"generator": "c1a285915382a2f0b066e8d5eb257a29cdcbb0d08a5f103a86639de14cc15126",
+		"outside": [
+			{
+				"commit": "local",
+				"hash": "b2c1bb532c298e15fe9a4fc2e24205a4f43280e0b7ed5e2dceea1ca32f25f7ea",
+				"id": "sculpt-kit",
+				"kind": "kit"
+			}
+		]
+	}
+}

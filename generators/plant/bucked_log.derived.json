@@ -243,7 +243,7 @@
 	],
 	"effort": "full",
 	"id": "plant/bucked-log",
-	"judge": "fd057434411a650e6d01cc63c780bdf0dfb512c24b29f571316d6fff6adc2737",
+	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -296,7 +296,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 10,
+				"candidates": 1,
 				"trace": "plant__bucked-log#1.trace.jsonl"
 			}
 		}
@@ -326,9 +326,9 @@
 				}
 			],
 			"chain_beaten": {
-				"cap": 0.0018518518518518517,
+				"cap": 0.00185185185185185,
 				"chain": "error",
-				"cost": 1281
+				"cost": 1281.0
 			},
 			"chains": {
 				"error": "lost"
@@ -345,11 +345,11 @@
 			"every_piece": true,
 			"fraction": 0.7,
 			"from_rung": 0,
-			"judged": "b2576b44a197a8ae9a3f871a19017f873e5c6a940bfdf3177c4a48916657d339",
+			"judged": "5fc4fc08862522cd2c41c9f9a8880cf21a01d44df223a7de08610cf21b01c6b5",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE (every piece) to 0.700",
-				"looked": 0,
+				"looked": 0.0,
 				"order": [
 					"kit",
 					"child",
@@ -380,21 +380,21 @@
 				"REDUCE from rung 0 at {} seed 314: element 0's part 'sapwood' is 10 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 1 more groups)",
 				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 1915.0,
+			"peak_mb": 1822.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 5
+				"reduce": 5.0
 			},
-			"search_s": 211.8,
-			"searched": "search",
+			"search_s": 103.5,
+			"searched": "recheck",
 			"surfaces": 5,
 			"surfaces_ceiling": 5,
 			"verdict": {
-				"code": "f4607a34c9c8fdb3",
+				"code": "80821ab87119e5ef",
 				"configurations": 41,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.25
@@ -402,12 +402,12 @@
 		}
 	},
 	"source": {
-		"deriver": "f328ba604ad8d2be5ba52ebfa5844fa2ff7613308eb174a0d433a280222e3d42",
+		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
 		"generator": "b817eea8b3f7925b69d364abd9943e9bc8d655084e9595954ade77bb635e5a9c",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "8059c8e8540cc5b20b2730c11e2d6adbaaec396cec94aa9cd21b42596ad3665a",
+				"hash": "b2c1bb532c298e15fe9a4fc2e24205a4f43280e0b7ed5e2dceea1ca32f25f7ea",
 				"id": "sculpt-kit",
 				"kind": "kit"
 			},

@@ -19,7 +19,7 @@
 	],
 	"effort": "full",
 	"id": "built/fisherman-wool-jumper",
-	"judge": "fd057434411a650e6d01cc63c780bdf0dfb512c24b29f571316d6fff6adc2737",
+	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -34,11 +34,11 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 15,
+				"candidates": 1,
 				"trace": "built__fisherman-wool-jumper#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 20,
+				"candidates": 1,
 				"trace": "built__fisherman-wool-jumper#2.trace.jsonl"
 			},
 			"3": {
@@ -70,13 +70,13 @@
 					"picture": 0.00398,
 					"px_over": 0,
 					"route": "reduce",
-					"value": 0.028247524899999984
+					"value": 0.02824752489999998
 				}
 			],
 			"chain_beaten": {
-				"cap": 0.000925925925925926,
+				"cap": 0.00092592592592592,
 				"chain": "error",
-				"cost": 4180
+				"cost": 4180.0
 			},
 			"chains": {
 				"error": "lost",
@@ -91,13 +91,13 @@
 				"pixel_m": 0.0019
 			},
 			"error": 0.001851851851851852,
-			"fraction": 0.028247524899999984,
+			"fraction": 0.02824752489999998,
 			"from_rung": 0,
-			"judged": "694678f21dd45e33b57246f84832f4e862d869cb60394a7b4f7a44c259606621",
+			"judged": "095732930f204e1eba1ad66a49021723dd676a72b3061248b48f78aa189090e9",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE to 0.028",
-				"looked": 0,
+				"looked": 0.0,
 				"order": [
 					"kit",
 					"child",
@@ -125,21 +125,21 @@
 				"IMPOSTOR: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)",
 				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 555.0,
+			"peak_mb": 540.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 2
+				"reduce": 2.0
 			},
-			"search_s": 75.8,
-			"searched": "search",
+			"search_s": 37.0,
+			"searched": "recheck",
 			"surfaces": 2,
 			"surfaces_ceiling": 2,
 			"verdict": {
-				"code": "f4607a34c9c8fdb3",
+				"code": "80821ab87119e5ef",
 				"configurations": 3,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.5
@@ -152,13 +152,13 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 2,
+					"cost": 2.0,
 					"holds": false,
 					"judge": "impostor",
 					"picture": -1.0,
-					"px_over": 1,
+					"px_over": 1.0,
 					"route": "impostor",
-					"value": 32
+					"value": 32.0
 				},
 				{
 					"cost": 1902,
@@ -170,11 +170,11 @@
 					"value": 0.595865
 				}
 			],
-			"cap": 0.007407407407407408,
+			"cap": 0.0074074074074074,
 			"chain": "group",
 			"chain_beaten": {
 				"chain": "fraction",
-				"cost": 1904,
+				"cost": 1904.0,
 				"fraction": 0.16806999999999994
 			},
 			"chains": {
@@ -195,11 +195,11 @@
 			"group_caps": {
 				"0:1": 0.02962962962962963
 			},
-			"judged": "23f72b6ff6ad4a533f1c55022e35e933d554a9a71488e94c6cb1643286d02ca3",
+			"judged": "4280a9a4f6f94a5ad20bb4b2290bd3fd9b1929aa142bf8e0deac40437181da11",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE each group to its own cap, 1.0x the band's at the finest (0.596 kept)",
-				"looked": 0,
+				"looked": 0.0,
 				"order": [
 					"kit",
 					"child",
@@ -312,21 +312,21 @@
 				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 2 across 4 record(s), never held (tools/derive-prior.py --form solid --band 2)",
 				"REDUCE to 0.028, carried from rung 1 held at 2874, dearer than the 1902 taken"
 			],
-			"peak_mb": 565.0,
+			"peak_mb": 540.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 2
+				"reduce": 2.0
 			},
-			"search_s": 63.2,
-			"searched": "search",
+			"search_s": 46.0,
+			"searched": "recheck",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
-				"code": "f4607a34c9c8fdb3",
+				"code": "80821ab87119e5ef",
 				"configurations": 3,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.375
@@ -358,12 +358,12 @@
 			"candidates": [
 				{
 					"cost": 2,
-					"holds": false,
+					"holds": true,
 					"judge": "impostor",
 					"picture": -1.0,
-					"px_over": 3,
+					"px_over": null,
 					"route": "impostor",
-					"value": 6
+					"value": 8
 				}
 			],
 			"checked_at": 3,
@@ -376,7 +376,7 @@
 			"error": 0.02962962962962963,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "99e57235755f08d8dab5f8f357578dabf67a6f73bff42e38afe088f125556881",
+			"judged": "b8d03bebff9196e6986850767605abf81b3ec460c3ff21dae768d391264871fc",
 			"measured": {
 				"cost": 2,
 				"coverage_rel": 0.0,
@@ -388,15 +388,15 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 3, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 533.0,
+			"peak_mb": 532.0,
 			"route": "impostor",
-			"search_s": 9.3,
-			"searched": "search",
+			"search_s": 17.7,
+			"searched": "recheck",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"tiles": 8,
 			"verdict": {
-				"code": "f4607a34c9c8fdb3",
+				"code": "80821ab87119e5ef",
 				"configurations": 3,
 				"holds": true,
 				"judge": "impostor",
@@ -408,12 +408,12 @@
 		}
 	},
 	"source": {
-		"deriver": "f328ba604ad8d2be5ba52ebfa5844fa2ff7613308eb174a0d433a280222e3d42",
+		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
 		"generator": "060235e864b7f3d2692f0a0c91bbaa911fc2672a5beef56101f96450cf346270",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "f609da3761cbd8ae562d2b4b633fb40ab1d571d47b4b0dc2a50fbb7f0e528ea7",
+				"hash": "b2c1bb532c298e15fe9a4fc2e24205a4f43280e0b7ed5e2dceea1ca32f25f7ea",
 				"id": "sculpt-kit",
 				"kind": "kit"
 			}

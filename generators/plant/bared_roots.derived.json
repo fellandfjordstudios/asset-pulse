@@ -63,7 +63,7 @@
 	],
 	"effort": "full",
 	"id": "plant/bared-roots",
-	"judge": "fd057434411a650e6d01cc63c780bdf0dfb512c24b29f571316d6fff6adc2737",
+	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -86,15 +86,15 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 1,
 				"trace": "plant__bared-roots#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 0,
+				"candidates": 1,
 				"trace": "plant__bared-roots#2.trace.jsonl"
 			},
 			"3": {
-				"candidates": 0,
+				"candidates": 8,
 				"trace": "plant__bared-roots#3.trace.jsonl"
 			}
 		}
@@ -129,7 +129,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.004560000000000001,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.32925299999999996
 				}
@@ -150,7 +150,7 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.00463
 			},
 			"error": 0.0018518518518518517,
@@ -160,7 +160,7 @@
 				"1:0": 0.00092592592592592,
 				"3:0": 0.00092592592592592
 			},
-			"judged": "d8358eafdd1f1ead01b86495e9504ac9ceba03ed7830eb37d364fd5169596eec",
+			"judged": "77910b2477c1695e3cffdbb6f473f91327002a88447fc53e33e9cd5a33b35573",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE each group to its own cap, 0.25x the band's at the finest (0.329 kept)",
@@ -179,10 +179,10 @@
 			},
 			"measured": {
 				"cost": 14954,
-				"coverage_rel": 0.00225,
-				"floor": 0.00456,
+				"coverage_rel": 0.0022500000000000003,
+				"floor": 0.004560000000000001,
 				"part_shift": {},
-				"picture": 0.00456
+				"picture": 0.004560000000000001
 			},
 			"measured_of": 1,
 			"not_taken": [
@@ -190,17 +190,17 @@
 				"KIT: none holds at 0.0019 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 2 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.59), one pixel 0.00463 m",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 378.0,
+			"peak_mb": 710.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 20.0
 			},
-			"search_s": 27.5,
-			"searched": "replay",
+			"search_s": 102.4,
+			"searched": "recheck",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
-				"code": "f4607a34c9c8fdb3",
+				"code": "80821ab87119e5ef",
 				"configurations": 11,
 				"holds": true,
 				"judge": "drawn",
@@ -239,7 +239,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.009670000000000002,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.396148
 				}
@@ -260,7 +260,7 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.018519
 			},
 			"error": 0.007407407407407407,
@@ -274,7 +274,7 @@
 				"3:0": 0.00185185185185185,
 				"7:0": 0.00185185185185185
 			},
-			"judged": "8656488cca4a87e613fe86222fc84d55e1cb8226fa3c6a0b7ebe3bc551382cfc",
+			"judged": "4e644174b9771754052c5a1188e0b05d9fd8e2189ea67a9057c4f6bbdc82d861",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE each group to its own cap, 0.125x the band's at the finest (0.396 kept)",
@@ -294,9 +294,9 @@
 			"measured": {
 				"cost": 5924,
 				"coverage_rel": -0.00734,
-				"floor": 0.00456,
+				"floor": 0.004560000000000001,
 				"part_shift": {},
-				"picture": 0.00967
+				"picture": 0.009670000000000002
 			},
 			"measured_of": 2,
 			"not_taken": [
@@ -323,17 +323,17 @@
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 2 across 3 record(s), never held (tools/derive-prior.py --form solid --band 2)",
 				"REDUCE each group to its own cap, 0.0625x the band's at the finest (0.329 kept), carried from rung 1 held at 14954, dearer than the 5924 taken"
 			],
-			"peak_mb": 379.0,
+			"peak_mb": 714.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 20.0
 			},
-			"search_s": 29.1,
-			"searched": "replay",
+			"search_s": 92.10000000000001,
+			"searched": "recheck",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
-				"code": "f4607a34c9c8fdb3",
+				"code": "80821ab87119e5ef",
 				"configurations": 11,
 				"holds": true,
 				"judge": "drawn",
@@ -344,7 +344,7 @@
 			}
 		},
 		"3": {
-			"atlas_bytes": 4194304.0,
+			"atlas_bytes": 4194304,
 			"atlas_profiles": {
 				"native-desktop": {
 					"budget_mb": 2048.0,
@@ -374,11 +374,11 @@
 					"picture": -1.0,
 					"px_over": null,
 					"route": "impostor",
-					"value": 16.0
+					"value": 16
 				}
 			],
 			"checked_at": 11,
-			"draw_calls": 1.0,
+			"draw_calls": 1,
 			"drawn": {
 				"excess": 0.4999,
 				"judge": "drawn",
@@ -387,7 +387,7 @@
 			"error": 0.029629629629629627,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "9260c76345bcb3ee54001d9ced6f5fbfad18202bc5f98a1263039849a795e64c",
+			"judged": "aaa589d5e0e5ffb54eaa746b1c48d965497ec4ce2756fd01e1ccc5802844a176",
 			"measured": {
 				"cost": 2,
 				"coverage_rel": 0.0,
@@ -399,16 +399,16 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 3, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 379.0,
+			"peak_mb": 720.0,
 			"route": "impostor",
-			"search_s": 10.700000000000001,
-			"searched": "replay",
+			"search_s": 47.800000000000004,
+			"searched": "recheck",
 			"source_pixel_scale": 8.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
-			"tiles": 16.0,
+			"tiles": 16,
 			"verdict": {
-				"code": "f4607a34c9c8fdb3",
+				"code": "80821ab87119e5ef",
 				"configurations": 11,
 				"holds": true,
 				"judge": "impostor",
@@ -420,7 +420,7 @@
 		}
 	},
 	"source": {
-		"deriver": "f328ba604ad8d2be5ba52ebfa5844fa2ff7613308eb174a0d433a280222e3d42",
+		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
 		"generator": "603f5189db975ef55f571eb5fa77079243e66ddadca225066193fd3cec79eb33",
 		"outside": [
 			{

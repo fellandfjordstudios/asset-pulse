@@ -43,7 +43,7 @@
 	],
 	"effort": "full",
 	"id": "built/rucksack",
-	"judge": "fd057434411a650e6d01cc63c780bdf0dfb512c24b29f571316d6fff6adc2737",
+	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -62,7 +62,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 1,
 				"trace": "built__rucksack#1.trace.jsonl"
 			}
 		}
@@ -95,7 +95,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00479,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.8630669999999999
 				}
@@ -116,7 +116,7 @@
 				"excess": 0.375,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.0013009999999999999
 			},
 			"error": 0.0028569637771319266,
@@ -125,7 +125,7 @@
 			"group_caps": {
 				"5:0": 0.00571392755426385
 			},
-			"judged": "b3940d6b8f9ed7fb9ffe85ab56d534d96799f16f5d6af816678b0829b0c6d2e4",
+			"judged": "ea4a8aae02c255e194e32556e79139f14b2f37a61742ffcf2de123e9d004c93d",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE each group to its own cap, 1.0x the band's at the finest (0.863 kept)",
@@ -144,12 +144,12 @@
 			},
 			"measured": {
 				"cost": 1790,
-				"coverage_rel": -0.00082,
+				"coverage_rel": -0.0008200000000000001,
 				"floor": 0.00479,
 				"part_shift": {
 					"base": -0.00022,
 					"brass": 1e-05,
-					"canvas": 0.00035,
+					"canvas": 0.00035000000000000005,
 					"leather": -0.00032
 				},
 				"picture": 0.00479
@@ -159,17 +159,17 @@
 				"KIT: none holds at 0.0029 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 1 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.55), one pixel 0.00130 m",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 287.0,
+			"peak_mb": 406.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 14.0
 			},
-			"search_s": 1.1,
-			"searched": "replay",
+			"search_s": 14.8,
+			"searched": "recheck",
 			"surfaces": 4,
 			"surfaces_ceiling": 4,
 			"verdict": {
-				"code": "f4607a34c9c8fdb3",
+				"code": "80821ab87119e5ef",
 				"configurations": 7,
 				"holds": true,
 				"judge": "drawn",
@@ -181,12 +181,12 @@
 		}
 	},
 	"source": {
-		"deriver": "f328ba604ad8d2be5ba52ebfa5844fa2ff7613308eb174a0d433a280222e3d42",
+		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
 		"generator": "121bff9699772016029c7cf0503d46144894d528c6b776f4f7bf5346d2404895",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "87e765fde7c22bf14b62cd16b6259a5df2e1813c4917bf8d3078dd9b9bd13303",
+				"hash": "7946b553650fdbdcb332248de65528ceb31ed6db858a9c1feae07b9c5c2d41e8",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

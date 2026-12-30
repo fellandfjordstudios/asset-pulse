@@ -7,7 +7,7 @@
 	],
 	"effort": "full",
 	"id": "built/hanging-lamp",
-	"judge": "fd057434411a650e6d01cc63c780bdf0dfb512c24b29f571316d6fff6adc2737",
+	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
 	"keyed_on": {
 		"moves": [
 			"probe"
@@ -20,7 +20,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 1,
 				"trace": "built__hanging-lamp#1.trace.jsonl"
 			},
 			"2": {
@@ -58,7 +58,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00398,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.8511799999999999
 				}
@@ -74,7 +74,7 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.001284
 			},
 			"error": 0.0022462184077885116,
@@ -85,7 +85,7 @@
 				"1:1": 0.00224621840778851,
 				"3:3": 0.00112310920389425
 			},
-			"judged": "b338a9fb410cb5c4eb782d050fd4e5f16250f7eb22bd2ed8d0eea5eb4c3029a9",
+			"judged": "f8e3745147aec8d0e7af3f1fcb288b58d52e66cc6345a5dcad3df1836e36b62f",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE (every piece) each group to its own cap, 0.25x the band's at the finest (0.851 kept)",
@@ -109,7 +109,7 @@
 				"part_shift": {
 					"brass": 0.00042,
 					"chimney": 0.00031,
-					"enamel": 0.00148,
+					"enamel": 0.0014800000000000002,
 					"iron": -0.00108,
 					"rim": -0.00055,
 					"wick": 1e-05,
@@ -125,17 +125,17 @@
 				"REDUCE from rung 0 at {} seed 314: element 2's part 'brass' is 103 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 1 more groups)",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 289.0,
+			"peak_mb": 319.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 7.0
 			},
-			"search_s": 0.6000000000000001,
-			"searched": "replay",
+			"search_s": 3.7,
+			"searched": "recheck",
 			"surfaces": 7,
 			"surfaces_ceiling": 7,
 			"verdict": {
-				"code": "f4607a34c9c8fdb3",
+				"code": "80821ab87119e5ef",
 				"configurations": 1,
 				"holds": true,
 				"judge": "drawn",
@@ -169,7 +169,7 @@
 			"error": 0.008984873631154047,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "f972259ee377f3cc058d9c7fe976ff6a928c54110e13d9c2a4a70308b7460cd9",
+			"judged": "6c8ee9a241d8de803504128e51b66966c4ad4388a070f70ca76ebf242851d09c",
 			"keep": {},
 			"look_past": {
 				"beaten": false,
@@ -185,30 +185,30 @@
 				]
 			},
 			"material_transfer": {
-				"checked_at": 1.0,
+				"checked_at": 1,
 				"checks": [
 					{
 						"holds": true,
 						"mean_after": [
 							0.5084112286567688,
-							0.4864287972450256,
+							0.48642879724502563,
 							0.4611363410949707
 						],
 						"mean_before": [
 							0.5084112286567688,
-							0.4864287972450256,
+							0.48642879724502563,
 							0.4611363410949707
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
 							0.07940274477005005,
 							0.08750495314598083,
-							0.100874662399292
+							0.10087466239929199
 						],
 						"variance_before": [
 							0.07940274477005005,
 							0.08750495314598083,
-							0.100874662399292
+							0.10087466239929199
 						]
 					}
 				],
@@ -217,10 +217,10 @@
 			"materials": "merged",
 			"measured": {
 				"cost": 2249,
-				"coverage_rel": -0.0059,
+				"coverage_rel": -0.005900000000000001,
 				"floor": 0.00398,
 				"part_shift": {},
-				"picture": 0.00797
+				"picture": 0.007970000000000001
 			},
 			"measured_of": 2,
 			"not_taken": [
@@ -228,14 +228,14 @@
 				"REDUCE (every piece) each group to its own cap, 0.0625x the band's at the finest (0.851 kept), carried from rung 1 held at 7504: rung 2 requires KIT (`required_routes`)",
 				"KIT (its own build at 2 of the band's pixels) held at 2249, the same cost as the route taken, found first"
 			],
-			"peak_mb": 287.0,
+			"peak_mb": 312.0,
 			"route": "kit",
-			"search_s": 0.4,
-			"searched": "replay",
+			"search_s": 2.2,
+			"searched": "recheck",
 			"surfaces": 5,
 			"surfaces_ceiling": 1,
 			"verdict": {
-				"code": "f4607a34c9c8fdb3",
+				"code": "80821ab87119e5ef",
 				"configurations": 1,
 				"holds": true,
 				"judge": "drawn",
@@ -247,12 +247,12 @@
 		}
 	},
 	"source": {
-		"deriver": "f328ba604ad8d2be5ba52ebfa5844fa2ff7613308eb174a0d433a280222e3d42",
+		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
 		"generator": "71d9d7a9fccfdebd4738e8d23035163a542710076272a25c6791be8bc6916640",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "87e765fde7c22bf14b62cd16b6259a5df2e1813c4917bf8d3078dd9b9bd13303",
+				"hash": "7946b553650fdbdcb332248de65528ceb31ed6db858a9c1feae07b9c5c2d41e8",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

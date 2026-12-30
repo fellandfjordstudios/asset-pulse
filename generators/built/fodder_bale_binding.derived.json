@@ -43,7 +43,7 @@
 	],
 	"effort": "full",
 	"id": "built/fodder-bale-binding",
-	"judge": "fd057434411a650e6d01cc63c780bdf0dfb512c24b29f571316d6fff6adc2737",
+	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -62,7 +62,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 1,
 				"trace": "built__fodder-bale-binding#1.trace.jsonl"
 			},
 			"2": {
@@ -100,7 +100,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.0046300000000000004,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.95283
 				}
@@ -115,13 +115,13 @@
 				"excess": 0.25,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.001286
 			},
 			"error": 0.0028404832997026884,
 			"fraction": 0.95283,
 			"from_rung": 0,
-			"judged": "85f2ffe4835d4f2f1941a337fb764dce12a3422fcc31fc11c237731a0dfd2584",
+			"judged": "e8b6f57f3312e676f6e20eab7ede3503bffa0ca5598d1c6047fda2ef926fec48",
 			"look_past": {
 				"beaten": true,
 				"first": "KIT (its own build at the rung's pixel)",
@@ -140,10 +140,10 @@
 			},
 			"measured": {
 				"cost": 2222,
-				"coverage_rel": 0.00148,
-				"floor": 0.00463,
+				"coverage_rel": 0.0014800000000000002,
+				"floor": 0.0046300000000000004,
 				"part_shift": {},
-				"picture": 0.00463
+				"picture": 0.0046300000000000004
 			},
 			"measured_of": 2,
 			"not_taken": [
@@ -151,17 +151,17 @@
 				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel)) is 1 route(s)",
 				"KIT (its own build at the rung's pixel) held at 2332, dearer than the 2222 taken"
 			],
-			"peak_mb": 283.0,
+			"peak_mb": 391.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 1.0
 			},
-			"search_s": 0.9,
-			"searched": "replay",
+			"search_s": 10.700000000000001,
+			"searched": "recheck",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
-				"code": "f4607a34c9c8fdb3",
+				"code": "80821ab87119e5ef",
 				"configurations": 7,
 				"holds": true,
 				"judge": "drawn",
@@ -217,7 +217,7 @@
 			"error": 0.011361933198810754,
 			"fraction": 0.47074699999999997,
 			"from_rung": 1,
-			"judged": "6ab2285d0f367f75d5e9844996ce652261b3e1eeac6c58e92f92599886dbf6ab",
+			"judged": "78ce5f823c9eb00c64300b332efbe3d8ca771fe8b3870a30940fd3e7300d7990",
 			"look_past": {
 				"beaten": true,
 				"first": "KIT (its own build at the rung's pixel)",
@@ -243,23 +243,23 @@
 			},
 			"measured_of": 4,
 			"not_taken": [
-				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 2 across 4 record(s), never held (tools/derive-prior.py --form solid --band 2)",
+				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 2 across 3 record(s), never held (tools/derive-prior.py --form solid --band 2)",
 				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel)) is 1 route(s)",
 				"KIT (its own build at the rung's pixel) held at 2332, dearer than the 1046 taken",
 				"KIT (its own build at 2 of the band's pixels) held at 2332, dearer than the 1046 taken",
 				"REDUCE to its error cap 0.0156x the band's (0.953 kept), carried from rung 1 held at 2222, dearer than the 1046 taken"
 			],
-			"peak_mb": 310.0,
+			"peak_mb": 393.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 1
 			},
-			"search_s": 30.900000000000002,
+			"search_s": 34.300000000000004,
 			"searched": "search",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
-				"code": "f4607a34c9c8fdb3",
+				"code": "80821ab87119e5ef",
 				"configurations": 7,
 				"holds": true,
 				"judge": "drawn",
@@ -271,12 +271,12 @@
 		}
 	},
 	"source": {
-		"deriver": "f328ba604ad8d2be5ba52ebfa5844fa2ff7613308eb174a0d433a280222e3d42",
+		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
 		"generator": "671fa3c935d3a76f267032bdc839a120157930284a11e84f2e077044b76d0d4e",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "87e765fde7c22bf14b62cd16b6259a5df2e1813c4917bf8d3078dd9b9bd13303",
+				"hash": "7946b553650fdbdcb332248de65528ceb31ed6db858a9c1feae07b9c5c2d41e8",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

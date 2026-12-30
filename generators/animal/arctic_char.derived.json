@@ -61,7 +61,7 @@
 	],
 	"effort": "full",
 	"id": "animal/arctic-char",
-	"judge": "fd057434411a650e6d01cc63c780bdf0dfb512c24b29f571316d6fff6adc2737",
+	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -83,7 +83,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 16,
+				"candidates": 1,
 				"trace": "animal__arctic-char#1.trace.jsonl"
 			},
 			"2": {
@@ -108,11 +108,11 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 7706,
+					"cost": 7706.0,
 					"holds": false,
 					"judge": "drawn",
 					"picture": 0.00398,
-					"px_over": 2,
+					"px_over": 2.0,
 					"route": "kit",
 					"value": 1.0
 				},
@@ -123,13 +123,13 @@
 					"picture": 0.00398,
 					"px_over": 0,
 					"route": "reduce",
-					"value": 0.11764899999999995
+					"value": 0.11764899999999996
 				}
 			],
 			"chain_beaten": {
-				"cap": 0.0005370612269359995,
+				"cap": 0.00053706122693599,
 				"chain": "error",
-				"cost": 2768
+				"cost": 2768.0
 			},
 			"chains": {
 				"error": "lost",
@@ -145,13 +145,13 @@
 			},
 			"error": 0.002148244907743998,
 			"every_piece": true,
-			"fraction": 0.11764899999999995,
+			"fraction": 0.11764899999999996,
 			"from_rung": 0,
-			"judged": "ae7ea5ef690f74d1765166e468a5098c6ee54e932b985d4ef0a1372d1e29ecb2",
+			"judged": "30496cabe5c1bf77c84ce42822c5c3ddabd7b34ed5ac5cb3be014f897e2cf1d4",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE (every piece) to 0.118",
-				"looked": 0,
+				"looked": 0.0,
 				"order": [
 					"kit",
 					"child",
@@ -186,21 +186,21 @@
 				"REDUCE from rung 0 at {\"cooked\":1} seed 314: element 0's part 'body' is 125 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's",
 				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 490.0,
+			"peak_mb": 486.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 26
+				"reduce": 26.0
 			},
-			"search_s": 93.10000000000001,
-			"searched": "search",
+			"search_s": 84.9,
+			"searched": "recheck",
 			"surfaces": 8,
 			"surfaces_ceiling": 8,
 			"verdict": {
-				"code": "f4607a34c9c8fdb3",
+				"code": "80821ab87119e5ef",
 				"configurations": 10,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.4375
@@ -257,7 +257,7 @@
 			"group_caps": {
 				"0:1": 0.004296489815487996
 			},
-			"judged": "5e418a8284eee27dd994f9746101d1dd2a72400f5c9ae987287845867805a43c",
+			"judged": "f178628930c01e9cc28a28bb41d6ee162faf85361cc86172bbe6e8cf7bf0c554",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE (every piece) each group to its own cap, 0.25x the band's at the finest (0.582 kept)",
@@ -543,20 +543,20 @@
 				"KIT at 2 pixels: none holds at 0.0086 -- the finest tried (1.000) fails at {\"fork_length_m\":0.15} seed 314: the picture changes at the drawn size: 1 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.56), one pixel 0.00129 m",
 				"REDUCE from rung 1, the derived band above at {\"cooked\":1} seed 314: element 0's part 'body' is 125 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's",
 				"REDUCE from rung 0 at {\"cooked\":1} seed 314: element 0's part 'body' is 125 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's",
-				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 2 across 4 record(s), never held (tools/derive-prior.py --form solid --band 2)",
+				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 2 across 3 record(s), never held (tools/derive-prior.py --form solid --band 2)",
 				"CARRIED from rung 1, REDUCE (every piece) to 0.118, carried from rung 1: none holds at 0.0086 -- the finest tried (1.000) fails at {\"fork_length_m\":0.15} seed 314: the picture changes at the drawn size: 8 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.58), one pixel 0.00129 m"
 			],
-			"peak_mb": 499.0,
+			"peak_mb": 495.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 26
 			},
-			"search_s": 165.20000000000002,
+			"search_s": 206.5,
 			"searched": "search",
 			"surfaces": 4,
 			"surfaces_ceiling": 1,
 			"verdict": {
-				"code": "f4607a34c9c8fdb3",
+				"code": "80821ab87119e5ef",
 				"configurations": 10,
 				"holds": true,
 				"judge": "drawn",
@@ -568,18 +568,18 @@
 		}
 	},
 	"source": {
-		"deriver": "f328ba604ad8d2be5ba52ebfa5844fa2ff7613308eb174a0d433a280222e3d42",
+		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
 		"generator": "79c6a044f396b711df731f5dcc09a17eaca87f5f3d54d79be5afe7999ca2eb67",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "f609da3761cbd8ae562d2b4b633fb40ab1d571d47b4b0dc2a50fbb7f0e528ea7",
+				"hash": "b2c1bb532c298e15fe9a4fc2e24205a4f43280e0b7ed5e2dceea1ca32f25f7ea",
 				"id": "sculpt-kit",
 				"kind": "kit"
 			},
 			{
 				"commit": "local",
-				"hash": "87e765fde7c22bf14b62cd16b6259a5df2e1813c4917bf8d3078dd9b9bd13303",
+				"hash": "7946b553650fdbdcb332248de65528ceb31ed6db858a9c1feae07b9c5c2d41e8",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

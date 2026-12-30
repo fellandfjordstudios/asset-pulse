@@ -49,7 +49,7 @@
 	],
 	"effort": "full",
 	"id": "built/vase-simple",
-	"judge": "fd057434411a650e6d01cc63c780bdf0dfb512c24b29f571316d6fff6adc2737",
+	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -69,7 +69,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 2,
 				"trace": "built__vase-simple#1.trace.jsonl"
 			},
 			"2": {
@@ -95,7 +95,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.0039900000000000005,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "kit",
 					"value": {}
 				}
@@ -105,18 +105,18 @@
 				"excess": 0.3125,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.001295
 			},
 			"error": 0.0036321586171268274,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "caf0185cc9f28396384dc1eebd43e442ee3adc67dcf6516d667d1c309377310f",
+			"judged": "de31c24b83a54ae71b25a50c04021eaa2bf5b0d7349ef1202526ff3927494182",
 			"keep": {},
 			"look_past": {
 				"beaten": false,
 				"first": "KIT (its own build at the rung's pixel)",
-				"looked": 0.0,
+				"looked": 0,
 				"order": [
 					"kit",
 					"child",
@@ -129,26 +129,26 @@
 			"measured": {
 				"cost": 574,
 				"coverage_rel": 0.00559,
-				"floor": 0.00399,
+				"floor": 0.0039900000000000005,
 				"part_shift": {},
-				"picture": 0.00399
+				"picture": 0.0039900000000000005
 			},
 			"measured_of": 1,
 			"not_taken": [
 				"IMPOSTOR: not offered -- rung 1 requires KIT (`required_routes`)"
 			],
-			"peak_mb": 283.0,
+			"peak_mb": 360.0,
 			"route": "kit",
-			"search_s": 0.30000000000000004,
-			"searched": "replay",
+			"search_s": 13.3,
+			"searched": "search",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
-				"code": "f4607a34c9c8fdb3",
+				"code": "80821ab87119e5ef",
 				"configurations": 8,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.3125
@@ -178,7 +178,7 @@
 			"error": 0.01452863446850731,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "ae96be2c68cd79a3359351ae3423c904d2944a0939b7cf935a26fac009c0e5cc",
+			"judged": "def85107839ec9ce1ef2ba754aed6b0938cb9186a4664ffeff0783414030e28c",
 			"keep": {},
 			"look_past": {
 				"beaten": false,
@@ -196,23 +196,23 @@
 			"measured": {
 				"cost": 376,
 				"coverage_rel": -0.00755,
-				"floor": 0.00399,
+				"floor": 0.0039900000000000005,
 				"part_shift": {},
-				"picture": 0.00399
+				"picture": 0.0039900000000000005
 			},
 			"measured_of": 2,
 			"not_taken": [
 				"IMPOSTOR: not offered -- rung 2 requires KIT (`required_routes`)",
 				"KIT (its own build at 2 of the band's pixels) held at 376, the same cost as the route taken, found first"
 			],
-			"peak_mb": 282.0,
+			"peak_mb": 351.0,
 			"route": "kit",
-			"search_s": 0.2,
-			"searched": "replay",
+			"search_s": 5.6000000000000005,
+			"searched": "recheck",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
-				"code": "f4607a34c9c8fdb3",
+				"code": "80821ab87119e5ef",
 				"configurations": 8,
 				"holds": true,
 				"judge": "drawn",
@@ -224,12 +224,12 @@
 		}
 	},
 	"source": {
-		"deriver": "f328ba604ad8d2be5ba52ebfa5844fa2ff7613308eb174a0d433a280222e3d42",
+		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
 		"generator": "349d14401da5d348d18aa6710fc7cb1d4fd52efba606e48a4a0e46499e80b818",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "87e765fde7c22bf14b62cd16b6259a5df2e1813c4917bf8d3078dd9b9bd13303",
+				"hash": "7946b553650fdbdcb332248de65528ceb31ed6db858a9c1feae07b9c5c2d41e8",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

@@ -15,7 +15,7 @@
 	],
 	"effort": "full",
 	"id": "built/coffee-grinder",
-	"judge": "fd057434411a650e6d01cc63c780bdf0dfb512c24b29f571316d6fff6adc2737",
+	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -30,11 +30,11 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 1,
 				"trace": "built__coffee-grinder#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 0,
+				"candidates": 18,
 				"trace": "built__coffee-grinder#2.trace.jsonl"
 			}
 		}
@@ -68,7 +68,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00412,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.8198019999999999
 				}
@@ -83,14 +83,14 @@
 				"excess": 0.4375,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.001297
 			},
 			"error": 0.0024936165890659177,
 			"every_piece": true,
 			"fraction": 0.8198019999999999,
 			"from_rung": 0,
-			"judged": "59b55c058a996c0fcc935eaa0ade0c7a8f5a95d170d0602e2b3317b1725b83ea",
+			"judged": "50234759f78834d680345c2904dd151c7829ab1ded2122336f779a82185a286b",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE (every piece) to its error cap 0.5x the band's (0.820 kept)",
@@ -109,16 +109,16 @@
 			},
 			"measured": {
 				"cost": 9108,
-				"coverage_rel": -0.00012,
+				"coverage_rel": -0.00012000000000000002,
 				"floor": 0.00412,
 				"part_shift": {
 					"brass": 0.00042,
 					"drawer_front": 0.00025,
-					"gold": -0.00341,
-					"iron": 0.00073,
+					"gold": -0.0034100000000000003,
+					"iron": 0.0007300000000000001,
 					"paint": 0.00152,
 					"wood": 0.00042,
-					"worn_edge": 0.00014
+					"worn_edge": 0.00014000000000000001
 				},
 				"picture": 0.00412
 			},
@@ -129,17 +129,17 @@
 				"REDUCE from rung 0 at {} seed 314: element 0's part 'paint' is 14 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 2 more groups)",
 				"THIN: skipped by the prior -- judged 6 times for solid subjects at band 1 across 6 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 289.0,
+			"peak_mb": 355.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 7.0
 			},
-			"search_s": 2.0,
-			"searched": "replay",
+			"search_s": 12.200000000000001,
+			"searched": "recheck",
 			"surfaces": 7,
 			"surfaces_ceiling": 7,
 			"verdict": {
-				"code": "f4607a34c9c8fdb3",
+				"code": "80821ab87119e5ef",
 				"configurations": 3,
 				"holds": true,
 				"judge": "drawn",
@@ -150,7 +150,7 @@
 			}
 		},
 		"2": {
-			"atlas_bytes": 67108864.0,
+			"atlas_bytes": 67108864,
 			"atlas_profiles": {
 				"native-desktop": {
 					"budget_mb": 2048.0,
@@ -180,20 +180,20 @@
 					"picture": -1.0,
 					"px_over": null,
 					"route": "impostor",
-					"value": 32.0
+					"value": 32
 				}
 			],
 			"checked_at": 3,
-			"draw_calls": 1.0,
+			"draw_calls": 1,
 			"drawn": {
-				"excess": 0.4522000000000001,
+				"excess": 0.45220000000000005,
 				"judge": "drawn",
 				"why": "an impostor is judged at the drawn size, its frames blended"
 			},
 			"error": 0.009974466356263671,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "728832bfc0fbf12714a5af1726e8175e8fd8caaa2a7c6fb6f52c44118caaba0d",
+			"judged": "be101ba378299316e94dd1f3a4d229459e245111ace568e366629b025326a770",
 			"measured": {
 				"cost": 2,
 				"coverage_rel": 0.0,
@@ -205,15 +205,15 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 2, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 289.0,
+			"peak_mb": 357.0,
 			"route": "impostor",
-			"search_s": 0.9,
-			"searched": "replay",
+			"search_s": 13.100000000000001,
+			"searched": "recheck",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
-			"tiles": 32.0,
+			"tiles": 32,
 			"verdict": {
-				"code": "f4607a34c9c8fdb3",
+				"code": "80821ab87119e5ef",
 				"configurations": 3,
 				"holds": true,
 				"judge": "impostor",
@@ -225,12 +225,12 @@
 		}
 	},
 	"source": {
-		"deriver": "f328ba604ad8d2be5ba52ebfa5844fa2ff7613308eb174a0d433a280222e3d42",
+		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
 		"generator": "a9bab44a4c2a0625cf2740720795ed6808826641b41f4564eb416f75a31916f8",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "87e765fde7c22bf14b62cd16b6259a5df2e1813c4917bf8d3078dd9b9bd13303",
+				"hash": "7946b553650fdbdcb332248de65528ceb31ed6db858a9c1feae07b9c5c2d41e8",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

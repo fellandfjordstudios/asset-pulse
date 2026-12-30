@@ -7,7 +7,7 @@
 	],
 	"effort": "full",
 	"id": "built/bronze-gate-roof",
-	"judge": "fd057434411a650e6d01cc63c780bdf0dfb512c24b29f571316d6fff6adc2737",
+	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
 	"keyed_on": {
 		"moves": [
 			"probe"
@@ -20,7 +20,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 1,
 				"trace": "built__bronze-gate-roof#1.trace.jsonl"
 			},
 			"2": {
@@ -58,7 +58,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00472,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.5532969999999999
 				}
@@ -79,7 +79,7 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.006815
 			},
 			"error": 0.001851851851851852,
@@ -89,7 +89,7 @@
 			"group_caps": {
 				"-1:4": 0.0037037037037037
 			},
-			"judged": "b418a82d1bea1b55910a5dc4d3e1e79c6ed93c3619ab5c5c9fbd69d02065155c",
+			"judged": "bad7b399e81cd0da729c562c3f17152b48a9f4c8b561a855d4eb2457a7319a04",
 			"look_past": {
 				"beaten": true,
 				"first": "KIT (its own build at the rung's pixel)",
@@ -108,12 +108,12 @@
 			},
 			"measured": {
 				"cost": 9416,
-				"coverage_rel": -0.00014,
+				"coverage_rel": -0.00014000000000000001,
 				"floor": 0.00472,
 				"part_shift": {
 					"bronze": 0.0,
 					"carved": 1e-05,
-					"gilt": -0.00013,
+					"gilt": -0.00013000000000000002,
 					"green": 1e-05,
 					"roof": 9e-05
 				},
@@ -126,17 +126,17 @@
 				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel)) is 1 route(s)",
 				"KIT (its own build at the rung's pixel) held at 14222, dearer than the 9416 taken"
 			],
-			"peak_mb": 309.0,
+			"peak_mb": 360.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 5.0
 			},
-			"search_s": 1.2000000000000002,
-			"searched": "replay",
+			"search_s": 8.200000000000001,
+			"searched": "recheck",
 			"surfaces": 5,
 			"surfaces_ceiling": 5,
 			"verdict": {
-				"code": "f4607a34c9c8fdb3",
+				"code": "80821ab87119e5ef",
 				"configurations": 1,
 				"holds": true,
 				"judge": "drawn",
@@ -179,7 +179,7 @@
 			"error": 0.007407407407407408,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "b00bf647ba1d7f72aea2928007020511c14695e89973977ebf54e61190d3b040",
+			"judged": "dc6abb2de8b909ed782f4c3a0584cdf3706d473ee763fde6c1fa218fcbf75052",
 			"keep": {},
 			"look_past": {
 				"beaten": false,
@@ -198,7 +198,7 @@
 				]
 			},
 			"material_transfer": {
-				"checked_at": 1.0,
+				"checked_at": 1,
 				"checks": [
 					{
 						"holds": true,
@@ -214,14 +214,14 @@
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.00125632900744676,
-							0.00437210593372583,
-							0.00368405878543853
+							0.001256329007446766,
+							0.004372105933725834,
+							0.0036840587854385376
 						],
 						"variance_before": [
-							0.00125632900744676,
-							0.00437210593372583,
-							0.00368405878543853
+							0.001256329007446766,
+							0.004372105933725834,
+							0.0036840587854385376
 						]
 					}
 				],
@@ -230,15 +230,9 @@
 			"materials": "merged",
 			"measured": {
 				"cost": 2618,
-				"coverage_rel": -0.00037,
+				"coverage_rel": -0.00037000000000000005,
 				"floor": 0.00472,
-				"part_shift": {
-					"bronze": -0.00038,
-					"carved": -0.00129,
-					"gilt": -0.00024,
-					"green": 0.00292,
-					"roof": -0.00094
-				},
+				"part_shift": {},
 				"picture": 0.00472
 			},
 			"measured_of": 3,
@@ -251,14 +245,14 @@
 				"REDUCE (every piece) each group to its own cap, 0.25x the band's at the finest (0.912 kept) held at 8584, dearer than the 2618 taken",
 				"REDUCE (every piece) each group to its own cap, 0.25x the band's at the finest (0.553 kept), carried from rung 1 held at 9416, dearer than the 2618 taken"
 			],
-			"peak_mb": 311.0,
+			"peak_mb": 351.0,
 			"route": "kit",
-			"search_s": 1.2000000000000002,
-			"searched": "replay",
+			"search_s": 6.0,
+			"searched": "recheck",
 			"surfaces": 2,
 			"surfaces_ceiling": 1,
 			"verdict": {
-				"code": "f4607a34c9c8fdb3",
+				"code": "80821ab87119e5ef",
 				"configurations": 1,
 				"holds": true,
 				"judge": "drawn",
@@ -270,7 +264,7 @@
 		}
 	},
 	"source": {
-		"deriver": "f328ba604ad8d2be5ba52ebfa5844fa2ff7613308eb174a0d433a280222e3d42",
+		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
 		"generator": "d3a4f665e0b8e9fd5190f0f139be75f562686b24a6219171dd973d10a1f62a40",
 		"outside": [
 			{

@@ -37,7 +37,7 @@
 	],
 	"effort": "full",
 	"id": "animal/atlantic-herring",
-	"judge": "fd057434411a650e6d01cc63c780bdf0dfb512c24b29f571316d6fff6adc2737",
+	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -55,7 +55,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 1,
 				"trace": "animal__atlantic-herring#1.trace.jsonl"
 			}
 		}
@@ -88,7 +88,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00398,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.48999999999999994
 				}
@@ -101,14 +101,14 @@
 				"excess": 0.25,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.001291
 			},
 			"error": 0.004052126957232116,
 			"every_piece": true,
 			"fraction": 0.48999999999999994,
 			"from_rung": 0,
-			"judged": "36f0a86cb5ff79d0667863b3b67da3f282afb002d51b7240ca2ad6962efe9d0c",
+			"judged": "39e59225ae464596ee443683492cb8ed5c1a29516961159b408835ab00cf48d4",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE (every piece) to 0.490",
@@ -127,14 +127,14 @@
 			},
 			"measured": {
 				"cost": 2970,
-				"coverage_rel": -0.00115,
+				"coverage_rel": -0.0011500000000000002,
 				"floor": 0.00398,
 				"part_shift": {
-					"back": 0.00043,
+					"back": 0.00043000000000000004,
 					"belly": 0.00023,
 					"eye": -0.00088,
 					"fin": 0.00027,
-					"flank": -0.00024,
+					"flank": -0.00024000000000000003,
 					"gill": 3.0000000000000004e-05
 				},
 				"picture": 0.00398
@@ -145,17 +145,17 @@
 				"REDUCE from rung 0 at {} seed 314: element 18's part 'fin' is 19 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's",
 				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 302.0,
+			"peak_mb": 338.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 19.0
 			},
-			"search_s": 4.9,
-			"searched": "replay",
+			"search_s": 22.1,
+			"searched": "recheck",
 			"surfaces": 6,
 			"surfaces_ceiling": 6,
 			"verdict": {
-				"code": "f4607a34c9c8fdb3",
+				"code": "80821ab87119e5ef",
 				"configurations": 6,
 				"holds": true,
 				"judge": "drawn",
@@ -167,12 +167,12 @@
 		}
 	},
 	"source": {
-		"deriver": "f328ba604ad8d2be5ba52ebfa5844fa2ff7613308eb174a0d433a280222e3d42",
+		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
 		"generator": "4c2f8b3b11ee73a5ec4479e6bb31ee1996995d32619311e314d15dc8819abc7a",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "8059c8e8540cc5b20b2730c11e2d6adbaaec396cec94aa9cd21b42596ad3665a",
+				"hash": "b2c1bb532c298e15fe9a4fc2e24205a4f43280e0b7ed5e2dceea1ca32f25f7ea",
 				"id": "sculpt-kit",
 				"kind": "kit"
 			},

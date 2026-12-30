@@ -1,0 +1,253 @@
+{
+	"checked_at": [
+		{
+			"params": {},
+			"seed": 314
+		},
+		{
+			"params": {
+				"body_length_m": 0.28
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"body_length_m": 0.34
+			},
+			"seed": 314
+		}
+	],
+	"effort": "full",
+	"id": "animal/stellers-jay",
+	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
+	"keyed_on": {
+		"moves": [
+			"probe",
+			"structural",
+			"structural"
+		],
+		"old_key_sets": 3,
+		"sampled": 3,
+		"sets": 3
+	},
+	"made_by": {
+		"tool": "tools/derive.sh",
+		"traces": {
+			"1": {
+				"candidates": 1,
+				"trace": "animal__stellers-jay#1.trace.jsonl"
+			},
+			"2": {
+				"candidates": 16,
+				"trace": "animal__stellers-jay#2.trace.jsonl"
+			}
+		}
+	},
+	"probe": {
+		"params": {},
+		"seed": 314
+	},
+	"replay": {
+		"1": "92e3a04d67e66e1e7a927c74d077dd7204ae685d5b38173001b74813ae25dc91",
+		"2": "1af5e4b36bb9a3b513eb5c44c346f7d8b7cad993f1bbf0f39f9156767e135c2b"
+	},
+	"rungs": {
+		"1": {
+			"budget": 7835,
+			"cancel_across": true,
+			"cancel_near": true,
+			"cancel_opposed": true,
+			"candidates": [
+				{
+					"cost": 2.0,
+					"holds": false,
+					"judge": "impostor",
+					"picture": -1.0,
+					"px_over": 915.0,
+					"route": "impostor",
+					"value": 32.0
+				},
+				{
+					"cost": 18100.0,
+					"holds": true,
+					"judge": "drawn",
+					"picture": 0.00398,
+					"px_over": 0.0,
+					"route": "kit",
+					"value": {}
+				},
+				{
+					"cost": 12612,
+					"holds": true,
+					"judge": "drawn",
+					"picture": 0.00398,
+					"px_over": 0,
+					"route": "reduce",
+					"value": 0.50247
+				}
+			],
+			"cap": 0.00216113437719046,
+			"chain": "group",
+			"chains": {
+				"error": "kept",
+				"group": "kept"
+			},
+			"checked_at": 3,
+			"drawn": {
+				"excess": 0.5,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0,
+				"pixel_m": 0.001297
+			},
+			"error": 0.004322268754380925,
+			"every_piece": true,
+			"fraction": 0.50247,
+			"from_rung": 0,
+			"group_caps": {
+				"-1:1": 0.0172890750175237
+			},
+			"judged": "3a6f4f95e437c9859b2eb44a556ad4d43614b88d2b5a7ce7354cb4f2f73f6039",
+			"measured": {
+				"cost": 12612,
+				"coverage_rel": -0.006010000000000001,
+				"floor": 0.00398,
+				"part_shift": {
+					"bars": 0.0013000000000000002,
+					"breast": 0.00466,
+					"eye": -0.00026000000000000003,
+					"flash": -0.0016300000000000002,
+					"hood": 0.0006900000000000001,
+					"horn": 0.00011,
+					"mantle": -0.00561,
+					"wing": 0.0019600000000000004
+				},
+				"picture": 0.00398
+			},
+			"measured_of": 2,
+			"not_taken": [
+				"IMPOSTOR at 6x6 frames (atlas 0.6 MB) from rung 0 at 2x its pixel: 2887 pixel(s) differ at {} seed 314 (worst 0.58)",
+				"IMPOSTOR at 8x8 frames (atlas 1.0 MB) from rung 0 at 2x its pixel: 2811 pixel(s) differ at {} seed 314 (worst 0.73)",
+				"IMPOSTOR at 12x12 frames (atlas 2.4 MB) from rung 0 at 2x its pixel: 2325 pixel(s) differ at {} seed 314 (worst 0.74)",
+				"IMPOSTOR at 16x16 frames (atlas 4.2 MB) from rung 0 at 2x its pixel: 1413 pixel(s) differ at {} seed 314 (worst 0.75)",
+				"IMPOSTOR at 6x6 frames (atlas 0.6 MB) from rung 0: 2899 pixel(s) differ at {} seed 314 (worst 0.58)",
+				"IMPOSTOR at 8x8 frames (atlas 1.0 MB) from rung 0: 2868 pixel(s) differ at {} seed 314 (worst 0.73)",
+				"IMPOSTOR at 12x12 frames (atlas 2.4 MB) from rung 0: 2332 pixel(s) differ at {} seed 314 (worst 0.70)",
+				"IMPOSTOR at 16x16 frames (atlas 4.2 MB) from rung 0: 1402 pixel(s) differ at {} seed 314 (worst 0.70)",
+				"IMPOSTOR at 24x24 frames (atlas 9.4 MB) from rung 0 at 2x its pixel: 1135 pixel(s) differ at {} seed 314 (worst 0.70)",
+				"IMPOSTOR at 24x24 frames (atlas 9.4 MB) from rung 0: 1099 pixel(s) differ at {} seed 314 (worst 0.70)",
+				"IMPOSTOR at 32x32 frames (atlas 16.8 MB) from rung 0 at 2x its pixel: 931 pixel(s) differ at {} seed 314 (worst 0.71)",
+				"IMPOSTOR at 32x32 frames (atlas 16.8 MB) from rung 0: 915 pixel(s) differ at {} seed 314 (worst 0.70)",
+				"REDUCE from rung 0 at {} seed 314: part 'hood' is 37 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 4 more groups)",
+				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)",
+				"KIT (its own build at the rung's pixel) held at 18100, dearer than the 12612 taken"
+			],
+			"peak_mb": 340.0,
+			"route": "reduce",
+			"routes": {
+				"reduce": 8.0
+			},
+			"search_s": 23.5,
+			"searched": "recheck",
+			"surfaces": 8,
+			"surfaces_ceiling": 8,
+			"verdict": {
+				"code": "80821ab87119e5ef",
+				"configurations": 3,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0.0,
+				"tolerance": 0.5,
+				"unit": "a pixel's coverage",
+				"worst": 0.5
+			}
+		},
+		"2": {
+			"atlas_bytes": 16777216,
+			"atlas_profiles": {
+				"native-desktop": {
+					"budget_mb": 2048.0,
+					"compressed_mb": 4.19,
+					"refused": false,
+					"rgba8_mb": 16.78
+				},
+				"native-mobile": {
+					"budget_mb": 256.0,
+					"compressed_mb": 4.19,
+					"refused": false,
+					"rgba8_mb": 16.78
+				},
+				"web": {
+					"budget_mb": 256.0,
+					"compressed_mb": 4.19,
+					"refused": false,
+					"rgba8_mb": 16.78
+				}
+			},
+			"budget": 1958,
+			"candidates": [
+				{
+					"cost": 2,
+					"holds": true,
+					"judge": "impostor",
+					"picture": -1.0,
+					"px_over": null,
+					"route": "impostor",
+					"value": 32
+				}
+			],
+			"checked_at": 3,
+			"draw_calls": 1,
+			"drawn": {
+				"excess": 0.45,
+				"judge": "drawn",
+				"why": "an impostor is judged at the drawn size, its frames blended"
+			},
+			"error": 0.0172890750175237,
+			"fraction": 1.0,
+			"from_rung": 0,
+			"judged": "b183abf05f0a656417f44be57c00d35cb60b2bd35aad1ee36518ec7406b16436",
+			"measured": {
+				"cost": 2,
+				"coverage_rel": 0.0,
+				"floor": 0.0,
+				"part_shift": {},
+				"picture": -1.0
+			},
+			"measured_of": 1,
+			"not_taken": [
+				"every mesh route: an impostor holds at band 2, and nothing draws cheaper than its one quad"
+			],
+			"peak_mb": 363.0,
+			"route": "impostor",
+			"search_s": 22.0,
+			"searched": "recheck",
+			"source_pixel_scale": 8.0,
+			"surfaces": 1,
+			"surfaces_ceiling": 1,
+			"tiles": 32,
+			"verdict": {
+				"code": "80821ab87119e5ef",
+				"configurations": 3,
+				"holds": true,
+				"judge": "impostor",
+				"over": null,
+				"tolerance": 0.5,
+				"unit": "a pixel's coverage",
+				"worst": 0.45
+			}
+		}
+	},
+	"source": {
+		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
+		"generator": "14b81f586093eeed70d5a480bde38e3ab7ee747d2b46e3eecb3f911bcd05dbd0",
+		"outside": [
+			{
+				"commit": "local",
+				"hash": "b2c1bb532c298e15fe9a4fc2e24205a4f43280e0b7ed5e2dceea1ca32f25f7ea",
+				"id": "sculpt-kit",
+				"kind": "kit"
+			}
+		]
+	}
+}
