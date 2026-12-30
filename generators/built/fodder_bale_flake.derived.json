@@ -79,7 +79,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 1,
+				"candidates": 0,
 				"trace": "built__fodder-bale-flake#1.trace.jsonl"
 			},
 			"2": {
@@ -117,7 +117,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.0041800000000000006,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "reduce",
 					"value": 0.24009999999999992
 				}
@@ -135,7 +135,7 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"pixel_m": 0.001297
 			},
 			"error": 0.0035283826566374892,
@@ -145,14 +145,14 @@
 			"judged": "10819e081b43b7bd6d78c8bf04302c3aacafce145f6169be264c61275641f1f8",
 			"measured": {
 				"cost": 16504,
-				"coverage_rel": -0.007110000000000001,
-				"floor": 0.0041800000000000006,
+				"coverage_rel": -0.00711,
+				"floor": 0.00418,
 				"part_shift": {
 					"fodder": -0.00335,
 					"stalk_dark": 0.00119,
-					"stalk_pale": 0.0020900000000000003
+					"stalk_pale": 0.00209
 				},
-				"picture": 0.0041800000000000006
+				"picture": 0.00418
 			},
 			"measured_of": 1,
 			"not_taken": [
@@ -161,14 +161,14 @@
 				"REDUCE from rung 0 at {} seed 314: element 0's part 'fodder' is 27 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 390.0,
+			"peak_mb": 321.0,
 			"route": "reduce",
 			"routes": {
 				"carry": 2.0,
 				"reduce": 1.0
 			},
-			"search_s": 36.0,
-			"searched": "recheck",
+			"search_s": 5.0,
+			"searched": "replay",
 			"surfaces": 3,
 			"surfaces_ceiling": 3,
 			"verdict": {
@@ -497,13 +497,13 @@
 				"CARRIED from rung 1, REDUCE (every piece) to 0.240, carried from rung 1: none holds at 0.0141 -- the finest tried (1.000) fails at {\"thickness_m\":0.12} seed 314: the picture changes at the drawn size: 70 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.58), one pixel 0.00520 m; coverage changes -0.1366 against 0.0718 allowed (a one-pixel shrink all round); part 'fodder' changes its share of the picture by -0.0752 against 0.0718 allowed (its colour's share of the subject)",
 				"KIT (its own build at the rung's pixel) held at 15996, dearer than the 15718 taken"
 			],
-			"peak_mb": 406.0,
+			"peak_mb": 355.0,
 			"route": "reduce",
 			"routes": {
 				"carry": 2,
 				"reduce": 1
 			},
-			"search_s": 148.3,
+			"search_s": 111.0,
 			"searched": "search",
 			"surfaces": 3,
 			"surfaces_ceiling": 1,

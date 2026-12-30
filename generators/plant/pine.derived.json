@@ -356,7 +356,7 @@
 	],
 	"effort": "full",
 	"id": "plant/pine",
-	"judge": "fd057434411a650e6d01cc63c780bdf0dfb512c24b29f571316d6fff6adc2737",
+	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -396,7 +396,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 1,
 				"trace": "plant__pine#1.trace.jsonl"
 			}
 		}
@@ -428,7 +428,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00805,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.276071
 				}
@@ -448,14 +448,14 @@
 				"excess": 0.4375,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.007357
 			},
 			"error": 0.0018518518518518517,
 			"every_piece": true,
 			"fraction": 0.276071,
 			"from_rung": 0,
-			"judged": "f8b4f1a2f9a688cad6e23823c1e3bd148ec71f30ab045b8b5851dd95fc4be270",
+			"judged": "c6ddbae1cb3a13d45e92fb20adf57b0a96c98d24fc7bd361e1fe53e5a4320218",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE (every piece) to its error cap 0.125x the band's (0.276 kept)",
@@ -477,8 +477,8 @@
 				"coverage_rel": -0.00555,
 				"floor": 0.00479,
 				"part_shift": {
-					"bark": -0.00414,
-					"needle": 0.00414
+					"bark": -0.0041400000000000005,
+					"needle": 0.0041400000000000005
 				},
 				"picture": 0.00805
 			},
@@ -490,18 +490,18 @@
 				"REDUCE from rung 0 at {\"branches_per_whorl\":2,\"branchlets_per_limb\":1,\"crown_duty_cycle\":0.2,\"height_m\":3.0,\"tuft_over_crown\":0.05,\"twigs_per_branchlet\":1,\"whorls\":40} seed 314: element 0's part 'bark' is 40 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's",
 				"THIN: skipped by the prior -- judged 3 times for crown subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form crown --band 1)"
 			],
-			"peak_mb": 350.0,
+			"peak_mb": 1134.0,
 			"route": "reduce",
 			"routes": {
 				"carry": 3.0,
 				"reduce": 4.0
 			},
-			"search_s": 13.100000000000001,
-			"searched": "replay",
+			"search_s": 83.30000000000001,
+			"searched": "recheck",
 			"surfaces": 2,
 			"surfaces_ceiling": 2,
 			"verdict": {
-				"code": "f4607a34c9c8fdb3",
+				"code": "80821ab87119e5ef",
 				"configurations": 28,
 				"holds": true,
 				"judge": "drawn",
@@ -514,7 +514,7 @@
 	},
 	"source": {
 		"children": "eb487fdd7c3b967a11cc28173a11c29ec5c95826a817651c3b4f30c288261231",
-		"deriver": "4397327fe9ea9f8d99fc1a33adf79c3c1c482a10e8a919697c4dd3bb3f37a9ff",
+		"deriver": "f162a56155ca6ad02fe2065df9ac87231bc577bccd9281e6d77b17b8b2fa1992",
 		"generator": "55ea76bf3aa8ef74e9f9a040c17384cdbbfc8011868119cd16b6680cb2183beb"
 	}
 }

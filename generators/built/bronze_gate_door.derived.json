@@ -27,7 +27,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 1,
+				"candidates": 0,
 				"trace": "built__bronze-gate-door#1.trace.jsonl"
 			},
 			"2": {
@@ -65,7 +65,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.0043100000000000005,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "reduce",
 					"value": 0.480658
 				}
@@ -86,7 +86,7 @@
 				"excess": 0.125,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"pixel_m": 0.002574
 			},
 			"error": 0.001851851851851852,
@@ -116,13 +116,13 @@
 			"measured": {
 				"cost": 4324,
 				"coverage_rel": -2e-05,
-				"floor": 0.0043100000000000005,
+				"floor": 0.00431,
 				"part_shift": {
 					"bronze": 0.00062,
-					"gilt": -0.0014900000000000002,
-					"green": 0.0008600000000000001
+					"gilt": -0.00149,
+					"green": 0.00086
 				},
-				"picture": 0.0043100000000000005
+				"picture": 0.00431
 			},
 			"measured_of": 2,
 			"not_taken": [
@@ -131,13 +131,13 @@
 				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel)) is 1 route(s)",
 				"KIT (its own build at the rung's pixel) held at 8042, dearer than the 4324 taken"
 			],
-			"peak_mb": 371.0,
+			"peak_mb": 301.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 3.0
 			},
-			"search_s": 7.0,
-			"searched": "recheck",
+			"search_s": 0.8,
+			"searched": "replay",
 			"surfaces": 3,
 			"surfaces_ceiling": 3,
 			"verdict": {
@@ -203,7 +203,7 @@
 				]
 			},
 			"material_transfer": {
-				"checked_at": 2,
+				"checked_at": 2.0,
 				"checks": [
 					{
 						"holds": true,
@@ -219,13 +219,13 @@
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.008397527039051056,
-							0.022539913654327393,
+							0.00839752703905105,
+							0.02253991365432739,
 							0.01981639489531517
 						],
 						"variance_before": [
-							0.008397527039051056,
-							0.022539913654327393,
+							0.00839752703905105,
+							0.02253991365432739,
 							0.01981639489531517
 						]
 					},
@@ -243,14 +243,14 @@
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.008539212867617607,
-							0.022521838545799255,
-							0.019732855260372162
+							0.0085392128676176,
+							0.02252183854579925,
+							0.01973285526037216
 						],
 						"variance_before": [
-							0.008539212867617607,
-							0.022521838545799255,
-							0.019732855260372162
+							0.0085392128676176,
+							0.02252183854579925,
+							0.01973285526037216
 						]
 					}
 				],
@@ -259,10 +259,10 @@
 			"materials": "merged",
 			"measured": {
 				"cost": 1131,
-				"coverage_rel": 0.0045000000000000005,
-				"floor": 0.0043100000000000005,
+				"coverage_rel": 0.0045,
+				"floor": 0.00431,
 				"part_shift": {},
-				"picture": 0.0043100000000000005
+				"picture": 0.00431
 			},
 			"measured_of": 4,
 			"not_taken": [
@@ -274,11 +274,11 @@
 				"REDUCE (every piece) to 0.240 held at 3968, dearer than the 1131 taken",
 				"REDUCE (every piece) each group to its own cap, 0.25x the band's at the finest (0.481 kept), carried from rung 1 held at 4324, dearer than the 1131 taken"
 			],
-			"peak_mb": 363.0,
+			"peak_mb": 296.0,
 			"pixel_scale": 2.0,
 			"route": "kit",
-			"search_s": 7.0,
-			"searched": "recheck",
+			"search_s": 1.3,
+			"searched": "replay",
 			"surfaces": 2,
 			"surfaces_ceiling": 1,
 			"verdict": {
