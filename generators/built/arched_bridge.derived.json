@@ -107,7 +107,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 4,
 				"trace": "built__arched-bridge#1.trace.jsonl"
 			}
 		}
@@ -117,27 +117,27 @@
 		"seed": 314
 	},
 	"replay": {
-		"1": "6b832ce59c0fb38281cff0c0d5257221c19ab3684de9f7c09d9065cb07944d12"
+		"1": "c8d22425591fe2dd9160d17cf3376b79d64c32f1d716d1ccd72783a5db0c2f88"
 	},
 	"rungs": {
 		"1": {
 			"budget": 39117,
 			"candidates": [
 				{
-					"cost": 5534.0,
+					"cost": 4994,
 					"holds": false,
 					"judge": "drawn",
-					"picture": 0.00413,
-					"px_over": 9.0,
+					"picture": 0.0055000000000000005,
+					"px_over": 8,
 					"route": "kit",
 					"value": 1.0
 				},
 				{
-					"cost": 81040,
+					"cost": 81624,
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.0,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "merged",
 					"value": 1.0
 				}
@@ -147,15 +147,15 @@
 				"excess": 0.0,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.043037
 			},
 			"error": 0.001851851851851852,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "5ae02c993b84ef73423aeb4b6ecf3d1263506d17a01a068bd0837272d43e2345",
+			"judged": "684924c78628cf772b256f4f70363913fe38b704e831673c085723c4b1858b75",
 			"measured": {
-				"cost": 81040,
+				"cost": 81624,
 				"coverage_rel": 0.0,
 				"floor": 0.00504,
 				"part_shift": {
@@ -174,15 +174,15 @@
 			},
 			"measured_of": 1,
 			"not_taken": [
-				"IMPOSTOR: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)",
-				"KIT: none holds at 0.0019 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 9 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.62), one pixel 0.04304 m",
+				"IMPOSTOR: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)",
+				"KIT: none holds at 0.0019 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 8 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.62), one pixel 0.04304 m; part 'stone_dark' changes its share of the picture by -0.0397 against 0.0238 allowed (its colour's share of the subject)",
 				"REDUCE from rung 0: rung 0 places its parts, and a composite is not simplified as their merge (fleet/composite-derivation.md)",
-				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
+				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 350.0,
+			"peak_mb": 1032.0,
 			"route": "merged",
-			"search_s": 109.10000000000001,
-			"searched": "replay",
+			"search_s": 192.8,
+			"searched": "search",
 			"surfaces": 10,
 			"surfaces_ceiling": 10,
 			"verdict": {
@@ -190,7 +190,7 @@
 				"configurations": 14,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.0
@@ -200,11 +200,11 @@
 	"source": {
 		"children": "29967534676a9f29cd3ab2a57e22eb9f95e7224191a35356499ac3d4c5aaea3b",
 		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
-		"generator": "2548deb3ac85a679441623aed411481c1cef938c2119f65737d325dcc3af7820",
+		"generator": "fe22134fd8eacb2ef7d39ff27e1009752439a964f6f4b84d99e7d1ce6de769ca",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "7946b553650fdbdcb332248de65528ceb31ed6db858a9c1feae07b9c5c2d41e8",
+				"hash": "f2796b70ed5a927c33b25a9d07e01d8484a88c760ac8b99aa71892e1af17ec27",
 				"id": "shape-kit",
 				"kind": "kit"
 			}
