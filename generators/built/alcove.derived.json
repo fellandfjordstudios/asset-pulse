@@ -45,12 +45,6 @@
 				"segments": 1
 			},
 			"seed": 314
-		},
-		{
-			"params": {
-				"segments": 24
-			},
-			"seed": 314
 		}
 	],
 	"effort": "full",
@@ -65,22 +59,21 @@
 			"structural",
 			"structural",
 			"structural",
-			"structural",
 			"structural"
 		],
-		"old_key_sets": 9,
-		"sampled": 9,
-		"sets": 9
+		"old_key_sets": 8,
+		"sampled": 8,
+		"sets": 8
 	},
 	"made_by": {
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 1,
+				"candidates": 11,
 				"trace": "built__alcove#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 1,
+				"candidates": 10,
 				"trace": "built__alcove#2.trace.jsonl"
 			},
 			"3": {
@@ -94,9 +87,9 @@
 		"seed": 314
 	},
 	"replay": {
-		"1": "f663a36c5d7d074a431ac6e587506e8b9fde5a6c30ec524792abaccf40b64946",
-		"2": "f663a36c5d7d074a431ac6e587506e8b9fde5a6c30ec524792abaccf40b64946",
-		"3": "50e0c8fbb9124899da0c5741f030998e3a26d1231ee96cb8095f414669fd728f"
+		"1": "9e9e6b027f3b0ea5f3040d46f1ff2488cd5e81e3f6fd25ed321dedc7ed189bb5",
+		"2": "00f24152e05f3b37256b58d5d3934ddf5f84b65c70c9ca3da8e753b2a2c705cb",
+		"3": "b02277a6c6bece1b6e593531419407996543baf0ce98b4775328ec7deb41fb56"
 	},
 	"rungs": {
 		"1": {
@@ -106,74 +99,80 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 286,
+					"cost": 450,
 					"holds": true,
 					"judge": "drawn",
-					"picture": 0.00459,
+					"picture": 0.0043100000000000005,
 					"px_over": 0,
 					"route": "reduce",
-					"value": 0.11764899999999996
+					"value": 0.16806999999999994
 				}
 			],
 			"chain_beaten": {
-				"cap": 0.00023148148148148,
+				"cap": 0.001851851851851852,
 				"chain": "error",
-				"cost": 288.0
+				"cost": 450
 			},
 			"chains": {
 				"error": "lost"
 			},
-			"checked_at": 9,
+			"checked_at": 8,
 			"drawn": {
-				"excess": 0.0625,
+				"excess": 0.25,
 				"holds": true,
 				"judge": "drawn",
 				"over": 0,
-				"pixel_m": 0.002222
+				"pixel_m": 0.0022589999999999997
 			},
 			"error": 0.001851851851851852,
-			"fraction": 0.11764899999999996,
+			"fraction": 0.16806999999999994,
 			"from_rung": 0,
-			"judged": "12aa6151a2a5238a7ad08afff779fb3a94824701ae9cbefed040945098e807de",
+			"judged": "1ee4141b5a8cbfeec008e24a84a41606f5ca8f3e51cc808bf6b97dc1ffe30331",
 			"look_past": {
 				"beaten": false,
-				"first": "REDUCE to 0.118",
-				"looked": 0.0,
+				"first": "REDUCE to 0.168",
+				"looked": 0,
 				"order": [
 					"kit",
 					"child",
 					"reduce",
-					"impostor",
 					"merged",
-					"thin"
+					"thin",
+					"impostor"
+				],
+				"skipped_by_prior": [
+					"THIN"
 				]
 			},
 			"measured": {
-				"cost": 286,
-				"coverage_rel": 0.0,
+				"cost": 450,
+				"coverage_rel": -0.00239,
 				"floor": 0.00932,
 				"part_shift": {},
-				"picture": 0.00459
+				"picture": 0.0043100000000000005
 			},
 			"measured_of": 1,
-			"peak_mb": 579.0,
+			"not_taken": [
+				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
+			],
+			"peak_mb": 576.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 5.0
+				"reduce": 5
 			},
-			"search_s": 16.6,
-			"searched": "recheck",
+			"search_s": 53.7,
+			"searched": "search",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
 				"code": "80821ab87119e5ef",
-				"configurations": 9,
+				"configurations": 8,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
-				"worst": 0.0625
+				"worst": 0.25
 			}
 		},
 		"2": {
@@ -183,39 +182,36 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 286,
+					"cost": 356,
 					"holds": true,
 					"judge": "drawn",
-					"picture": 0.00459,
+					"picture": 0.0054800000000000005,
 					"px_over": 0,
 					"route": "reduce",
-					"value": 0.11764899999999996
+					"value": 0.791111
 				}
 			],
-			"chain_beaten": {
-				"cap": 0.01481481481481481,
-				"chain": "error",
-				"cost": 286.0
-			},
+			"cap": 0.003703703703703704,
+			"chain": "error",
 			"chains": {
-				"error": "lost"
+				"error": "kept"
 			},
-			"checked_at": 9,
+			"checked_at": 8,
 			"drawn": {
-				"excess": 0.0,
+				"excess": 0.0625,
 				"holds": true,
 				"judge": "drawn",
 				"over": 0,
-				"pixel_m": 0.008889
+				"pixel_m": 0.009037
 			},
 			"error": 0.007407407407407408,
-			"fraction": 0.11764899999999996,
-			"from_rung": 0,
-			"judged": "0efc714b62fbce22de377af1f9f18621d13cb31ae1bd30ff51d39a4b322197f3",
+			"fraction": 0.791111,
+			"from_rung": 1,
+			"judged": "4425e7421b97b4813617846911b63257f5196712c748a61bec9e1ffaefff1096",
 			"look_past": {
 				"beaten": false,
-				"first": "REDUCE to 0.118",
-				"looked": 0.0,
+				"first": "REDUCE to its error cap 0.5x the band's (0.791 kept)",
+				"looked": 0,
 				"order": [
 					"kit",
 					"child",
@@ -223,34 +219,41 @@
 					"impostor",
 					"merged",
 					"thin"
+				],
+				"skipped_by_prior": [
+					"THIN"
 				]
 			},
 			"measured": {
-				"cost": 286,
-				"coverage_rel": 0.0,
+				"cost": 356,
+				"coverage_rel": -0.006,
 				"floor": 0.00932,
 				"part_shift": {},
-				"picture": 0.00459
+				"picture": 0.0054800000000000005
 			},
 			"measured_of": 1,
-			"peak_mb": 579.0,
+			"not_taken": [
+				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 2 across 3 record(s), never held (tools/derive-prior.py --form solid --band 2)",
+				"CARRIED from rung 1, REDUCE to 0.168, carried from rung 1: none holds at 0.0074 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 1 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.58), one pixel 0.00904 m"
+			],
+			"peak_mb": 560.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 5.0
+				"reduce": 5
 			},
-			"search_s": 7.5,
-			"searched": "recheck",
+			"search_s": 16.0,
+			"searched": "search",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
 				"code": "80821ab87119e5ef",
-				"configurations": 9,
+				"configurations": 8,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
-				"worst": 0.0
+				"worst": 0.0625
 			}
 		},
 		"3": {
@@ -279,25 +282,25 @@
 			"candidates": [
 				{
 					"cost": 2,
-					"holds": true,
+					"holds": false,
 					"judge": "impostor",
 					"picture": -1.0,
-					"px_over": null,
+					"px_over": 4,
 					"route": "impostor",
-					"value": 16
+					"value": 8
 				}
 			],
-			"checked_at": 9,
+			"checked_at": 8,
 			"draw_calls": 1,
 			"drawn": {
-				"excess": 0.29710000000000003,
+				"excess": 0.28190000000000004,
 				"judge": "drawn",
 				"why": "an impostor is judged at the drawn size, its frames blended"
 			},
 			"error": 0.02962962962962963,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "12de211b393d894071dfe90749a2d0d242c8e401ba651e40d25feb2b0b45f601",
+			"judged": "605f6d24250837eb94af8271d7b20cd0fbb354c34173a662552ec4c83c7792a3",
 			"measured": {
 				"cost": 2,
 				"coverage_rel": 0.0,
@@ -309,27 +312,27 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 3, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 579.0,
+			"peak_mb": 560.0,
 			"route": "impostor",
-			"search_s": 2.3000000000000003,
-			"searched": "recheck",
+			"search_s": 1.9000000000000001,
+			"searched": "search",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"tiles": 16,
 			"verdict": {
 				"code": "80821ab87119e5ef",
-				"configurations": 9,
+				"configurations": 8,
 				"holds": true,
 				"judge": "impostor",
 				"over": null,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
-				"worst": 0.29710000000000003
+				"worst": 0.28190000000000004
 			}
 		}
 	},
 	"source": {
 		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
-		"generator": "52005c89e185db1498668b10d93361d728f2a1260b69755325b9ce32f47ff571"
+		"generator": "9e75607d5fe3eeade24c23d6bc5a647f80940710ff7153e516701b1dad9a49f9"
 	}
 }
