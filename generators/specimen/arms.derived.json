@@ -76,7 +76,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 1,
+				"candidates": 16,
 				"trace": "specimen__arms#1.trace.jsonl"
 			},
 			"2": {
@@ -106,11 +106,11 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 26640.0,
+					"cost": 26640,
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.0,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "kit",
 					"value": {}
 				},
@@ -124,11 +124,11 @@
 					"value": 0.212087
 				}
 			],
-			"cap": 0.00077738646661527,
+			"cap": 0.0007773864666152742,
 			"chain": "group",
 			"chain_beaten": {
 				"chain": "fraction",
-				"cost": 6394.0,
+				"cost": 6394,
 				"fraction": 0.24009999999999992
 			},
 			"chains": {
@@ -147,13 +147,13 @@
 			"fraction": 0.212087,
 			"from_rung": 0,
 			"group_caps": {
-				"-1:1": 0.00155477293323054
+				"-1:1": 0.0015547729332305484
 			},
 			"judged": "6e0ab01254575125a371ec4480bd24bbb23310659225b29e4c99eee0ab7e9906",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE each group to its own cap, 0.25x the band's at the finest (0.212 kept)",
-				"looked": 0.0,
+				"looked": 0,
 				"order": [
 					"kit",
 					"child",
@@ -181,13 +181,13 @@
 				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)",
 				"KIT (its own build at the rung's pixel) held at 26640, dearer than the 5650 taken"
 			],
-			"peak_mb": 668.0,
+			"peak_mb": 672.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 2.0
+				"reduce": 2
 			},
-			"search_s": 368.70000000000005,
-			"searched": "recheck",
+			"search_s": 253.5,
+			"searched": "search",
 			"surfaces": 2,
 			"surfaces_ceiling": 2,
 			"verdict": {
@@ -195,7 +195,7 @@
 				"configurations": 9,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.3125
@@ -508,12 +508,12 @@
 				"KIT (its own build at 2 of the band's pixels) held at 26640, dearer than the 1760 taken",
 				"REDUCE each group to its own cap, 0.0625x the band's at the finest (0.212 kept), carried from rung 1 held at 5650, dearer than the 1760 taken"
 			],
-			"peak_mb": 717.0,
+			"peak_mb": 726.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 2
 			},
-			"search_s": 999.0,
+			"search_s": 785.2,
 			"searched": "search",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
@@ -554,12 +554,12 @@
 			"candidates": [
 				{
 					"cost": 2,
-					"holds": true,
+					"holds": false,
 					"judge": "impostor",
 					"picture": -1.0,
-					"px_over": null,
+					"px_over": 4,
 					"route": "impostor",
-					"value": 8
+					"value": 6
 				}
 			],
 			"checked_at": 9,
@@ -586,8 +586,8 @@
 			],
 			"peak_mb": 740.0,
 			"route": "impostor",
-			"search_s": 339.5,
-			"searched": "recheck",
+			"search_s": 137.70000000000002,
+			"searched": "search",
 			"source_pixel_scale": 32.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
@@ -600,23 +600,23 @@
 				"over": null,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
-				"worst": 0.4996
+				"worst": 0.49960000000000004
 			}
 		}
 	},
 	"source": {
 		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
-		"generator": "32810df94da233badf19bf00e42aed9f3faf5f99c0cdf089e4e040a22d751868",
+		"generator": "05e13203723d1da24bcaed6a3ae860f92df5e280be245a5662102201fda1a9d7",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "b2c1bb532c298e15fe9a4fc2e24205a4f43280e0b7ed5e2dceea1ca32f25f7ea",
+				"hash": "7a07e262a90fb27dea366f3d19a18bee699d3d51527cb2378dfcd9d19946afb3",
 				"id": "sculpt-kit",
 				"kind": "kit"
 			},
 			{
 				"commit": "local",
-				"hash": "7946b553650fdbdcb332248de65528ceb31ed6db858a9c1feae07b9c5c2d41e8",
+				"hash": "f2796b70ed5a927c33b25a9d07e01d8484a88c760ac8b99aa71892e1af17ec27",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

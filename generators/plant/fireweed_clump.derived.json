@@ -184,16 +184,20 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": -1,
+				"candidates": 12,
 				"trace": "plant__fireweed-clump#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 0,
+				"candidates": 17,
 				"trace": "plant__fireweed-clump#2.trace.jsonl"
 			},
 			"3": {
-				"candidates": 0,
+				"candidates": 17,
 				"trace": "plant__fireweed-clump#3.trace.jsonl"
+			},
+			"4": {
+				"candidates": 1,
+				"trace": "plant__fireweed-clump#4.trace.jsonl"
 			}
 		}
 	},
@@ -204,7 +208,8 @@
 	"replay": {
 		"1": "d5e19b4bddc078b0c74cf6575a23500c369c51b49d66e933d7e056175bcc38aa",
 		"2": "ac21e53e4ffc3f839132cedd5a8453b476ef996d35dd508bb909289b08495765",
-		"3": "820ea0567c831f07ee447f5161a31e22211c0fdd89c8cefe1b18ae31e51a4830"
+		"3": "820ea0567c831f07ee447f5161a31e22211c0fdd89c8cefe1b18ae31e51a4830",
+		"4": "3b6af1a73aa49e69c366068604e025d0870ba249b130452db49215a8acb5fcd9"
 	},
 	"rungs": {
 		"1": {
@@ -215,10 +220,10 @@
 					"cost": 30640,
 					"holds": false,
 					"judge": "drawn",
-					"picture": 0.017040000000000003,
-					"px_over": 1.0,
+					"picture": 0.0056300000000000005,
+					"px_over": 1,
 					"route": "kit",
-					"value": {}
+					"value": 1.0
 				}
 			],
 			"checked_at": 25,
@@ -226,27 +231,30 @@
 				"excess": 0.625,
 				"holds": false,
 				"judge": "drawn",
-				"over": 1.0,
+				"over": 1,
 				"pixel_m": 0.002384
 			},
-			"error": 0.00185185185185185,
+			"error": 0.0018518518518518521,
 			"fraction": 1.0,
 			"from_rung": 0,
 			"judged": "f84fbe1c6bf2b62f5c79750e0f71e85cfcbb314e3e635a64e17b728464973196",
 			"keep": {},
 			"measured": {
 				"cost": 30640,
-				"coverage_rel": -0.013790000000000002,
-				"floor": 0.0046500000000000005,
-				"part_shift": {},
-				"picture": 0.017040000000000003
+				"coverage_rel": 2e-05,
+				"floor": 0.004220000000000001,
+				"part_shift": {
+					"leaf": -0.00017,
+					"petal": -0.0002,
+					"stem": 0.0004
+				},
+				"picture": 0.0056300000000000005
 			},
-			"measured_of": 1,
 			"miss": {
 				"cost_of_ceiling": 1.4360704911886015,
 				"judge": "drawn",
-				"picture_over": 9.201600000000001,
-				"px_over": 1.0,
+				"picture_over": 3.0401999999999996,
+				"px_over": 1,
 				"route": "kit",
 				"tier": 3
 			},
@@ -255,11 +263,11 @@
 				"KIT: none holds at 0.0019 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 1 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.62), one pixel 0.00238 m",
 				"KIT keep below 1: none holds from 1/2 to 0.0312; the nearest, keep 0.1176, cover 2.92: 24495 pixel(s) differ at the drawn size at {} seed 314 (worst 0.59)"
 			],
-			"peak_mb": 449.0,
+			"peak_mb": 491.0,
 			"required": "kit",
 			"route": "kit",
-			"search_s": 124.10000000000001,
-			"searched": "recheck",
+			"search_s": 71.4,
+			"searched": "search",
 			"surfaces": 3,
 			"surfaces_ceiling": 3,
 			"tolerance": 0.0018518518518518521,
@@ -268,10 +276,10 @@
 				"configurations": 25,
 				"holds": false,
 				"judge": "drawn",
-				"over": 1.0,
+				"over": 1,
 				"tolerance": 0.0,
 				"unit": "pixels over",
-				"worst": 1.0
+				"worst": 1
 			}
 		},
 		"2": {
@@ -922,10 +930,10 @@
 				"IMPOSTOR: not offered -- rung 2 requires KIT (`required_routes`)",
 				"KIT (its own build at 2 of the band's pixels, keeping node 0.031) held at 25626, the same cost as the route taken, found first"
 			],
-			"peak_mb": 429.0,
+			"peak_mb": 572.0,
 			"route": "kit",
-			"search_s": 92.2,
-			"searched": "recheck",
+			"search_s": 500.3,
+			"searched": "search",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -1587,10 +1595,10 @@
 				"IMPOSTOR: not offered -- rung 3 requires KIT (`required_routes`)",
 				"KIT (its own build at 4 of the band's pixels, keeping node 0.031) held at 17682, the same cost as the route taken, found first"
 			],
-			"peak_mb": 458.0,
+			"peak_mb": 528.0,
 			"route": "kit",
-			"search_s": 122.60000000000001,
-			"searched": "recheck",
+			"search_s": 482.5,
+			"searched": "search",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -1603,16 +1611,91 @@
 				"unit": "a pixel's coverage",
 				"worst": 0.3125
 			}
+		},
+		"4": {
+			"atlas_bytes": 331776,
+			"atlas_profiles": {
+				"native-desktop": {
+					"budget_mb": 2048.0,
+					"compressed_mb": 0.08,
+					"refused": false,
+					"rgba8_mb": 0.33
+				},
+				"native-mobile": {
+					"budget_mb": 256.0,
+					"compressed_mb": 0.08,
+					"refused": false,
+					"rgba8_mb": 0.33
+				},
+				"web": {
+					"budget_mb": 256.0,
+					"compressed_mb": 0.08,
+					"refused": false,
+					"rgba8_mb": 0.33
+				}
+			},
+			"budget": 333,
+			"candidates": [
+				{
+					"cost": 2,
+					"holds": true,
+					"judge": "impostor",
+					"picture": -1.0,
+					"px_over": null,
+					"route": "impostor",
+					"value": 6
+				}
+			],
+			"checked_at": 25,
+			"draw_calls": 1,
+			"drawn": {
+				"excess": 0.2535,
+				"judge": "drawn",
+				"why": "an impostor is judged at the drawn size, its frames blended"
+			},
+			"error": 0.11851851851851854,
+			"fraction": 1.0,
+			"from_rung": 0,
+			"judged": "63ae4abd09a5a940f6c848a0bac7d00c3c905ff34d90e571ebcf12816b624394",
+			"measured": {
+				"cost": 2,
+				"coverage_rel": 0.0,
+				"floor": 0.0,
+				"part_shift": {},
+				"picture": -1.0
+			},
+			"measured_of": 1,
+			"not_taken": [
+				"every mesh route: an impostor holds at band 4, and nothing draws cheaper than its one quad"
+			],
+			"peak_mb": 555.0,
+			"route": "impostor",
+			"search_s": 35.9,
+			"searched": "search",
+			"source_pixel_scale": 128.0,
+			"surfaces": 1,
+			"surfaces_ceiling": 1,
+			"tiles": 6,
+			"verdict": {
+				"code": "80821ab87119e5ef",
+				"configurations": 25,
+				"holds": true,
+				"judge": "impostor",
+				"over": null,
+				"tolerance": 0.5,
+				"unit": "a pixel's coverage",
+				"worst": 0.2535
+			}
 		}
 	},
 	"source": {
 		"children": "536bfe367a06aa20ed91a66afd820cac52cfb34c659cd2f4ce6a2bb913170835",
 		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
-		"generator": "6c8fad543237eb9e33335651b542f6a357e0dc582945a1649f9e9799595be8fd",
+		"generator": "cfaa360ffb9b596b921cecb5ef18c37c94b1b30bd9cbfb84daf7359da1a70041",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "7946b553650fdbdcb332248de65528ceb31ed6db858a9c1feae07b9c5c2d41e8",
+				"hash": "f2796b70ed5a927c33b25a9d07e01d8484a88c760ac8b99aa71892e1af17ec27",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

@@ -79,7 +79,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 2,
 				"trace": "built__shop-counter#1.trace.jsonl"
 			}
 		}
@@ -100,7 +100,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00413,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "kit",
 					"value": {}
 				}
@@ -110,7 +110,7 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.005556
 			},
 			"error": 0.001851851851851852,
@@ -121,7 +121,7 @@
 			"look_past": {
 				"beaten": false,
 				"first": "KIT (its own build at the rung's pixel)",
-				"looked": 1.0,
+				"looked": 1,
 				"order": [
 					"kit",
 					"child",
@@ -129,25 +129,37 @@
 					"merged",
 					"thin",
 					"impostor"
+				],
+				"skipped_by_prior": [
+					"THIN"
 				]
 			},
 			"measured": {
 				"cost": 3880,
 				"coverage_rel": -0.00026000000000000003,
 				"floor": 0.00413,
-				"part_shift": {},
+				"part_shift": {
+					"brass": -0.00043000000000000004,
+					"carcass": 0.00012000000000000002,
+					"edge_wood": 2e-05,
+					"end_grain": 0.0,
+					"frame": 0.00014000000000000001,
+					"panel": 0.00011,
+					"top": 0.00012000000000000002
+				},
 				"picture": 0.00413
 			},
 			"measured_of": 1,
 			"not_taken": [
-				"IMPOSTOR: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)",
+				"IMPOSTOR: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)",
 				"REDUCE from rung 0: rung 0 places its parts, and a composite is not simplified as their merge (fleet/composite-derivation.md)",
-				"MERGED, THIN: not searched -- the look past the first that held (KIT (its own build at the rung's pixel)) is 1 route(s), and the one looked at did not improve on it"
+				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)",
+				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel)) is 1 route(s), and the one looked at did not improve on it"
 			],
-			"peak_mb": 356.0,
+			"peak_mb": 601.0,
 			"route": "kit",
-			"search_s": 27.6,
-			"searched": "recheck",
+			"search_s": 29.200000000000003,
+			"searched": "search",
 			"surfaces": 7,
 			"surfaces_ceiling": 7,
 			"verdict": {
@@ -155,7 +167,7 @@
 				"configurations": 10,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.5
@@ -165,11 +177,11 @@
 	"source": {
 		"children": "e3826732e1d5920df59760b5a4b77ff98b34cb02d383eb344d14537ff5ef1138",
 		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
-		"generator": "d2bc84a745b03941bd23c0a2e9fcecda2831b1c8a298b99ed37a39e6d7095dfe",
+		"generator": "6f6b450f0e0258aa9e76002e2b68e7f7ea928596f8f674b76ee08ecee68ad929",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "7946b553650fdbdcb332248de65528ceb31ed6db858a9c1feae07b9c5c2d41e8",
+				"hash": "f2796b70ed5a927c33b25a9d07e01d8484a88c760ac8b99aa71892e1af17ec27",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

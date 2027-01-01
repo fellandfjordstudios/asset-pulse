@@ -240,7 +240,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 1,
+				"candidates": 24,
 				"trace": "plant__dock-rosette#1.trace.jsonl"
 			}
 		}
@@ -250,7 +250,7 @@
 		"seed": 314
 	},
 	"replay": {
-		"1": "e9994c3be158e28304f4c76fc2bc3870b11000af6092c2c03732b8654af59568"
+		"1": "b801b3492fcf8a36db5d7c244aa9d5bda77205e2b403e758f4046d2faad118f4"
 	},
 	"rungs": {
 		"1": {
@@ -260,19 +260,20 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 10052,
+					"cost": 10776,
 					"holds": true,
 					"judge": "drawn",
-					"picture": 0.0046500000000000005,
+					"picture": 0.004710000000000001,
 					"px_over": 0,
 					"route": "reduce",
-					"value": 0.943135
+					"value": 0.9922679999999999
 				}
 			],
-			"cap": 0.00046296296296296,
-			"chain": "error",
+			"cap": 0.000462962962962963,
+			"chain": "group",
 			"chains": {
-				"error": "kept"
+				"error": "kept",
+				"group": "kept"
 			},
 			"checked_at": 33,
 			"drawn": {
@@ -280,17 +281,20 @@
 				"holds": true,
 				"judge": "drawn",
 				"over": 0,
-				"pixel_m": 0.000967
+				"pixel_m": 0.000985
 			},
 			"error": 0.001851851851851852,
 			"every_piece": true,
-			"fraction": 0.943135,
+			"fraction": 0.9922679999999999,
 			"from_rung": 0,
-			"judged": "e1ad885b251b96eb2ac2f0645da5347596bc383ac02a5f36c05d112359cbae0d",
+			"group_caps": {
+				"19:2": 0.000925925925925926
+			},
+			"judged": "a6a80989ee021ad8689ec00f44936fb67079ef837f0d6cd1e2382b819b8e67fc",
 			"look_past": {
 				"beaten": false,
-				"first": "REDUCE (every piece) to its error cap 0.25x the band's (0.943 kept)",
-				"looked": 0.0,
+				"first": "REDUCE (every piece) each group to its own cap, 0.25x the band's at the finest (0.992 kept)",
+				"looked": 0,
 				"order": [
 					"kit",
 					"child",
@@ -304,30 +308,30 @@
 				]
 			},
 			"measured": {
-				"cost": 10052,
-				"coverage_rel": -0.00289,
-				"floor": 0.0051600000000000005,
+				"cost": 10776,
+				"coverage_rel": -0.0034800000000000005,
+				"floor": 0.00487,
 				"part_shift": {
-					"leaf": 0.0024000000000000002,
-					"midrib": -0.00088,
-					"stalk": -0.0015400000000000001
+					"leaf": 0.00283,
+					"midrib": -0.00051,
+					"stalk": -0.00237
 				},
-				"picture": 0.0046500000000000005
+				"picture": 0.004710000000000001
 			},
 			"measured_of": 1,
 			"not_taken": [
-				"IMPOSTOR: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)",
-				"REDUCE from rung 0 at {} seed 314: element 16's part 'stalk' is 38 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 5 more groups)",
-				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
+				"IMPOSTOR: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)",
+				"REDUCE from rung 0 at {} seed 314: element 16's part 'stalk' is 89 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 5 more groups)",
+				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 1474.0,
+			"peak_mb": 1362.0,
 			"route": "reduce",
 			"routes": {
-				"carry": 16.0,
-				"reduce": 22.0
+				"carry": 16,
+				"reduce": 22
 			},
-			"search_s": 101.30000000000001,
-			"searched": "recheck",
+			"search_s": 231.4,
+			"searched": "search",
 			"surfaces": 3,
 			"surfaces_ceiling": 3,
 			"verdict": {
@@ -335,7 +339,7 @@
 				"configurations": 33,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.5
@@ -344,6 +348,6 @@
 	},
 	"source": {
 		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
-		"generator": "60f3c59d43fcf6b532d7c9e42b998c33b4fe67c4bc8a14796c931256ebc40f76"
+		"generator": "c848830cfaac058230531288621bbd7c0d1007c909aefe2ba69190c154130853"
 	}
 }
