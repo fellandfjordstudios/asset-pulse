@@ -65,11 +65,11 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 1,
+				"candidates": 0,
 				"trace": "food__brunost-flatbread#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 13,
+				"candidates": 0,
 				"trace": "food__brunost-flatbread#2.trace.jsonl"
 			}
 		}
@@ -103,7 +103,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00406,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "merged",
 					"value": 0.08235429999999996
 				}
@@ -113,7 +113,7 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"pixel_m": 0.001297
 			},
 			"error": 0.004052126957232116,
@@ -144,15 +144,15 @@
 				"part_shift": {
 					"berry_skin_0": -0.001,
 					"berry_skin_1": -0.00142,
-					"berry_skin_2": -0.0011400000000000002,
+					"berry_skin_2": -0.00114,
 					"board": 0.00534,
 					"calyx": 0.00011,
-					"end_grain": 0.0006900000000000001,
+					"end_grain": 0.00069,
 					"flatbread": 0.00372,
-					"rind": -0.0063100000000000005,
-					"slice_0": 0.0007700000000000001,
+					"rind": -0.00631,
+					"slice_0": 0.00077,
 					"slice_1": 0.00063,
-					"slice_2": 0.00045000000000000004
+					"slice_2": 0.00045
 				},
 				"picture": 0.00406
 			},
@@ -164,13 +164,13 @@
 				"REDUCE from rung 0: rung 0 places its parts, and a composite is not simplified as their merge (fleet/composite-derivation.md)",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 372.0,
+			"peak_mb": 310.0,
 			"route": "merged",
 			"routes": {
 				"reduce": 11.0
 			},
-			"search_s": 23.6,
-			"searched": "recheck",
+			"search_s": 12.700000000000001,
+			"searched": "replay",
 			"surfaces": 11,
 			"surfaces_ceiling": 11,
 			"verdict": {
@@ -185,7 +185,7 @@
 			}
 		},
 		"2": {
-			"atlas_bytes": 37748736,
+			"atlas_bytes": 37748736.0,
 			"atlas_profiles": {
 				"native-desktop": {
 					"budget_mb": 2048.0,
@@ -215,11 +215,11 @@
 					"picture": -1.0,
 					"px_over": null,
 					"route": "impostor",
-					"value": 24
+					"value": 24.0
 				}
 			],
 			"checked_at": 8,
-			"draw_calls": 1,
+			"draw_calls": 1.0,
 			"drawn": {
 				"excess": 0.3272,
 				"judge": "drawn",
@@ -240,14 +240,14 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 2, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 392.0,
+			"peak_mb": 305.0,
 			"route": "impostor",
-			"search_s": 15.200000000000001,
-			"searched": "recheck",
+			"search_s": 4.1000000000000005,
+			"searched": "replay",
 			"source_pixel_scale": 8.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
-			"tiles": 24,
+			"tiles": 24.0,
 			"verdict": {
 				"code": "80821ab87119e5ef",
 				"configurations": 8,
@@ -262,12 +262,12 @@
 	},
 	"source": {
 		"children": "cb51b65ba592095c36c8501bc984d0e0bccea378f3cf5f302896c11c5fde48db",
-		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
+		"deriver": "8203a33771738234184e254dcd4caa2de2fa5139c2f8a25fa6dbbeaa1590ef60",
 		"generator": "6daf0ce8a7f6553563e74aeecb77f420b7041d1eb1a33357106f8e76d350ac2c",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "7946b553650fdbdcb332248de65528ceb31ed6db858a9c1feae07b9c5c2d41e8",
+				"hash": "f2796b70ed5a927c33b25a9d07e01d8484a88c760ac8b99aa71892e1af17ec27",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

@@ -80,7 +80,7 @@
 				"trace": "alga__kelp#2.trace.jsonl"
 			},
 			"3": {
-				"candidates": 3,
+				"candidates": 0,
 				"trace": "alga__kelp#3.trace.jsonl"
 			}
 		}
@@ -91,7 +91,7 @@
 	},
 	"replay": {
 		"1": "66d232e3350f42d4eb84a3779e74124698362ad46da324f73be90dc98e22df85",
-		"2": "235861143c055492c99df8d2bd4381bd4939dcbc87cca5eabb8c2132fe186bdb",
+		"2": "58fe3186cc683424d8bcd1fc3a16bbebb7fc4807945271a153673d315cba48d7",
 		"3": "5039ccce398f563a43e8d78cdf935b12255d9dd0eff3bed949faefecbd16a261"
 	},
 	"rungs": {
@@ -148,7 +148,7 @@
 			},
 			"measured": {
 				"cost": 23434,
-				"coverage_rel": -0.0016300000000000002,
+				"coverage_rel": -0.00163,
 				"floor": 0.00417,
 				"part_shift": {},
 				"picture": 0.00417
@@ -160,10 +160,10 @@
 				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)",
 				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel)) is 1 route(s), and the one looked at did not improve on it"
 			],
-			"peak_mb": 389.0,
+			"peak_mb": 342.0,
 			"route": "kit",
-			"search_s": 40.5,
-			"searched": "recheck",
+			"search_s": 12.600000000000001,
+			"searched": "replay",
 			"surfaces": 3,
 			"surfaces_ceiling": 3,
 			"verdict": {
@@ -459,6 +459,7 @@
 				],
 				"holds": true
 			},
+			"materials": "merged",
 			"measured": {
 				"cost": 5148,
 				"coverage_rel": -0.010610000000000001,
@@ -492,9 +493,9 @@
 				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel)) is 1 route(s), and the one looked at did not improve on it",
 				"REDUCE to 0.490 held at 22450, dearer than the 5148 taken"
 			],
-			"peak_mb": 359.0,
+			"peak_mb": 353.0,
 			"route": "kit",
-			"search_s": 44.1,
+			"search_s": 54.1,
 			"searched": "recheck",
 			"surfaces": 2,
 			"surfaces_ceiling": 1,
@@ -510,7 +511,7 @@
 			}
 		},
 		"3": {
-			"atlas_bytes": 9437184,
+			"atlas_bytes": 9437184.0,
 			"atlas_profiles": {
 				"native-desktop": {
 					"budget_mb": 2048.0,
@@ -540,11 +541,11 @@
 					"picture": -1.0,
 					"px_over": null,
 					"route": "impostor",
-					"value": 12
+					"value": 12.0
 				}
 			],
 			"checked_at": 9,
-			"draw_calls": 1,
+			"draw_calls": 1.0,
 			"drawn": {
 				"excess": 0.4702,
 				"judge": "drawn",
@@ -567,12 +568,12 @@
 			],
 			"peak_mb": 359.0,
 			"route": "impostor",
-			"search_s": 12.200000000000001,
-			"searched": "recheck",
+			"search_s": 6.800000000000001,
+			"searched": "replay",
 			"source_pixel_scale": 32.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
-			"tiles": 12,
+			"tiles": 12.0,
 			"verdict": {
 				"code": "80821ab87119e5ef",
 				"configurations": 9,
@@ -586,12 +587,12 @@
 		}
 	},
 	"source": {
-		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
+		"deriver": "8203a33771738234184e254dcd4caa2de2fa5139c2f8a25fa6dbbeaa1590ef60",
 		"generator": "ccc8ed97381676e181929e0ecbc952024eda69502ee13fe85560aa674ecf85dd",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "7946b553650fdbdcb332248de65528ceb31ed6db858a9c1feae07b9c5c2d41e8",
+				"hash": "f2796b70ed5a927c33b25a9d07e01d8484a88c760ac8b99aa71892e1af17ec27",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

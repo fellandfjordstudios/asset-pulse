@@ -79,11 +79,11 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 1,
+				"candidates": 0,
 				"trace": "built__dried-meat#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 1,
+				"candidates": 0,
 				"trace": "built__dried-meat#2.trace.jsonl"
 			}
 		}
@@ -117,7 +117,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.005180000000000001,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "reduce",
 					"value": 0.8561799999999999
 				}
@@ -132,7 +132,7 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"pixel_m": 0.00069
 			},
 			"error": 0.003,
@@ -158,13 +158,13 @@
 			},
 			"measured": {
 				"cost": 1524,
-				"coverage_rel": -0.00035000000000000005,
-				"floor": 0.005220000000000001,
+				"coverage_rel": -0.00035,
+				"floor": 0.00522,
 				"part_shift": {
-					"paper": 0.00039000000000000005,
-					"strip": -0.00039000000000000005
+					"paper": 0.00039,
+					"strip": -0.00039
 				},
-				"picture": 0.005180000000000001
+				"picture": 0.00518
 			},
 			"measured_of": 1,
 			"not_taken": [
@@ -173,13 +173,13 @@
 				"REDUCE from rung 0 at {} seed 314: element 0's part 'strip' is 15 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 487.0,
+			"peak_mb": 290.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 2.0
 			},
-			"search_s": 25.400000000000002,
-			"searched": "recheck",
+			"search_s": 7.7,
+			"searched": "replay",
 			"surfaces": 2,
 			"surfaces_ceiling": 2,
 			"verdict": {
@@ -213,7 +213,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.005180000000000001,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "reduce",
 					"value": 0.8561799999999999
 				}
@@ -229,7 +229,7 @@
 				"excess": 0.0625,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"pixel_m": 0.00552
 			},
 			"error": 0.024,
@@ -238,19 +238,19 @@
 			"from_rung": 0,
 			"judged": "93edffd8664fe7cd9a637accf1ac759f052c1aade5e277ef41a92a1d292233ae",
 			"material_transfer": {
-				"checked_at": 10,
+				"checked_at": 10.0,
 				"checks": [
 					{
 						"holds": true,
 						"mean_after": [
 							0.3995670974254608,
 							0.3054399788379669,
-							0.21703727543354034
+							0.21703727543354032
 						],
 						"mean_before": [
 							0.3995670974254608,
 							0.3054399788379669,
-							0.21703727543354034
+							0.21703727543354032
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
@@ -268,24 +268,24 @@
 						"holds": true,
 						"mean_after": [
 							0.6242457032203674,
-							0.48475489020347595,
+							0.4847548902034759,
 							0.3417416214942932
 						],
 						"mean_before": [
 							0.6242457032203674,
-							0.48475489020347595,
+							0.4847548902034759,
 							0.3417416214942932
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
 							0.06646710634231567,
 							0.04233677685260773,
-							0.020476169884204865
+							0.02047616988420486
 						],
 						"variance_before": [
 							0.06646710634231567,
 							0.04233677685260773,
-							0.020476169884204865
+							0.02047616988420486
 						]
 					},
 					{
@@ -341,12 +341,12 @@
 						"mean_after": [
 							0.3524535894393921,
 							0.26783889532089233,
-							0.19088758528232574
+							0.19088758528232577
 						],
 						"mean_before": [
 							0.3524535894393921,
 							0.26783889532089233,
-							0.19088758528232574
+							0.19088758528232577
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
@@ -398,12 +398,12 @@
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.10875081270933151,
+							0.10875081270933153,
 							0.06926954537630081,
 							0.03350217267870903
 						],
 						"variance_before": [
-							0.10875081270933151,
+							0.10875081270933153,
 							0.06926954537630081,
 							0.03350217267870903
 						]
@@ -413,21 +413,21 @@
 						"mean_after": [
 							0.07139971852302551,
 							0.04353107884526253,
-							0.034892983734607697
+							0.03489298373460769
 						],
 						"mean_before": [
 							0.07139971852302551,
 							0.04353107884526253,
-							0.034892983734607697
+							0.03489298373460769
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							9.313225746154785e-10,
+							9.313225746154783e-10,
 							2.7939677238464355e-09,
 							-2.2118911147117615e-09
 						],
 						"variance_before": [
-							9.313225746154785e-10,
+							9.313225746154783e-10,
 							2.7939677238464355e-09,
 							-2.2118911147117615e-09
 						]
@@ -485,25 +485,25 @@
 			},
 			"measured": {
 				"cost": 1524,
-				"coverage_rel": -0.00035000000000000005,
-				"floor": 0.005220000000000001,
+				"coverage_rel": -0.00035,
+				"floor": 0.00522,
 				"part_shift": {
-					"paper": 0.00039000000000000005,
-					"strip": -0.00039000000000000005
+					"paper": 0.00039,
+					"strip": -0.00039
 				},
-				"picture": 0.005180000000000001
+				"picture": 0.00518
 			},
 			"measured_of": 1,
 			"not_taken": [
 				"KIT (its own build at the rung's pixel), re-checked at 1052: the finer rung's offer holds this band, where it was a miss"
 			],
-			"peak_mb": 487.0,
+			"peak_mb": 289.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 2.0
 			},
-			"search_s": 26.3,
-			"searched": "recheck",
+			"search_s": 7.2,
+			"searched": "replay",
 			"surfaces": 2,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -519,12 +519,12 @@
 		}
 	},
 	"source": {
-		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
+		"deriver": "8203a33771738234184e254dcd4caa2de2fa5139c2f8a25fa6dbbeaa1590ef60",
 		"generator": "df77ec53229b3e3995ea676fcb71499c7cb91256180166928cc8dd72dc84a8cd",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "7946b553650fdbdcb332248de65528ceb31ed6db858a9c1feae07b9c5c2d41e8",
+				"hash": "f2796b70ed5a927c33b25a9d07e01d8484a88c760ac8b99aa71892e1af17ec27",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

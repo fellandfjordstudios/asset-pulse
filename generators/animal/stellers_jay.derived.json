@@ -34,11 +34,11 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 1,
+				"candidates": 0,
 				"trace": "animal__stellers-jay#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 16,
+				"candidates": 0,
 				"trace": "animal__stellers-jay#2.trace.jsonl"
 			}
 		}
@@ -81,7 +81,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00398,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "reduce",
 					"value": 0.50247
 				}
@@ -97,7 +97,7 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"pixel_m": 0.001297
 			},
 			"error": 0.004322268754380925,
@@ -110,17 +110,17 @@
 			"judged": "3a6f4f95e437c9859b2eb44a556ad4d43614b88d2b5a7ce7354cb4f2f73f6039",
 			"measured": {
 				"cost": 12612,
-				"coverage_rel": -0.006010000000000001,
+				"coverage_rel": -0.00601,
 				"floor": 0.00398,
 				"part_shift": {
-					"bars": 0.0013000000000000002,
+					"bars": 0.0013,
 					"breast": 0.00466,
-					"eye": -0.00026000000000000003,
-					"flash": -0.0016300000000000002,
-					"hood": 0.0006900000000000001,
+					"eye": -0.00026,
+					"flash": -0.00163,
+					"hood": 0.00069,
 					"horn": 0.00011,
 					"mantle": -0.00561,
-					"wing": 0.0019600000000000004
+					"wing": 0.00196
 				},
 				"picture": 0.00398
 			},
@@ -142,13 +142,13 @@
 				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)",
 				"KIT (its own build at the rung's pixel) held at 18100, dearer than the 12612 taken"
 			],
-			"peak_mb": 340.0,
+			"peak_mb": 322.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 8.0
 			},
-			"search_s": 23.5,
-			"searched": "recheck",
+			"search_s": 11.4,
+			"searched": "replay",
 			"surfaces": 8,
 			"surfaces_ceiling": 8,
 			"verdict": {
@@ -163,7 +163,7 @@
 			}
 		},
 		"2": {
-			"atlas_bytes": 16777216,
+			"atlas_bytes": 16777216.0,
 			"atlas_profiles": {
 				"native-desktop": {
 					"budget_mb": 2048.0,
@@ -193,11 +193,11 @@
 					"picture": -1.0,
 					"px_over": null,
 					"route": "impostor",
-					"value": 32
+					"value": 32.0
 				}
 			],
 			"checked_at": 3,
-			"draw_calls": 1,
+			"draw_calls": 1.0,
 			"drawn": {
 				"excess": 0.45,
 				"judge": "drawn",
@@ -218,14 +218,14 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 2, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 363.0,
+			"peak_mb": 323.0,
 			"route": "impostor",
-			"search_s": 22.0,
-			"searched": "recheck",
+			"search_s": 4.3,
+			"searched": "replay",
 			"source_pixel_scale": 8.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
-			"tiles": 32,
+			"tiles": 32.0,
 			"verdict": {
 				"code": "80821ab87119e5ef",
 				"configurations": 3,
@@ -239,12 +239,12 @@
 		}
 	},
 	"source": {
-		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
+		"deriver": "8203a33771738234184e254dcd4caa2de2fa5139c2f8a25fa6dbbeaa1590ef60",
 		"generator": "14b81f586093eeed70d5a480bde38e3ab7ee747d2b46e3eecb3f911bcd05dbd0",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "b2c1bb532c298e15fe9a4fc2e24205a4f43280e0b7ed5e2dceea1ca32f25f7ea",
+				"hash": "7a07e262a90fb27dea366f3d19a18bee699d3d51527cb2378dfcd9d19946afb3",
 				"id": "sculpt-kit",
 				"kind": "kit"
 			}

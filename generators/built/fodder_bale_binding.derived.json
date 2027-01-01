@@ -62,7 +62,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 1,
+				"candidates": 0,
 				"trace": "built__fodder-bale-binding#1.trace.jsonl"
 			},
 			"2": {
@@ -100,7 +100,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.0046300000000000004,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "reduce",
 					"value": 0.95283
 				}
@@ -115,7 +115,7 @@
 				"excess": 0.25,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"pixel_m": 0.001286
 			},
 			"error": 0.0028404832997026884,
@@ -140,10 +140,10 @@
 			},
 			"measured": {
 				"cost": 2222,
-				"coverage_rel": 0.0014800000000000002,
-				"floor": 0.0046300000000000004,
+				"coverage_rel": 0.00148,
+				"floor": 0.00463,
 				"part_shift": {},
-				"picture": 0.0046300000000000004
+				"picture": 0.00463
 			},
 			"measured_of": 2,
 			"not_taken": [
@@ -151,13 +151,13 @@
 				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel)) is 1 route(s)",
 				"KIT (its own build at the rung's pixel) held at 2332, dearer than the 2222 taken"
 			],
-			"peak_mb": 391.0,
+			"peak_mb": 286.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 1.0
 			},
-			"search_s": 10.700000000000001,
-			"searched": "recheck",
+			"search_s": 1.4000000000000001,
+			"searched": "replay",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -249,12 +249,12 @@
 				"KIT (its own build at 2 of the band's pixels) held at 2332, dearer than the 1046 taken",
 				"REDUCE to its error cap 0.0156x the band's (0.953 kept), carried from rung 1 held at 2222, dearer than the 1046 taken"
 			],
-			"peak_mb": 393.0,
+			"peak_mb": 313.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 1
 			},
-			"search_s": 34.300000000000004,
+			"search_s": 55.1,
 			"searched": "search",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
@@ -271,12 +271,12 @@
 		}
 	},
 	"source": {
-		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
+		"deriver": "8203a33771738234184e254dcd4caa2de2fa5139c2f8a25fa6dbbeaa1590ef60",
 		"generator": "671fa3c935d3a76f267032bdc839a120157930284a11e84f2e077044b76d0d4e",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "7946b553650fdbdcb332248de65528ceb31ed6db858a9c1feae07b9c5c2d41e8",
+				"hash": "f2796b70ed5a927c33b25a9d07e01d8484a88c760ac8b99aa71892e1af17ec27",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

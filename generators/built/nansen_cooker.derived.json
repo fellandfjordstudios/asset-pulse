@@ -30,7 +30,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 1,
+				"candidates": 0,
 				"trace": "built__nansen-cooker#1.trace.jsonl"
 			},
 			"2": {
@@ -38,7 +38,7 @@
 				"trace": "built__nansen-cooker#2.trace.jsonl"
 			},
 			"3": {
-				"candidates": 3,
+				"candidates": 0,
 				"trace": "built__nansen-cooker#3.trace.jsonl"
 			}
 		}
@@ -49,7 +49,7 @@
 	},
 	"replay": {
 		"1": "a29903c171f9489f292a20e33438d881d12cacc475044b99f195ce92a9b1de7c",
-		"2": "32ac60bbdde2e1b4cc51426ff3f7a366eb90761d3083faa1f1a21d688b75ab24",
+		"2": "1fa7f08b90526516b1860d5b1a3ab2d2bf8916dcbc11afd278e85be7ba2b2330",
 		"3": "1513f59785baad70868089ce3b1123ece0781eb4214dc5d3f05660b089f3d153"
 	},
 	"rungs": {
@@ -73,7 +73,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00412,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "reduce",
 					"value": 0.25959099999999996
 				}
@@ -94,7 +94,7 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"pixel_m": 0.0014739999999999998
 			},
 			"error": 0.0018518518518518517,
@@ -128,13 +128,13 @@
 			},
 			"measured": {
 				"cost": 6780,
-				"coverage_rel": -0.0032700000000000003,
+				"coverage_rel": -0.00327,
 				"floor": 0.00412,
 				"part_shift": {
-					"aluminium": 0.0013100000000000002,
+					"aluminium": 0.00131,
 					"brass": 0.00051,
 					"iron": 7.000000000000001e-05,
-					"rim": -0.0019500000000000001,
+					"rim": -0.00195,
 					"soot": 7.000000000000001e-05
 				},
 				"picture": 0.00412
@@ -147,13 +147,13 @@
 				"CHILD: no welded child has a coarser rung at slot 1: {\"built/nansen-cooker-cup\":0,\"built/nansen-cooker-vessel\":0}",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 412.0,
+			"peak_mb": 326.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 43.0
 			},
-			"search_s": 26.1,
-			"searched": "recheck",
+			"search_s": 10.8,
+			"searched": "replay",
 			"surfaces": 5,
 			"surfaces_ceiling": 5,
 			"verdict": {
@@ -316,6 +316,7 @@
 				],
 				"holds": true
 			},
+			"materials": "merged",
 			"measured": {
 				"cost": 5986,
 				"coverage_rel": -0.014230000000000001,
@@ -350,9 +351,9 @@
 				"REDUCE, MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel, keeping rivet 0.031, support 0.031, fitting 0.031, vessel 0.031, cup 0.031)) is 1 route(s), and the one looked at did not improve on it",
 				"REDUCE each group to its own cap, 0.125x the band's at the finest (0.260 kept), carried from rung 1 held at 6780, dearer than the 5986 taken"
 			],
-			"peak_mb": 412.0,
+			"peak_mb": 331.0,
 			"route": "kit",
-			"search_s": 11.0,
+			"search_s": 18.1,
 			"searched": "recheck",
 			"surfaces": 2,
 			"surfaces_ceiling": 1,
@@ -368,7 +369,7 @@
 			}
 		},
 		"3": {
-			"atlas_bytes": 9437184,
+			"atlas_bytes": 9437184.0,
 			"atlas_profiles": {
 				"native-desktop": {
 					"budget_mb": 2048.0,
@@ -398,11 +399,11 @@
 					"picture": -1.0,
 					"px_over": null,
 					"route": "impostor",
-					"value": 12
+					"value": 12.0
 				}
 			],
 			"checked_at": 3,
-			"draw_calls": 1,
+			"draw_calls": 1.0,
 			"drawn": {
 				"excess": 0.5,
 				"judge": "drawn",
@@ -423,14 +424,14 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 3, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 412.0,
+			"peak_mb": 331.0,
 			"route": "impostor",
-			"search_s": 7.4,
-			"searched": "recheck",
+			"search_s": 3.6,
+			"searched": "replay",
 			"source_pixel_scale": 32.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
-			"tiles": 12,
+			"tiles": 12.0,
 			"verdict": {
 				"code": "80821ab87119e5ef",
 				"configurations": 3,
@@ -445,12 +446,12 @@
 	},
 	"source": {
 		"children": "856be8778a1cdbcd8bd4b788d792ea8eadc6e0957ed55048c2858c29189e9863",
-		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
+		"deriver": "8203a33771738234184e254dcd4caa2de2fa5139c2f8a25fa6dbbeaa1590ef60",
 		"generator": "49b49c58df9575a4f72061eba1b4ed907106648e5c0470ecc0626923287da87c",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "7946b553650fdbdcb332248de65528ceb31ed6db858a9c1feae07b9c5c2d41e8",
+				"hash": "f2796b70ed5a927c33b25a9d07e01d8484a88c760ac8b99aa71892e1af17ec27",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

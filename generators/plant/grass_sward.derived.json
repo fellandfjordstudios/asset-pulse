@@ -119,7 +119,7 @@
 				"trace": "plant__grass-sward#2.trace.jsonl"
 			},
 			"3": {
-				"candidates": 1,
+				"candidates": 0,
 				"trace": "plant__grass-sward#3.trace.jsonl"
 			}
 		}
@@ -167,15 +167,15 @@
 				"over": 11.0,
 				"pixel_m": 0.000712
 			},
-			"error": 0.0022882599287899,
+			"error": 0.0022882599287899013,
 			"fraction": 1.0,
 			"from_rung": 0,
 			"judged": "bdf2274479eafb2324b4a2b065dbe38a02a5dab1fd489bf274a26e4090137b83",
 			"keep": {},
 			"measured": {
 				"cost": 9018,
-				"coverage_rel": -0.004410000000000001,
-				"floor": 0.004860000000000001,
+				"coverage_rel": -0.00441,
+				"floor": 0.00486,
 				"part_shift": {},
 				"picture": 0.04709000000000001
 			},
@@ -196,10 +196,10 @@
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)",
 				"THIN: plant/grass-sward does not declare `reads_density`"
 			],
-			"peak_mb": 461.0,
+			"peak_mb": 462.0,
 			"route": "kit",
-			"search_s": 46.400000000000006,
-			"searched": "recheck",
+			"search_s": 22.900000000000002,
+			"searched": "replay",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"tolerance": 0.0022882599287899013,
@@ -252,9 +252,9 @@
 			"measured": {
 				"cost": 6774,
 				"coverage_rel": 0.00491,
-				"floor": 0.004860000000000001,
+				"floor": 0.00486,
 				"part_shift": {},
-				"picture": 0.055510000000000004
+				"picture": 0.05551
 			},
 			"measured_of": 2,
 			"not_taken": [
@@ -265,10 +265,10 @@
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 2 across 3 record(s), never held (tools/derive-prior.py --form solid --band 2)",
 				"KIT (its own build at 2 of the band's pixels) held at 6774, the same cost as the route taken, found first"
 			],
-			"peak_mb": 480.0,
+			"peak_mb": 449.0,
 			"route": "kit",
-			"search_s": 42.900000000000006,
-			"searched": "recheck",
+			"search_s": 20.0,
+			"searched": "replay",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -283,7 +283,7 @@
 			}
 		},
 		"3": {
-			"atlas_bytes": 589824,
+			"atlas_bytes": 589824.0,
 			"atlas_profiles": {
 				"native-desktop": {
 					"budget_mb": 2048.0,
@@ -313,11 +313,11 @@
 					"picture": -1.0,
 					"px_over": null,
 					"route": "impostor",
-					"value": 6
+					"value": 6.0
 				}
 			],
 			"checked_at": 12,
-			"draw_calls": 1,
+			"draw_calls": 1.0,
 			"drawn": {
 				"excess": 0.4914,
 				"judge": "drawn",
@@ -338,14 +338,14 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 3, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 482.0,
+			"peak_mb": 457.0,
 			"route": "impostor",
-			"search_s": 23.0,
-			"searched": "recheck",
+			"search_s": 13.3,
+			"searched": "replay",
 			"source_pixel_scale": 32.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
-			"tiles": 6,
+			"tiles": 6.0,
 			"verdict": {
 				"code": "80821ab87119e5ef",
 				"configurations": 12,
@@ -360,12 +360,12 @@
 	},
 	"source": {
 		"children": "4591777829171d7eecbcc30554f26889735a0b6dc2bb9a08f21c14067a4d7bd5",
-		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
+		"deriver": "8203a33771738234184e254dcd4caa2de2fa5139c2f8a25fa6dbbeaa1590ef60",
 		"generator": "ff5b441fc5e1f6475b9b5c4737858c181cecfb9ecd58bb22356515fde7adda11",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "7946b553650fdbdcb332248de65528ceb31ed6db858a9c1feae07b9c5c2d41e8",
+				"hash": "f2796b70ed5a927c33b25a9d07e01d8484a88c760ac8b99aa71892e1af17ec27",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

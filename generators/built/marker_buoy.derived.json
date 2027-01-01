@@ -51,11 +51,11 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 1,
+				"candidates": 0,
 				"trace": "built__marker-buoy#1.trace.jsonl"
 			},
 			"3": {
-				"candidates": 7,
+				"candidates": 0,
 				"trace": "built__marker-buoy#3.trace.jsonl"
 			}
 		}
@@ -91,7 +91,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00398,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "reduce",
 					"value": 0.67199
 				}
@@ -107,7 +107,7 @@
 				"excess": 0.4375,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"pixel_m": 0.003263
 			},
 			"error": 0.0018518518518518517,
@@ -161,13 +161,13 @@
 				"REDUCE from rung 0 at {\"extent_m\":1.8} seed 314: element 3's part 'iron' is 121 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 1 more groups)",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 445.0,
+			"peak_mb": 316.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 88.0
 			},
-			"search_s": 40.1,
-			"searched": "recheck",
+			"search_s": 16.6,
+			"searched": "replay",
 			"surfaces": 9,
 			"surfaces_ceiling": 9,
 			"verdict": {
@@ -182,7 +182,7 @@
 			}
 		},
 		"3": {
-			"atlas_bytes": 9437184,
+			"atlas_bytes": 9437184.0,
 			"atlas_profiles": {
 				"native-desktop": {
 					"budget_mb": 2048.0,
@@ -212,13 +212,13 @@
 					"picture": -1.0,
 					"px_over": null,
 					"route": "impostor",
-					"value": 12
+					"value": 12.0
 				}
 			],
 			"checked_at": 5,
-			"draw_calls": 1,
+			"draw_calls": 1.0,
 			"drawn": {
-				"excess": 0.47900000000000004,
+				"excess": 0.479,
 				"judge": "drawn",
 				"why": "an impostor is judged at the drawn size, its frames blended"
 			},
@@ -237,14 +237,14 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 3, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 445.0,
+			"peak_mb": 313.0,
 			"route": "impostor",
-			"search_s": 16.6,
-			"searched": "recheck",
+			"search_s": 6.0,
+			"searched": "replay",
 			"source_pixel_scale": 8.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
-			"tiles": 12,
+			"tiles": 12.0,
 			"verdict": {
 				"code": "80821ab87119e5ef",
 				"configurations": 5,
@@ -258,12 +258,12 @@
 		}
 	},
 	"source": {
-		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
+		"deriver": "8203a33771738234184e254dcd4caa2de2fa5139c2f8a25fa6dbbeaa1590ef60",
 		"generator": "df45929ded6d51d451d95596c6c81e82c6082f1eb654ef14db9db34b25abced1",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "7946b553650fdbdcb332248de65528ceb31ed6db858a9c1feae07b9c5c2d41e8",
+				"hash": "f2796b70ed5a927c33b25a9d07e01d8484a88c760ac8b99aa71892e1af17ec27",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

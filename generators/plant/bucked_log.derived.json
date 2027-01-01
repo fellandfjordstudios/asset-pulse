@@ -296,7 +296,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 1,
+				"candidates": 0,
 				"trace": "plant__bucked-log#1.trace.jsonl"
 			}
 		}
@@ -320,7 +320,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00478,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "reduce",
 					"value": 0.7
 				}
@@ -338,7 +338,7 @@
 				"excess": 0.25,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"pixel_m": 0.001616
 			},
 			"error": 0.0018518518518518517,
@@ -364,7 +364,7 @@
 			},
 			"measured": {
 				"cost": 1281,
-				"coverage_rel": -0.00012000000000000002,
+				"coverage_rel": -0.00012,
 				"floor": 0.00478,
 				"part_shift": {
 					"bark": -8e-05,
@@ -380,13 +380,13 @@
 				"REDUCE from rung 0 at {} seed 314: element 0's part 'sapwood' is 10 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 1 more groups)",
 				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 1822.0,
+			"peak_mb": 296.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 5.0
 			},
-			"search_s": 103.5,
-			"searched": "recheck",
+			"search_s": 9.3,
+			"searched": "replay",
 			"surfaces": 5,
 			"surfaces_ceiling": 5,
 			"verdict": {
@@ -402,18 +402,18 @@
 		}
 	},
 	"source": {
-		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
+		"deriver": "8203a33771738234184e254dcd4caa2de2fa5139c2f8a25fa6dbbeaa1590ef60",
 		"generator": "b817eea8b3f7925b69d364abd9943e9bc8d655084e9595954ade77bb635e5a9c",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "b2c1bb532c298e15fe9a4fc2e24205a4f43280e0b7ed5e2dceea1ca32f25f7ea",
+				"hash": "7a07e262a90fb27dea366f3d19a18bee699d3d51527cb2378dfcd9d19946afb3",
 				"id": "sculpt-kit",
 				"kind": "kit"
 			},
 			{
 				"commit": "local",
-				"hash": "7946b553650fdbdcb332248de65528ceb31ed6db858a9c1feae07b9c5c2d41e8",
+				"hash": "f2796b70ed5a927c33b25a9d07e01d8484a88c760ac8b99aa71892e1af17ec27",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

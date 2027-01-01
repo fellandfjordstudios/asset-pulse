@@ -49,7 +49,7 @@
 				"trace": "animal__common-eider#2.trace.jsonl"
 			},
 			"3": {
-				"candidates": 4,
+				"candidates": 0,
 				"trace": "animal__common-eider#3.trace.jsonl"
 			}
 		}
@@ -60,7 +60,7 @@
 	},
 	"replay": {
 		"1": "1c5e80611abee769f8fa1c3b0cc8210e86caf85b70be3062fd2068106916a5f8",
-		"2": "334b852c660827f0633447744ab1baf3036ab5fe629b8f2e0bdd28de122db4b2",
+		"2": "4e16f3c0f08d135f180233ed387b4ffb30862f1caa97bdba79315ba898d86524",
 		"3": "f14efe67ddff2000fe33bd3869961d4684bc5872f061a129e2df7c444425e850"
 	},
 	"rungs": {
@@ -86,14 +86,14 @@
 				"over": 729.0,
 				"pixel_m": 0.001316
 			},
-			"error": 0.00216113437719046,
+			"error": 0.0021611343771904623,
 			"fraction": 1.0,
 			"from_rung": 0,
 			"judged": "8312cd18d582b84e950329dde9ea039d6bde6c75d80b37d78db59cbd81cdb3fc",
 			"keep": {},
 			"measured": {
 				"cost": 12190,
-				"coverage_rel": -0.040440000000000004,
+				"coverage_rel": -0.04044,
 				"floor": 0.00398,
 				"part_shift": {},
 				"picture": 0.01829
@@ -111,11 +111,11 @@
 				"IMPOSTOR: not offered -- rung 1 requires KIT (`required_routes`)",
 				"KIT: none holds at 0.0022 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 729 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.66), one pixel 0.00132 m; part 'white' changes its share of the picture by +0.2638 against 0.0244 allowed (its colour's share of the subject); part 'black' changes its share of the picture by +0.0303 against 0.0244 allowed (its colour's share of the subject); part 'quill_black' changes its share of the picture by -0.0283 against 0.0244 allowed (its colour's share of the subject); part 'contour_white' changes its share of the picture by -0.2661 against 0.0244 allowed (its colour's share of the subject)"
 			],
-			"peak_mb": 444.0,
+			"peak_mb": 441.0,
 			"required": "kit",
 			"route": "kit",
-			"search_s": 37.0,
-			"searched": "recheck",
+			"search_s": 21.3,
+			"searched": "replay",
 			"surfaces": 9,
 			"surfaces_ceiling": 12,
 			"tolerance": 0.0021611343771904623,
@@ -259,6 +259,7 @@
 				],
 				"holds": true
 			},
+			"materials": "merged",
 			"measured": {
 				"cost": 3748,
 				"coverage_rel": -0.05577000000000001,
@@ -283,7 +284,7 @@
 			"peak_mb": 444.0,
 			"required": "kit",
 			"route": "kit",
-			"search_s": 34.4,
+			"search_s": 52.2,
 			"searched": "recheck",
 			"surfaces": 2,
 			"surfaces_ceiling": 1,
@@ -300,7 +301,7 @@
 			}
 		},
 		"3": {
-			"atlas_bytes": 4194304,
+			"atlas_bytes": 4194304.0,
 			"atlas_profiles": {
 				"native-desktop": {
 					"budget_mb": 2048.0,
@@ -330,13 +331,13 @@
 					"picture": -1.0,
 					"px_over": null,
 					"route": "impostor",
-					"value": 16
+					"value": 16.0
 				}
 			],
 			"checked_at": 4,
-			"draw_calls": 1,
+			"draw_calls": 1.0,
 			"drawn": {
-				"excess": 0.38530000000000003,
+				"excess": 0.3853,
 				"judge": "drawn",
 				"why": "an impostor is judged at the drawn size, its frames blended"
 			},
@@ -357,12 +358,12 @@
 			],
 			"peak_mb": 444.0,
 			"route": "impostor",
-			"search_s": 32.300000000000004,
-			"searched": "recheck",
+			"search_s": 18.6,
+			"searched": "replay",
 			"source_pixel_scale": 32.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
-			"tiles": 16,
+			"tiles": 16.0,
 			"verdict": {
 				"code": "80821ab87119e5ef",
 				"configurations": 4,
@@ -376,18 +377,18 @@
 		}
 	},
 	"source": {
-		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
+		"deriver": "8203a33771738234184e254dcd4caa2de2fa5139c2f8a25fa6dbbeaa1590ef60",
 		"generator": "8fd775eeeac2a9478d019ae05ccba13edcc5d757b3f7cdc11ecb21cbccdc7595",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "b2c1bb532c298e15fe9a4fc2e24205a4f43280e0b7ed5e2dceea1ca32f25f7ea",
+				"hash": "7a07e262a90fb27dea366f3d19a18bee699d3d51527cb2378dfcd9d19946afb3",
 				"id": "sculpt-kit",
 				"kind": "kit"
 			},
 			{
 				"commit": "local",
-				"hash": "7946b553650fdbdcb332248de65528ceb31ed6db858a9c1feae07b9c5c2d41e8",
+				"hash": "f2796b70ed5a927c33b25a9d07e01d8484a88c760ac8b99aa71892e1af17ec27",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

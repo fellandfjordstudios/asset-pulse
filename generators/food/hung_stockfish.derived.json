@@ -58,7 +58,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 1,
+				"candidates": 0,
 				"trace": "food__hung-stockfish#1.trace.jsonl"
 			},
 			"2": {
@@ -77,8 +77,8 @@
 	},
 	"replay": {
 		"1": "469a96c7cfc2c01f6c2df7643cb095c53d5d758d394e97805272acb222020aed",
-		"2": "3f4581af710664c10c87a5d77644e7cd542547c51a12f513e0733b053bb9fd02",
-		"3": "0321bbfcf148e91fe0594f8b1c211f15ada28b1b93d23501fb40c6e289daa733"
+		"2": "3d9922117ffac4da7b598687f6bae718f1132a44b83637d5650bb8b1a2efd17c",
+		"3": "3da4cd10411d1db135a40c1a5a9cbb002b3b10bb22bea36886113bea038fccf0"
 	},
 	"rungs": {
 		"1": {
@@ -101,7 +101,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.0039900000000000005,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "reduce",
 					"value": 0.05764800999999997
 				}
@@ -120,7 +120,7 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"pixel_m": 0.001294
 			},
 			"error": 0.001859093631809195,
@@ -146,15 +146,15 @@
 			},
 			"measured": {
 				"cost": 12253,
-				"coverage_rel": -0.0020800000000000003,
-				"floor": 0.0039900000000000005,
+				"coverage_rel": -0.00208,
+				"floor": 0.00399,
 				"part_shift": {
 					"back": 0.00027,
 					"belly": 0.00051,
 					"fin": 3.0000000000000004e-05,
 					"flesh": -0.00029
 				},
-				"picture": 0.0039900000000000005
+				"picture": 0.00399
 			},
 			"measured_of": 1,
 			"not_taken": [
@@ -162,13 +162,13 @@
 				"REDUCE from rung 0 at {} seed 314: part 'belly' is 55 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 2 more groups)",
 				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 694.0,
+			"peak_mb": 530.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 4.0
 			},
-			"search_s": 416.90000000000003,
-			"searched": "recheck",
+			"search_s": 252.70000000000002,
+			"searched": "replay",
 			"surfaces": 4,
 			"surfaces_ceiling": 4,
 			"verdict": {
@@ -404,6 +404,7 @@
 				],
 				"holds": true
 			},
+			"materials": "merged",
 			"measured": {
 				"cost": 7132,
 				"coverage_rel": -0.00821,
@@ -416,9 +417,9 @@
 				"CARRIED from rung 1, REDUCE (every piece) to 0.058, carried from rung 1: none holds at 0.0074 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 6 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.75), one pixel 0.00518 m",
 				"KIT (its own build at 2 of the band's pixels) held at 7132, the same cost as the route taken, found first"
 			],
-			"peak_mb": 674.0,
+			"peak_mb": 495.0,
 			"route": "kit",
-			"search_s": 85.0,
+			"search_s": 137.4,
 			"searched": "recheck",
 			"surfaces": 2,
 			"surfaces_ceiling": 1,
@@ -633,6 +634,7 @@
 				],
 				"holds": true
 			},
+			"materials": "merged",
 			"measured": {
 				"cost": 5680,
 				"coverage_rel": -0.00843,
@@ -645,9 +647,9 @@
 				"REDUCE (every piece) to 0.058, carried from rung 1 held at 11865: rung 3 requires KIT (`required_routes`)",
 				"KIT (its own build at 4 of the band's pixels) held at 5680, the same cost as the route taken, found first"
 			],
-			"peak_mb": 655.0,
+			"peak_mb": 495.0,
 			"route": "kit",
-			"search_s": 81.5,
+			"search_s": 108.80000000000001,
 			"searched": "recheck",
 			"surfaces": 2,
 			"surfaces_ceiling": 1,
@@ -664,12 +666,12 @@
 		}
 	},
 	"source": {
-		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
+		"deriver": "8203a33771738234184e254dcd4caa2de2fa5139c2f8a25fa6dbbeaa1590ef60",
 		"generator": "3e8d04a5c36aebed59b5fc15b88a64312e15fedd43caa32a7ebdaec703844979",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "7946b553650fdbdcb332248de65528ceb31ed6db858a9c1feae07b9c5c2d41e8",
+				"hash": "f2796b70ed5a927c33b25a9d07e01d8484a88c760ac8b99aa71892e1af17ec27",
 				"id": "shape-kit",
 				"kind": "kit"
 			}

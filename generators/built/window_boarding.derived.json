@@ -156,11 +156,11 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 16,
+				"candidates": 0,
 				"trace": "built__window-boarding#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 15,
+				"candidates": 0,
 				"trace": "built__window-boarding#2.trace.jsonl"
 			}
 		}
@@ -181,11 +181,11 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 550,
+					"cost": 550.0,
 					"holds": false,
 					"judge": "drawn",
 					"picture": -1.0,
-					"px_over": 2,
+					"px_over": 2.0,
 					"route": "kit",
 					"value": 0.48999999999999994
 				},
@@ -194,7 +194,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00502,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "reduce",
 					"value": 0.48999999999999994
 				}
@@ -207,7 +207,7 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"pixel_m": 0.002484
 			},
 			"error": 0.0018518518518518517,
@@ -218,7 +218,7 @@
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE (every piece) to 0.490",
-				"looked": 0,
+				"looked": 0.0,
 				"order": [
 					"kit",
 					"child",
@@ -233,11 +233,11 @@
 			},
 			"measured": {
 				"cost": 586,
-				"coverage_rel": 0.00015000000000000001,
+				"coverage_rel": 0.00015,
 				"floor": 0.00502,
 				"part_shift": {
 					"board": 0.0004,
-					"nail": -0.00041000000000000005,
+					"nail": -0.00041,
 					"rust": 0.0
 				},
 				"picture": 0.00502
@@ -249,13 +249,13 @@
 				"REDUCE from rung 0 at {} seed 314: element 0's part 'board' is 11 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 2 more groups)",
 				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 986.0,
+			"peak_mb": 287.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 3
+				"reduce": 3.0
 			},
-			"search_s": 91.30000000000001,
-			"searched": "search",
+			"search_s": 1.7000000000000002,
+			"searched": "replay",
 			"surfaces": 3,
 			"surfaces_ceiling": 3,
 			"verdict": {
@@ -263,7 +263,7 @@
 				"configurations": 21,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.5
@@ -277,16 +277,16 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.01195,
-					"px_over": 0,
+					"px_over": 0.0,
 					"route": "kit",
 					"value": {}
 				},
 				{
-					"cost": 446,
+					"cost": 446.0,
 					"holds": true,
 					"judge": "drawn",
-					"picture": 0.007970000000000001,
-					"px_over": 0,
+					"picture": 0.00797,
+					"px_over": 0.0,
 					"route": "reduce",
 					"value": 0.761092
 				}
@@ -296,7 +296,7 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"pixel_m": 0.009937999999999999
 			},
 			"error": 0.007407407407407407,
@@ -307,7 +307,7 @@
 			"look_past": {
 				"beaten": false,
 				"first": "KIT (its own build at 2 of the band's pixels)",
-				"looked": 1,
+				"looked": 1.0,
 				"order": [
 					"kit",
 					"child",
@@ -322,12 +322,12 @@
 			},
 			"measured": {
 				"cost": 100,
-				"coverage_rel": 0.0011500000000000002,
+				"coverage_rel": 0.00115,
 				"floor": 0.00502,
 				"part_shift": {
-					"board": 0.012110000000000001,
+					"board": 0.01211,
 					"nail": -0.00168,
-					"rust": -0.010870000000000001
+					"rust": -0.01087
 				},
 				"picture": 0.01195
 			},
@@ -341,11 +341,11 @@
 				"KIT (its own build at the rung's pixel) held at 574, dearer than the 100 taken",
 				"REDUCE (every piece) each group to its own cap, 0.125x the band's at the finest (0.761 kept) held at 446, dearer than the 100 taken"
 			],
-			"peak_mb": 994.0,
+			"peak_mb": 286.0,
 			"pixel_scale": 2.0,
 			"route": "kit",
-			"search_s": 72.3,
-			"searched": "search",
+			"search_s": 0.4,
+			"searched": "replay",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -353,7 +353,7 @@
 				"configurations": 21,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.5
@@ -361,7 +361,7 @@
 		}
 	},
 	"source": {
-		"deriver": "c34e5f7f25518195440d488d7f373a029cf42375b5fc6bb8b2ca85fe8ede06e6",
+		"deriver": "8203a33771738234184e254dcd4caa2de2fa5139c2f8a25fa6dbbeaa1590ef60",
 		"generator": "e861d6826e77e883b6bd9093fd0723ccf0b09c284a31390b0659b3543edca238",
 		"outside": [
 			{
