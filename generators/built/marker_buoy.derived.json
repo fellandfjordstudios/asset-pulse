@@ -51,7 +51,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 1,
+				"candidates": 33,
 				"trace": "built__marker-buoy#1.trace.jsonl"
 			},
 			"3": {
@@ -67,8 +67,8 @@
 		"seed": 314
 	},
 	"replay": {
-		"1": "559e3f148a7fbf8ac3b8a3af9cdfcc5016ccccaf5630be46322eb19110261a44",
-		"3": "3fe6ff03c64d5ed869156e6b2179ccd94a7b090b859e9c5d7e043f05c9b301f7"
+		"1": "cbab8396f5089adb229db493f818c59e681fdef0bec54db2be5c83cf49c7a1c8",
+		"3": "2f23c364c964e8be7ce37021b1788bf2ff2c3bab06e134d9c221803ac9bcea46"
 	},
 	"rungs": {
 		"1": {
@@ -78,25 +78,25 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 21358.0,
+					"cost": 18102,
 					"holds": false,
 					"judge": "drawn",
-					"picture": 0.00708,
-					"px_over": 108.0,
+					"picture": 0.0069700000000000005,
+					"px_over": 76,
 					"route": "kit",
 					"value": 1.0
 				},
 				{
-					"cost": 21458,
+					"cost": 18580,
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00398,
 					"px_over": 0,
 					"route": "reduce",
-					"value": 0.67199
+					"value": 0.6349969999999999
 				}
 			],
-			"cap": 0.00023148148148148,
+			"cap": 0.00023148148148148146,
 			"chain": "group",
 			"chains": {
 				"error": "kept",
@@ -108,22 +108,23 @@
 				"holds": true,
 				"judge": "drawn",
 				"over": 0,
-				"pixel_m": 0.003263
+				"pixel_m": 0.0032259999999999997
 			},
 			"error": 0.0018518518518518517,
 			"every_piece": true,
-			"fraction": 0.67199,
+			"fraction": 0.6349969999999999,
 			"from_rung": 0,
 			"group_caps": {
-				"4:6": 0.0037037037037037,
-				"6:6": 0.00046296296296296,
-				"7:8": 0.00046296296296296
+				"4:6": 0.0037037037037037034,
+				"6:6": 0.0004629629629629629,
+				"7:8": 0.0004629629629629629,
+				"9:9": 0.0018518518518518517
 			},
-			"judged": "faa3a9835d9bdc9304274aecd6aa8e0c768bdadaa65e5f84c8c573f8ddaf34d9",
+			"judged": "7badfc40df8fecb3f210d1db77a5a36538864ee2adda5f9c671f0e0bde4af9eb",
 			"look_past": {
 				"beaten": false,
-				"first": "REDUCE (every piece) each group to its own cap, 0.125x the band's at the finest (0.672 kept)",
-				"looked": 0.0,
+				"first": "REDUCE (every piece) each group to its own cap, 0.125x the band's at the finest (0.635 kept)",
+				"looked": 0,
 				"order": [
 					"kit",
 					"child",
@@ -137,45 +138,46 @@
 				]
 			},
 			"measured": {
-				"cost": 21458,
-				"coverage_rel": -0.0005,
+				"cost": 18580,
+				"coverage_rel": -0.0008,
 				"floor": 0.00398,
 				"part_shift": {
-					"bands": 5e-05,
-					"cork": 5e-05,
+					"bands": 9e-05,
+					"cork": 8e-05,
 					"cork_inner": 0.0,
-					"cork_tarred": 4e-05,
-					"flag": -0.00055,
-					"iron": 2e-05,
-					"lower_pole": 3.0000000000000004e-05,
-					"pole": 3.0000000000000004e-05,
-					"rope": 0.00032
+					"cork_tarred": 7.000000000000001e-05,
+					"flag": -0.0006100000000000001,
+					"iron": 4e-05,
+					"lower_pole": 5e-05,
+					"pole": 4e-05,
+					"rope": 0.0004,
+					"tarred_cord": -0.00031
 				},
 				"picture": 0.00398
 			},
 			"measured_of": 1,
 			"not_taken": [
-				"IMPOSTOR: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)",
-				"KIT: none holds at 0.0019 -- the finest tried (1.000) fails at {\"extent_m\":1.8} seed 314: the picture changes at the drawn size: 108 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.75), one pixel 0.00326 m",
-				"KIT keep below 1: none holds from 1/2 to 0.0312; the nearest, keep 0.4900, cover 1.43: 2405 pixel(s) differ at the drawn size at {\"extent_m\":1.8} seed 314 (worst 0.56)",
-				"REDUCE from rung 0 at {\"extent_m\":1.8} seed 314: element 3's part 'iron' is 121 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 1 more groups)",
+				"IMPOSTOR: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)",
+				"KIT: none holds at 0.0019 -- the finest tried (1.000) fails at {\"extent_m\":1.8} seed 314: the picture changes at the drawn size: 76 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.62), one pixel 0.00323 m",
+				"KIT keep below 1: none holds from 1/2 to 0.0312; the nearest, keep 0.3430, cover 1.71: 5698 pixel(s) differ at the drawn size at {\"extent_m\":1.8} seed 314 (worst 0.56)",
+				"REDUCE from rung 0 at {\"extent_m\":1.8} seed 314: element 3's part 'iron' is 64 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 2 more groups)",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 445.0,
+			"peak_mb": 451.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 88.0
+				"reduce": 89
 			},
-			"search_s": 53.800000000000004,
-			"searched": "recheck",
-			"surfaces": 9,
-			"surfaces_ceiling": 9,
+			"search_s": 190.20000000000002,
+			"searched": "search",
+			"surfaces": 10,
+			"surfaces_ceiling": 10,
 			"verdict": {
 				"code": "80821ab87119e5ef",
 				"configurations": 5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.4375
@@ -207,25 +209,25 @@
 			"candidates": [
 				{
 					"cost": 2,
-					"holds": true,
+					"holds": false,
 					"judge": "impostor",
 					"picture": -1.0,
-					"px_over": null,
+					"px_over": 1,
 					"route": "impostor",
-					"value": 12
+					"value": 16
 				}
 			],
 			"checked_at": 5,
 			"draw_calls": 1,
 			"drawn": {
-				"excess": 0.47900000000000004,
+				"excess": 0.5,
 				"judge": "drawn",
 				"why": "an impostor is judged at the drawn size, its frames blended"
 			},
 			"error": 0.029629629629629627,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "ed2816b64dbfde32498dc8fbee00c2490ab81f321bcc379a443838ca1356ad79",
+			"judged": "ee3a449e5c85d0be175f4e27a7142e5eacbf5bd8b45c00d0c6577805b20022ab",
 			"measured": {
 				"cost": 2,
 				"coverage_rel": 0.0,
@@ -237,10 +239,10 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 3, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 445.0,
+			"peak_mb": 447.0,
 			"route": "impostor",
-			"search_s": 21.900000000000002,
-			"searched": "recheck",
+			"search_s": 9.8,
+			"searched": "search",
 			"source_pixel_scale": 8.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
@@ -253,13 +255,13 @@
 				"over": null,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
-				"worst": 0.479
+				"worst": 0.5
 			}
 		}
 	},
 	"source": {
 		"deriver": "18a336b0f84e5b286f4d3252c5d60c7e87cb9712326e75094d18f6eb3f6948c1",
-		"generator": "df45929ded6d51d451d95596c6c81e82c6082f1eb654ef14db9db34b25abced1",
+		"generator": "a1c2659f57949200a712a3e9fc86446dd0b3c5a62fe0ea2b69e76e848c5cc06e",
 		"outside": [
 			{
 				"commit": "local",

@@ -45,7 +45,7 @@
 	],
 	"effort": "full",
 	"id": "built/lighthouse",
-	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
+	"judge": "2cf9ed4eed4fae7de40ef0cb3169887947b8f30e1d68561dcb41f9753e691cc0",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -65,11 +65,11 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 12,
 				"trace": "built__lighthouse#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 0,
+				"candidates": 17,
 				"trace": "built__lighthouse#2.trace.jsonl"
 			}
 		}
@@ -108,14 +108,14 @@
 			"error": 0.0018518518518518521,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "eaf66ee1020ca4a132cfd4bd78165bbccf64e4d80d231b4ce8c22de30f726a8f",
+			"judged": "412e48575af4da7d0b70d424b764fc72931c545db97d1d1deaace0cb72614927",
 			"keep": {
 				"rivet": 0.24009999999999992
 			},
 			"look_past": {
 				"beaten": false,
 				"first": "KIT (its own build at the rung's pixel, keeping rivet 0.240)",
-				"looked": 1.0,
+				"looked": 1,
 				"order": [
 					"kit",
 					"child",
@@ -130,22 +130,22 @@
 			},
 			"measured": {
 				"cost": 10230,
-				"coverage_rel": 0.00146,
+				"coverage_rel": 0.0014600000000000001,
 				"floor": 0.00417,
 				"part_shift": {},
 				"picture": 0.00417
 			},
 			"measured_of": 1,
 			"not_taken": [
-				"IMPOSTOR: the subject has a part seen through (plans/073 step 3); an opaque atlas would hide what shows through it",
+				"IMPOSTOR: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)",
 				"CHILD: span 'built/lighthouse-lantern r0 6d5e6eb2' is 1235 triangles and its child rebuilt is 2358: not a placed copy",
-				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)",
+				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)",
 				"REDUCE, MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel, keeping rivet 0.240)) is 1 route(s), and the one looked at did not improve on it"
 			],
-			"peak_mb": 339.0,
+			"peak_mb": 791.0,
 			"route": "kit",
-			"search_s": 7.1000000000000005,
-			"searched": "replay",
+			"search_s": 126.60000000000001,
+			"searched": "search",
 			"surfaces": 10,
 			"surfaces_ceiling": 10,
 			"verdict": {
@@ -185,7 +185,7 @@
 			"error": 0.0074074074074074086,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "0b7ba4724c1c8f578310fc9d962f6ef8430e0617d35a6c6ccad651db8d7d67c8",
+			"judged": "5b1796e8e75d2de84dab236dfd96a6d4d75bfd06d9a7df1320a3afda6503215e",
 			"keep": {
 				"boss": 0.16806999999999994,
 				"rivet": 0.03125
@@ -193,7 +193,7 @@
 			"look_past": {
 				"beaten": false,
 				"first": "KIT (its own build at 2 of the band's pixels, keeping boss 0.168, rivet 0.031)",
-				"looked": 1.0,
+				"looked": 1,
 				"order": [
 					"kit",
 					"child",
@@ -207,7 +207,7 @@
 				]
 			},
 			"material_transfer": {
-				"checked_at": 8.0,
+				"checked_at": 8,
 				"checks": [
 					{
 						"holds": true,
@@ -224,12 +224,12 @@
 						"spatial_rms": 0.0,
 						"variance_after": [
 							0.08203364908695221,
-							0.09743377566337584,
+							0.09743377566337585,
 							0.09872408211231232
 						],
 						"variance_before": [
 							0.08203364908695221,
-							0.09743377566337584,
+							0.09743377566337585,
 							0.09872408211231232
 						]
 					},
@@ -249,12 +249,12 @@
 						"variance_after": [
 							0.08297526836395264,
 							0.09798215329647064,
-							0.0992518663406372
+							0.09925186634063721
 						],
 						"variance_before": [
 							0.08297526836395264,
 							0.09798215329647064,
-							0.0992518663406372
+							0.09925186634063721
 						]
 					},
 					{
@@ -284,14 +284,14 @@
 					{
 						"holds": true,
 						"mean_after": [
-							0.4248631298542022,
+							0.42486312985420227,
 							0.38431936502456665,
-							0.377709448337555
+							0.37770944833755493
 						],
 						"mean_before": [
-							0.4248631298542022,
+							0.42486312985420227,
 							0.38431936502456665,
-							0.377709448337555
+							0.37770944833755493
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
@@ -320,12 +320,12 @@
 						"spatial_rms": 0.0,
 						"variance_after": [
 							0.08196201920509338,
-							0.09746357798576356,
+							0.09746357798576355,
 							0.09870994091033936
 						],
 						"variance_before": [
 							0.08196201920509338,
-							0.09746357798576356,
+							0.09746357798576355,
 							0.09870994091033936
 						]
 					},
@@ -334,22 +334,22 @@
 						"mean_after": [
 							0.42266085743904114,
 							0.3816501200199127,
-							0.3749535977840424
+							0.37495359778404236
 						],
 						"mean_before": [
 							0.42266085743904114,
 							0.3816501200199127,
-							0.3749535977840424
+							0.37495359778404236
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
 							0.08140824735164642,
-							0.09669803082942964,
+							0.09669803082942963,
 							0.09796665608882904
 						],
 						"variance_before": [
 							0.08140824735164642,
-							0.09669803082942964,
+							0.09669803082942963,
 							0.09796665608882904
 						]
 					},
@@ -381,24 +381,24 @@
 						"holds": true,
 						"mean_after": [
 							0.42557433247566223,
-							0.3850176334381103,
+							0.38501763343811035,
 							0.37842488288879395
 						],
 						"mean_before": [
 							0.42557433247566223,
-							0.3850176334381103,
+							0.38501763343811035,
 							0.37842488288879395
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
 							0.08206307888031006,
 							0.09745682775974274,
-							0.09874527156352995
+							0.09874527156352997
 						],
 						"variance_before": [
 							0.08206307888031006,
 							0.09745682775974274,
-							0.09874527156352995
+							0.09874527156352997
 						]
 					}
 				],
@@ -407,24 +407,24 @@
 			"materials": "merged",
 			"measured": {
 				"cost": 2052,
-				"coverage_rel": 0.00401,
+				"coverage_rel": 0.0040100000000000005,
 				"floor": 0.00417,
 				"part_shift": {},
-				"picture": 0.00798
+				"picture": 0.007980000000000001
 			},
 			"measured_of": 2,
 			"not_taken": [
 				"IMPOSTOR: the subject has a part seen through (plans/073 step 3); an opaque atlas would hide what shows through it",
 				"CHILD: span 'built/lighthouse-lantern r0 6d5e6eb2' is 1235 triangles and its child rebuilt is 2358: not a placed copy",
-				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 2 across 4 record(s), never held (tools/derive-prior.py --form solid --band 2)",
+				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 2 across 3 record(s), never held (tools/derive-prior.py --form solid --band 2)",
 				"REDUCE, MERGED: not searched -- the look past the first that held (KIT (its own build at 2 of the band's pixels, keeping boss 0.168, rivet 0.031)) is 1 route(s), and the one looked at did not improve on it",
 				"KIT (its own build at the rung's pixel, keeping boss 0.168, rivet 0.031) held at 2122, dearer than the 2052 taken"
 			],
-			"peak_mb": 339.0,
+			"peak_mb": 603.0,
 			"pixel_scale": 2.0,
 			"route": "kit",
-			"search_s": 9.5,
-			"searched": "replay",
+			"search_s": 195.20000000000002,
+			"searched": "search",
 			"surfaces": 3,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -441,8 +441,8 @@
 	},
 	"source": {
 		"children": "24c3f6175c6259e586b4085f7b2f3127b96b50556fa9137b5730d5532f4b072a",
-		"deriver": "8203a33771738234184e254dcd4caa2de2fa5139c2f8a25fa6dbbeaa1590ef60",
-		"generator": "5ebab7b9cd45fcd7871750cd3e9bd77913e6416e9a3475f1ebe15dcbdcc519fa",
+		"deriver": "18a336b0f84e5b286f4d3252c5d60c7e87cb9712326e75094d18f6eb3f6948c1",
+		"generator": "f54ce5ecd3d7949d409fa4e5c20e7a33cd83fd2723420b8317f774deb5cd0c97",
 		"outside": [
 			{
 				"commit": "local",

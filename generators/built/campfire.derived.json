@@ -218,11 +218,11 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 1,
+				"candidates": 32,
 				"trace": "built__campfire#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 0,
+				"candidates": 42,
 				"trace": "built__campfire#2.trace.jsonl"
 			},
 			"3": {
@@ -252,11 +252,11 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 25735.0,
+					"cost": 25735,
 					"holds": false,
 					"judge": "drawn",
 					"picture": 0.00413,
-					"px_over": 4.0,
+					"px_over": 4,
 					"route": "kit",
 					"value": 1.0
 				},
@@ -267,10 +267,10 @@
 					"picture": 0.00417,
 					"px_over": 0,
 					"route": "reduce",
-					"value": 0.441844
+					"value": 0.44184399999999996
 				}
 			],
-			"cap": 0.00023148148148148,
+			"cap": 0.0002314814814814815,
 			"chain": "group",
 			"chains": {
 				"error": "kept",
@@ -286,18 +286,18 @@
 			},
 			"error": 0.001851851851851852,
 			"every_piece": true,
-			"fraction": 0.441844,
+			"fraction": 0.44184399999999996,
 			"from_rung": 0,
 			"group_caps": {
-				"0:0": 0.00046296296296296,
-				"0:2": 0.00046296296296296,
-				"0:3": 0.00092592592592592
+				"0:0": 0.000462962962962963,
+				"0:2": 0.000462962962962963,
+				"0:3": 0.000925925925925926
 			},
 			"judged": "e35ba1570d1570a6a25d231da45d901bc2fd40cb59a554161d4ee3164abbbc05",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE (every piece) each group to its own cap, 0.125x the band's at the finest (0.442 kept)",
-				"looked": 0.0,
+				"looked": 0,
 				"order": [
 					"kit",
 					"child",
@@ -329,15 +329,15 @@
 				"KIT: none holds at 0.0019 -- the finest tried (1.000) fails at {\"alight\":1,\"burnt_fraction\":0.28,\"split_fraction\":0.6} seed 314: the picture changes at the drawn size: 4 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.72), one pixel 0.00231 m",
 				"KIT keep below 1: none holds from 1/2 to 0.0312; the nearest, keep 0.3430, cover 1.07: 40575 pixel(s) differ at the drawn size at {\"alight\":1,\"burnt_fraction\":0.28,\"split_fraction\":0.6} seed 314 (worst 0.56)",
 				"REDUCE from rung 0 at {\"alight\":1,\"burnt_fraction\":0.28,\"split_fraction\":0.6} seed 314: element 0's part 'bark' is 85 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 7 more groups)",
-				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
+				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 1141.0,
+			"peak_mb": 1222.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 10.0
+				"reduce": 10
 			},
-			"search_s": 453.6,
-			"searched": "recheck",
+			"search_s": 730.1,
+			"searched": "search",
 			"surfaces": 6,
 			"surfaces_ceiling": 6,
 			"verdict": {
@@ -345,7 +345,7 @@
 				"configurations": 21,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.5
@@ -359,16 +359,16 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.009000000000000001,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "kit",
 					"value": {}
 				},
 				{
-					"cost": 35854.0,
+					"cost": 35854,
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.01349,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.6972769999999999
 				}
@@ -378,7 +378,7 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.00924
 			},
 			"error": 0.007407407407407408,
@@ -389,7 +389,7 @@
 			"look_past": {
 				"beaten": false,
 				"first": "KIT (its own build at the rung's pixel)",
-				"looked": 1.0,
+				"looked": 1,
 				"order": [
 					"kit",
 					"child",
@@ -917,7 +917,14 @@
 				"cost": 11571,
 				"coverage_rel": -0.021820000000000003,
 				"floor": 0.00417,
-				"part_shift": {},
+				"part_shift": {
+					"ash": 0.00268,
+					"bark": -0.00316,
+					"char": 0.0027800000000000004,
+					"ember": 0.00045000000000000004,
+					"tinder": -0.00101,
+					"wood": -0.00655
+				},
 				"picture": 0.009000000000000001
 			},
 			"measured_of": 3,
@@ -931,10 +938,10 @@
 				"REDUCE (every piece) to its error cap 0.125x the band's (0.697 kept) held at 35854, dearer than the 11571 taken",
 				"REDUCE (every piece) each group to its own cap, 0.0313x the band's at the finest (0.442 kept), carried from rung 1 held at 51420, dearer than the 11571 taken"
 			],
-			"peak_mb": 1190.0,
+			"peak_mb": 1289.0,
 			"route": "kit",
-			"search_s": 155.20000000000002,
-			"searched": "recheck",
+			"search_s": 442.5,
+			"searched": "search",
 			"surfaces": 5,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -942,7 +949,7 @@
 				"configurations": 21,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.5
@@ -974,12 +981,12 @@
 			"candidates": [
 				{
 					"cost": 2,
-					"holds": true,
+					"holds": false,
 					"judge": "impostor",
 					"picture": -1.0,
-					"px_over": null,
+					"px_over": 1,
 					"route": "impostor",
-					"value": 32
+					"value": 12
 				}
 			],
 			"checked_at": 21,
@@ -1004,10 +1011,10 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 3, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 1301.0,
+			"peak_mb": 1336.0,
 			"route": "impostor",
-			"search_s": 345.1,
-			"searched": "recheck",
+			"search_s": 178.60000000000002,
+			"searched": "search",
 			"source_pixel_scale": 8.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
@@ -1026,7 +1033,7 @@
 	},
 	"source": {
 		"deriver": "18a336b0f84e5b286f4d3252c5d60c7e87cb9712326e75094d18f6eb3f6948c1",
-		"generator": "a6ef1ddf3ca1ba109c64e470728ef0ce46fe772a15383bdaeb14a0a4ae1f5eb7",
+		"generator": "91c00ec4adc96b585e72d55116aa4d36cb9f4e778f18a7f9c52803c638cd2670",
 		"outside": [
 			{
 				"commit": "local",

@@ -142,11 +142,11 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 1,
+				"candidates": 7,
 				"trace": "plant__yellow-rattle#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 1,
+				"candidates": 8,
 				"trace": "plant__yellow-rattle#2.trace.jsonl"
 			}
 		}
@@ -173,18 +173,18 @@
 					"value": 1.0
 				},
 				{
-					"cost": 2092.0,
+					"cost": 2092,
 					"holds": true,
 					"judge": "drawn",
-					"picture": 0.00399,
-					"px_over": 0.0,
+					"picture": 0.0039900000000000005,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.897084
 				}
 			],
 			"checked_at": 19,
 			"children": {
-				"plant/yellow-rattle-calyx": 1.0
+				"plant/yellow-rattle-calyx": 1
 			},
 			"drawn": {
 				"excess": 0.5,
@@ -200,7 +200,7 @@
 			"look_past": {
 				"beaten": false,
 				"first": "CHILD (its welded children at their own rungs {\"plant/yellow-rattle-calyx\":1})",
-				"looked": 1.0,
+				"looked": 1,
 				"order": [
 					"kit",
 					"child",
@@ -230,10 +230,10 @@
 				"MERGED: not searched -- the look past the first that held (CHILD (its welded children at their own rungs {\"plant/yellow-rattle-calyx\":1})) is 1 route(s), and the one looked at did not improve on it",
 				"REDUCE to its error cap 0.125x the band's (0.897 kept) held at 2092, dearer than the 1852 taken"
 			],
-			"peak_mb": 528.0,
+			"peak_mb": 521.0,
 			"route": "child",
-			"search_s": 41.2,
-			"searched": "recheck",
+			"search_s": 72.0,
+			"searched": "search",
 			"surfaces": 3,
 			"surfaces_ceiling": 3,
 			"verdict": {
@@ -241,7 +241,7 @@
 				"configurations": 19,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.5
@@ -254,11 +254,11 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 1852.0,
+					"cost": 1852,
 					"holds": true,
 					"judge": "drawn",
-					"picture": 0.00399,
-					"px_over": 0.0,
+					"picture": 0.0039900000000000005,
+					"px_over": 0,
 					"route": "child",
 					"value": 1.0
 				},
@@ -290,7 +290,7 @@
 			"look_past": {
 				"beaten": true,
 				"first": "CHILD (its welded children at their own rungs {\"plant/yellow-rattle-calyx\":1})",
-				"looked": 1.0,
+				"looked": 1,
 				"order": [
 					"kit",
 					"child",
@@ -298,6 +298,9 @@
 					"impostor",
 					"merged",
 					"thin"
+				],
+				"skipped_by_prior": [
+					"THIN"
 				]
 			},
 			"material_transfer": {
@@ -776,17 +779,18 @@
 			},
 			"measured_of": 3,
 			"not_taken": [
-				"MERGED, THIN: not searched -- the look past the first that held (CHILD (its welded children at their own rungs {\"plant/yellow-rattle-calyx\":1})) is 1 route(s)",
+				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 2 across 3 record(s), never held (tools/derive-prior.py --form solid --band 2)",
+				"MERGED: not searched -- the look past the first that held (CHILD (its welded children at their own rungs {\"plant/yellow-rattle-calyx\":1})) is 1 route(s)",
 				"CHILD (its welded children at their own rungs {\"plant/yellow-rattle-calyx\":1}) held at 1852, dearer than the 1372 taken",
 				"CHILD (its welded children at their own rungs {\"plant/yellow-rattle-calyx\":1}), carried from rung 1 held at 1852, dearer than the 1372 taken"
 			],
-			"peak_mb": 528.0,
+			"peak_mb": 521.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 93.0
+				"reduce": 93
 			},
-			"search_s": 26.8,
-			"searched": "recheck",
+			"search_s": 41.900000000000006,
+			"searched": "search",
 			"surfaces": 2,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -794,7 +798,7 @@
 				"configurations": 19,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.4375
@@ -804,6 +808,6 @@
 	"source": {
 		"children": "e668f786476ab38a9c8daa7a0b0f0fedbbfe0008fdd5402120788e7b9582378a",
 		"deriver": "18a336b0f84e5b286f4d3252c5d60c7e87cb9712326e75094d18f6eb3f6948c1",
-		"generator": "a84ea026410347a00f6e73414670b0edcf7923a7ff3f4eda53de5afd4412ee3b"
+		"generator": "747b9196ebaf1ca5d5ba27227284c38624400ee0d7698e0d861955c61e6f0832"
 	}
 }

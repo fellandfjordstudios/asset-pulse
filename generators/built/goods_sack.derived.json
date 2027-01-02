@@ -51,11 +51,11 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 1,
+				"candidates": 27,
 				"trace": "built__goods-sack#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 1,
+				"candidates": 41,
 				"trace": "built__goods-sack#2.trace.jsonl"
 			},
 			"3": {
@@ -81,11 +81,11 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 3329.0,
+					"cost": 3329,
 					"holds": false,
 					"judge": "drawn",
-					"picture": 0.01292,
-					"px_over": 616.0,
+					"picture": 0.012920000000000001,
+					"px_over": 616,
 					"route": "kit",
 					"value": 1.0
 				},
@@ -99,7 +99,7 @@
 					"value": 0.74227
 				}
 			],
-			"cap": 0.00046296296296296,
+			"cap": 0.000462962962962963,
 			"chain": "group",
 			"chains": {
 				"error": "kept",
@@ -118,15 +118,15 @@
 			"fraction": 0.74227,
 			"from_rung": 0,
 			"group_caps": {
-				"0:0": 0.00092592592592592,
-				"1:0": 0.0037037037037037,
-				"4:1": 0.00092592592592592
+				"0:0": 0.000925925925925926,
+				"1:0": 0.003703703703703704,
+				"4:1": 0.000925925925925926
 			},
 			"judged": "e442f48474e4ac83047d67de7f122cdb0894b7bfbb8c9cd5de56deb1e889ae5a",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE (every piece) each group to its own cap, 0.25x the band's at the finest (0.742 kept)",
-				"looked": 0.0,
+				"looked": 0,
 				"order": [
 					"kit",
 					"child",
@@ -156,13 +156,13 @@
 				"REDUCE from rung 0 at {} seed 314: element 3's part 'cloth' is 56 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 533.0,
+			"peak_mb": 540.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 5.0
+				"reduce": 5
 			},
-			"search_s": 26.6,
-			"searched": "recheck",
+			"search_s": 92.5,
+			"searched": "search",
 			"surfaces": 2,
 			"surfaces_ceiling": 2,
 			"verdict": {
@@ -170,7 +170,7 @@
 				"configurations": 6,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.5
@@ -183,11 +183,11 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 2245.0,
+					"cost": 2245,
 					"holds": false,
 					"judge": "drawn",
 					"picture": 0.02077,
-					"px_over": 24.0,
+					"px_over": 24,
 					"route": "kit",
 					"value": 1.0
 				},
@@ -202,9 +202,9 @@
 				}
 			],
 			"chain_beaten": {
-				"cap": 0.00092592592592592,
+				"cap": 0.000925925925925926,
 				"chain": "error",
-				"cost": 2615.0
+				"cost": 2615
 			},
 			"chains": {
 				"error": "lost",
@@ -226,7 +226,7 @@
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE (every piece) to 0.343",
-				"looked": 0.0,
+				"looked": 0,
 				"order": [
 					"kit",
 					"child",
@@ -234,6 +234,9 @@
 					"impostor",
 					"merged",
 					"thin"
+				],
+				"skipped_by_prior": [
+					"THIN"
 				]
 			},
 			"material_transfer": {
@@ -404,15 +407,16 @@
 				"KIT at 2 pixels keep below 1: none holds from 1/2 to 0.0312; the nearest, keep 0.7000, cover 1.00: 24 pixel(s) differ at the drawn size at {} seed 314 (worst 0.61)",
 				"REDUCE from rung 1, the derived band above at {} seed 314: element 3's part 'cloth' is 47 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's",
 				"REDUCE from rung 0 at {} seed 314: element 3's part 'cloth' is 56 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's",
+				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 2 across 3 record(s), never held (tools/derive-prior.py --form solid --band 2)",
 				"REDUCE (every piece) each group to its own cap, 0.0625x the band's at the finest (0.742 kept), carried from rung 1 held at 3865, dearer than the 1179 taken"
 			],
-			"peak_mb": 533.0,
+			"peak_mb": 540.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 4.0
+				"reduce": 4
 			},
-			"search_s": 22.0,
-			"searched": "recheck",
+			"search_s": 92.7,
+			"searched": "search",
 			"surfaces": 2,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -420,7 +424,7 @@
 				"configurations": 6,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.4844
@@ -510,12 +514,12 @@
 				"REDUCE (every piece) each group to its own cap, 0.0156x the band's at the finest (0.742 kept), carried from rung 1 held at 3865, dearer than the 131 taken",
 				"REDUCE (every piece) to 0.343, carried from rung 2 held at 1179, dearer than the 131 taken"
 			],
-			"peak_mb": 533.0,
+			"peak_mb": 540.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 4
 			},
-			"search_s": 113.9,
+			"search_s": 67.7,
 			"searched": "search",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
@@ -533,7 +537,7 @@
 	},
 	"source": {
 		"deriver": "18a336b0f84e5b286f4d3252c5d60c7e87cb9712326e75094d18f6eb3f6948c1",
-		"generator": "7dcca0706d069624174c8ddd25ee7340bd41f3b16a9088a65dce110869b8ffc9",
+		"generator": "dd580d07a25d48dd75a59b2e830508a5ca02e50b7966254c62a2e09e9c8de68a",
 		"outside": [
 			{
 				"commit": "local",

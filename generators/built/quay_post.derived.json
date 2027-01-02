@@ -198,7 +198,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 17,
 				"trace": "built__quay-post#1.trace.jsonl"
 			}
 		}
@@ -219,11 +219,11 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 37812.0,
+					"cost": 37812,
 					"holds": false,
 					"judge": "drawn",
-					"picture": 0.01107,
-					"px_over": 7188.0,
+					"picture": 0.011070000000000002,
+					"px_over": 7188,
 					"route": "kit",
 					"value": 1.0
 				},
@@ -231,13 +231,13 @@
 					"cost": 77042,
 					"holds": false,
 					"judge": "drawn",
-					"picture": 0.00464,
-					"px_over": 6.0,
+					"picture": 0.00449,
+					"px_over": 6,
 					"route": "reduce",
 					"value": 0.7
 				},
 				{
-					"cost": 30295.0,
+					"cost": 30295,
 					"holds": false,
 					"judge": "drawn",
 					"picture": 0.06647,
@@ -251,27 +251,34 @@
 				"excess": 0.5938,
 				"holds": false,
 				"judge": "drawn",
-				"over": 6.0,
+				"over": 6,
 				"pixel_m": 0.001709
 			},
-			"error": 0.00185185185185185,
+			"error": 0.001851851851851852,
 			"every_piece": true,
 			"fraction": 0.7,
 			"from_rung": 0,
 			"judged": "f457bed8d45eedb81362c97c2a2e3be2a7beb58d1a2956aa5e3047a5fc7d6a8b",
 			"measured": {
 				"cost": 77042,
-				"coverage_rel": -0.00151,
-				"floor": 0.00464,
-				"part_shift": {},
-				"picture": 0.00464
+				"coverage_rel": -0.0008300000000000001,
+				"floor": 0.00449,
+				"part_shift": {
+					"barnacle": -0.00067,
+					"foot": 0.00063,
+					"head": 0.0001,
+					"mussel": 0.00014000000000000001,
+					"rope": -0.0011400000000000002,
+					"tarred_wood": 0.0007400000000000001,
+					"wrack": 0.00041000000000000005
+				},
+				"picture": 0.00449
 			},
-			"measured_of": 1,
 			"miss": {
 				"cost_of_ceiling": 1.969527315489429,
 				"judge": "drawn",
-				"picture_over": 2.5056,
-				"px_over": 6.0,
+				"picture_over": 2.4246,
+				"px_over": 6,
 				"route": "reduce",
 				"tier": 3
 			},
@@ -281,15 +288,15 @@
 				"KIT keep below 1: none holds from 1/2 to 0.0312; the nearest, keep 0.4900, cover 1.43: 19357 pixel(s) differ at the drawn size at {} seed 314 (worst 0.72)",
 				"REDUCE from rung 0 at {} seed 314: element 30000's part 'wrack' is 15 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 89 more groups)",
 				"REDUCE (every piece) from rung 0: none holds at 0.0019 -- the finest tried (0.700) fails at {} seed 314: the picture changes at the drawn size: 6 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.59), one pixel 0.00171 m; the error ladder: none holds at 0.0019",
-				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
+				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 735.0,
+			"peak_mb": 1897.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 3390.0
+				"reduce": 3390
 			},
-			"search_s": 617.5,
-			"searched": "recheck",
+			"search_s": 624.6,
+			"searched": "search",
 			"surfaces": 7,
 			"surfaces_ceiling": 7,
 			"tolerance": 0.001851851851851852,
@@ -298,16 +305,16 @@
 				"configurations": 27,
 				"holds": false,
 				"judge": "drawn",
-				"over": 6.0,
+				"over": 6,
 				"tolerance": 0.0,
 				"unit": "pixels over",
-				"worst": 6.0
+				"worst": 6
 			}
 		}
 	},
 	"source": {
 		"deriver": "18a336b0f84e5b286f4d3252c5d60c7e87cb9712326e75094d18f6eb3f6948c1",
-		"generator": "ddfd97538f0ab029f931e98e796dfdd404c4da64b739e1c36656f8cd60bb459c",
+		"generator": "bf6dee9f358a21d0548a98c64f406e945b3cfd40c806e29a9b58ce661d366176",
 		"outside": [
 			{
 				"commit": "local",

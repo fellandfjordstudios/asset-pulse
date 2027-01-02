@@ -48,11 +48,11 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 2,
 				"trace": "animal__atlantic-cod#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 0,
+				"candidates": 3,
 				"trace": "animal__atlantic-cod#2.trace.jsonl"
 			}
 		}
@@ -74,7 +74,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00398,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "kit",
 					"value": {}
 				}
@@ -84,7 +84,7 @@
 				"excess": 0.25,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.001483
 			},
 			"error": 0.0018518518518518517,
@@ -95,7 +95,7 @@
 			"look_past": {
 				"beaten": false,
 				"first": "KIT (its own build at the rung's pixel)",
-				"looked": 0.0,
+				"looked": 0,
 				"order": [
 					"kit",
 					"child",
@@ -109,17 +109,24 @@
 				"cost": 11862,
 				"coverage_rel": -0.00141,
 				"floor": 0.00398,
-				"part_shift": {},
+				"part_shift": {
+					"back": 0.0005600000000000001,
+					"belly": -0.00015000000000000001,
+					"eye": -0.0001,
+					"fin": 0.00041000000000000005,
+					"flesh": 3.0000000000000004e-05,
+					"iris": -0.00055
+				},
 				"picture": 0.00398
 			},
 			"measured_of": 1,
 			"not_taken": [
 				"IMPOSTOR: not offered -- rung 1 requires KIT (`required_routes`)"
 			],
-			"peak_mb": 360.0,
+			"peak_mb": 421.0,
 			"route": "kit",
-			"search_s": 45.2,
-			"searched": "recheck",
+			"search_s": 19.900000000000002,
+			"searched": "search",
 			"surfaces": 6,
 			"surfaces_ceiling": 6,
 			"verdict": {
@@ -127,7 +134,7 @@
 				"configurations": 5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.25
@@ -141,7 +148,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.15141000000000002,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "kit",
 					"value": {}
 				}
@@ -151,7 +158,7 @@
 				"excess": 0.3125,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.005932
 			},
 			"error": 0.007407407407407407,
@@ -162,7 +169,7 @@
 			"look_past": {
 				"beaten": false,
 				"first": "KIT (its own build at the rung's pixel)",
-				"looked": 0.0,
+				"looked": 0,
 				"order": [
 					"kit",
 					"child",
@@ -303,7 +310,14 @@
 				"cost": 1848,
 				"coverage_rel": -0.00803,
 				"floor": 0.00398,
-				"part_shift": {},
+				"part_shift": {
+					"back": 0.0038900000000000002,
+					"belly": -0.00386,
+					"eye": -0.0004,
+					"fin": 0.00333,
+					"flesh": -0.0008,
+					"iris": -0.00201
+				},
 				"picture": 0.15141000000000002
 			},
 			"measured_of": 2,
@@ -311,10 +325,10 @@
 				"IMPOSTOR: not offered -- rung 2 requires KIT (`required_routes`)",
 				"KIT (its own build at 2 of the band's pixels) held at 2711, dearer than the 1848 taken"
 			],
-			"peak_mb": 338.0,
+			"peak_mb": 421.0,
 			"route": "kit",
-			"search_s": 24.5,
-			"searched": "recheck",
+			"search_s": 14.700000000000001,
+			"searched": "search",
 			"surfaces": 3,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -322,7 +336,7 @@
 				"configurations": 5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.3125
@@ -331,11 +345,11 @@
 	},
 	"source": {
 		"deriver": "18a336b0f84e5b286f4d3252c5d60c7e87cb9712326e75094d18f6eb3f6948c1",
-		"generator": "45ed0df25516adf8b7f6a27952f6f087ffacd42805606fba9ba4c4c0ffb6298c",
+		"generator": "bcc408737657171e16f17992e584eabe9344cabf2f677a074265720146303fde",
 		"outside": [
 			{
 				"commit": "local",
-				"hash": "7a07e262a90fb27dea366f3d19a18bee699d3d51527cb2378dfcd9d19946afb3",
+				"hash": "9847034c3ff37b414b73c02b81713a78d783155234996568dcd54d0a4a81a1ec",
 				"id": "sculpt-kit",
 				"kind": "kit"
 			},

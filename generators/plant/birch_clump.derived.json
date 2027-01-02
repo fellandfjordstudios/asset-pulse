@@ -267,7 +267,7 @@
 	],
 	"effort": "full",
 	"id": "plant/birch-clump",
-	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
+	"judge": "2cf9ed4eed4fae7de40ef0cb3169887947b8f30e1d68561dcb41f9753e691cc0",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -324,8 +324,16 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 28,
 				"trace": "plant__birch-clump#1.trace.jsonl"
+			},
+			"2": {
+				"candidates": 23,
+				"trace": "plant__birch-clump#2.trace.jsonl"
+			},
+			"3": {
+				"candidates": 23,
+				"trace": "plant__birch-clump#3.trace.jsonl"
 			}
 		}
 	},
@@ -334,7 +342,9 @@
 		"seed": 314
 	},
 	"replay": {
-		"1": "f5eb067af2a6c993a44d34601fe11dc938842788475f596fb5cc8feb13e75ee8"
+		"1": "ed98eb5d99816ad853f2711127c06a7d89deea3952650d4c0403ca2f5ad48c44",
+		"2": "30a56c8239327d1f4a2c688b02fd6e1128c41fc2f0da21f0d781167e1499ceb8",
+		"3": "dae6e5739aa046a5e770ba8aeb98d6ed1da40a96c1e4d392d96fae69533c7d92"
 	},
 	"rungs": {
 		"1": {
@@ -344,64 +354,59 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 2.0,
+					"cost": 2,
 					"holds": false,
 					"judge": "impostor",
 					"picture": -1.0,
-					"px_over": 39205.0,
+					"px_over": 39290,
 					"route": "impostor",
-					"value": 32.0
+					"value": 32
 				},
 				{
-					"cost": 15992.0,
-					"holds": false,
-					"judge": "drawn",
-					"picture": 0.00398,
-					"px_over": 1.0,
-					"route": "kit",
-					"value": 1.0
-				},
-				{
-					"cost": 16334,
+					"cost": 17376,
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00453,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
-					"value": 0.948544
+					"value": 0.854298
 				},
 				{
-					"cost": 11744.0,
+					"cost": 12960,
 					"holds": false,
 					"judge": "drawn",
 					"picture": 0.01617,
-					"px_over": 11805.0,
+					"px_over": 11778,
 					"route": "thin",
 					"value": 0.7
 				}
 			],
-			"cap": 0.00046296296296296,
-			"chain": "error",
+			"cap": 0.0004629629629629629,
+			"chain": "group",
 			"chains": {
-				"error": "kept"
+				"error": "kept",
+				"group": "kept"
 			},
 			"checked_at": 45,
 			"drawn": {
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.0054989999999999995
 			},
 			"error": 0.0018518518518518517,
 			"every_piece": true,
-			"fraction": 0.948544,
+			"fraction": 0.854298,
 			"from_rung": 0,
-			"judged": "2892a5d895538658c74013099d163f3bb35566a4d217bb14f0a91650ad4b47dd",
+			"group_caps": {
+				"6:0": 0.0009259259259259259
+			},
+			"judged": "af46ebb1f2eff4305eb054e8018f241a8d3e531579e3cb6181d6fa5291a6ccd8",
 			"look_past": {
 				"beaten": false,
-				"first": "REDUCE (every piece) to its error cap 0.25x the band's (0.949 kept)",
-				"looked": 1.0,
+				"first": "REDUCE (every piece) each group to its own cap, 0.25x the band's at the finest (0.854 kept)",
+				"looked": 1,
 				"order": [
 					"kit",
 					"child",
@@ -409,48 +414,50 @@
 					"thin",
 					"impostor",
 					"merged"
+				],
+				"skipped_by_prior": [
+					"KIT"
 				]
 			},
 			"measured": {
-				"cost": 16334,
-				"coverage_rel": -0.00164,
+				"cost": 17376,
+				"coverage_rel": -0.0018100000000000002,
 				"floor": 0.00453,
 				"part_shift": {
-					"bark": -0.01051,
-					"leaf": 0.01051
+					"bark": -0.01162,
+					"leaf": 0.01162
 				},
 				"picture": 0.00453
 			},
 			"measured_of": 1,
 			"not_taken": [
-				"IMPOSTOR at 6x6 frames (atlas 2.4 MB) from rung 0 at 2x its pixel: 69744 pixel(s) differ at {} seed 314 (worst 0.92)",
-				"IMPOSTOR at 8x8 frames (atlas 4.2 MB) from rung 0 at 2x its pixel: 68257 pixel(s) differ at {} seed 314 (worst 0.89)",
-				"IMPOSTOR at 12x12 frames (atlas 9.4 MB) from rung 0 at 2x its pixel: 58175 pixel(s) differ at {} seed 314 (worst 0.79)",
-				"IMPOSTOR at 16x16 frames (atlas 16.8 MB) from rung 0 at 2x its pixel: 50552 pixel(s) differ at {} seed 314 (worst 0.80)",
-				"IMPOSTOR at 6x6 frames (atlas 2.4 MB) from rung 0: 69567 pixel(s) differ at {} seed 314 (worst 0.92)",
-				"IMPOSTOR at 8x8 frames (atlas 4.2 MB) from rung 0: 68279 pixel(s) differ at {} seed 314 (worst 0.89)",
-				"IMPOSTOR at 12x12 frames (atlas 9.4 MB) from rung 0: 57958 pixel(s) differ at {} seed 314 (worst 0.79)",
-				"IMPOSTOR at 16x16 frames (atlas 16.8 MB) from rung 0: 50606 pixel(s) differ at {} seed 314 (worst 0.80)",
-				"IMPOSTOR at 24x24 frames (atlas 37.7 MB) from rung 0 at 2x its pixel: 42866 pixel(s) differ at {} seed 314 (worst 0.75)",
-				"IMPOSTOR at 24x24 frames (atlas 37.7 MB) from rung 0: 42844 pixel(s) differ at {} seed 314 (worst 0.75)",
-				"IMPOSTOR at 32x32 frames (atlas 67.1 MB) from rung 0 at 2x its pixel: 39247 pixel(s) differ at {} seed 314 (worst 0.76)",
-				"IMPOSTOR at 32x32 frames (atlas 67.1 MB) from rung 0: 39205 pixel(s) differ at {} seed 314 (worst 0.76)",
+				"IMPOSTOR at 6x6 frames (atlas 2.4 MB) from rung 0 at 2x its pixel: 69670 pixel(s) differ at {} seed 314 (worst 0.92)",
+				"IMPOSTOR at 8x8 frames (atlas 4.2 MB) from rung 0 at 2x its pixel: 67525 pixel(s) differ at {} seed 314 (worst 0.94)",
+				"IMPOSTOR at 12x12 frames (atlas 9.4 MB) from rung 0 at 2x its pixel: 57716 pixel(s) differ at {} seed 314 (worst 0.86)",
+				"IMPOSTOR at 16x16 frames (atlas 16.8 MB) from rung 0 at 2x its pixel: 50339 pixel(s) differ at {} seed 314 (worst 0.80)",
+				"IMPOSTOR at 6x6 frames (atlas 2.4 MB) from rung 0: 69709 pixel(s) differ at {} seed 314 (worst 0.92)",
+				"IMPOSTOR at 8x8 frames (atlas 4.2 MB) from rung 0: 67504 pixel(s) differ at {} seed 314 (worst 0.94)",
+				"IMPOSTOR at 12x12 frames (atlas 9.4 MB) from rung 0: 57649 pixel(s) differ at {} seed 314 (worst 0.86)",
+				"IMPOSTOR at 16x16 frames (atlas 16.8 MB) from rung 0: 50377 pixel(s) differ at {} seed 314 (worst 0.80)",
+				"IMPOSTOR at 24x24 frames (atlas 37.7 MB) from rung 0 at 2x its pixel: 43026 pixel(s) differ at {} seed 314 (worst 0.85)",
+				"IMPOSTOR at 24x24 frames (atlas 37.7 MB) from rung 0: 42995 pixel(s) differ at {} seed 314 (worst 0.85)",
+				"IMPOSTOR at 32x32 frames (atlas 67.1 MB) from rung 0 at 2x its pixel: 39423 pixel(s) differ at {} seed 314 (worst 0.79)",
+				"IMPOSTOR at 32x32 frames (atlas 67.1 MB) from rung 0: 39290 pixel(s) differ at {} seed 314 (worst 0.79)",
 				"CROWN: (d) foliage not told from wood: 9 placed element(s) hold both foliage and wood -- a commission defect of plant/birch-clump, not a rung to hand-build (decisions/D-derive-3)",
 				"CROWN: the spec declares form.kind crown, and the hero hands over no crown (d missing) -- a claim the build refuses, a commission defect of plant/birch-clump",
-				"KIT: none holds at 0.0019 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 1 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.62), one pixel 0.00550 m",
-				"KIT keep below 1: none holds from 1/2 to 0.0312; the nearest, keep 0.2401, cover 1.56: 71481 pixel(s) differ at the drawn size at {} seed 314 (worst 0.55)",
+				"KIT: skipped by the prior -- judged 3 times for crown subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form crown --band 1)",
 				"REDUCE from rung 0 at {} seed 314: element 0's part 'bark' is 13 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 8 more groups)",
-				"THIN: none holds at 0.0019 -- the finest tried (0.700) fails at {} seed 314: the picture changes at the drawn size: 11805 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 1.00), one pixel 0.00550 m; coverage changes +0.0319 against 0.0232 allowed (a one-pixel shrink all round)",
-				"MERGED: not searched -- the look past the first that held (REDUCE (every piece) to its error cap 0.25x the band's (0.949 kept)) is 1 route(s), and the one looked at did not improve on it"
+				"THIN: none holds at 0.0019 -- the finest tried (0.700) fails at {} seed 314: the picture changes at the drawn size: 11778 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 1.00), one pixel 0.00550 m; coverage changes +0.0328 against 0.0232 allowed (a one-pixel shrink all round)",
+				"MERGED: not searched -- the look past the first that held (REDUCE (every piece) each group to its own cap, 0.25x the band's at the finest (0.854 kept)) is 1 route(s), and the one looked at did not improve on it"
 			],
-			"peak_mb": 428.0,
+			"peak_mb": 1770.0,
 			"route": "reduce",
 			"routes": {
-				"carry": 9.0,
-				"reduce": 9.0
+				"carry": 9,
+				"reduce": 9
 			},
-			"search_s": 48.800000000000004,
-			"searched": "replay",
+			"search_s": 980.5,
+			"searched": "search",
 			"surfaces": 2,
 			"surfaces_ceiling": 2,
 			"verdict": {
@@ -458,17 +465,2335 @@
 				"configurations": 45,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.5
 			}
+		},
+		"2": {
+			"above_tolerance": true,
+			"budget": 10668,
+			"candidates": [
+				{
+					"cost": 5988,
+					"holds": false,
+					"judge": "drawn",
+					"picture": 0.04648,
+					"px_over": 368,
+					"route": "kit",
+					"value": 1.0
+				}
+			],
+			"checked_at": 45,
+			"drawn": {
+				"excess": 0.7188,
+				"holds": false,
+				"judge": "drawn",
+				"over": 368,
+				"pixel_m": 0.021995999999999998
+			},
+			"error": 0.007407407407407407,
+			"fraction": 1.0,
+			"from_rung": 0,
+			"judged": "6324029ea2771cab7c257588dcb5874a689f1d9fb4e6bc60281ca4b60d3ccec8",
+			"keep": {},
+			"material_transfer": {
+				"checked_at": 45,
+				"checks": [
+					{
+						"holds": true,
+						"mean_after": [
+							0.1925567239522934,
+							0.20674820244312286,
+							0.10634130984544754
+						],
+						"mean_before": [
+							0.1925567239522934,
+							0.20674820244312286,
+							0.10634130984544754
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0019239038228988647,
+							0.0013829953968524933,
+							0.0025959527119994164
+						],
+						"variance_before": [
+							0.0019239038228988647,
+							0.0013829953968524933,
+							0.0025959527119994164
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.18615230917930603,
+							0.20131753385066986,
+							0.09890220314264297
+						],
+						"mean_before": [
+							0.18615230917930603,
+							0.20131753385066986,
+							0.09890220314264297
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.00021278858184814453,
+							0.0001526661217212677,
+							0.00028674863278865814
+						],
+						"variance_before": [
+							0.00021278858184814453,
+							0.0001526661217212677,
+							0.00028674863278865814
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.20922163128852844,
+							0.22087866067886353,
+							0.12570083141326904
+						],
+						"mean_before": [
+							0.20922163128852844,
+							0.22087866067886353,
+							0.12570083141326904
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.005992084741592407,
+							0.004308626055717468,
+							0.00808626227080822
+						],
+						"variance_before": [
+							0.005992084741592407,
+							0.004308626055717468,
+							0.00808626227080822
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.21334025263786316,
+							0.2243717908859253,
+							0.1304866224527359
+						],
+						"mean_before": [
+							0.21334025263786316,
+							0.2243717908859253,
+							0.1304866224527359
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.006912317126989365,
+							0.004969935864210129,
+							0.009327571839094162
+						],
+						"variance_before": [
+							0.006912317126989365,
+							0.004969935864210129,
+							0.009327571839094162
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.1884516328573227,
+							0.20326654613018036,
+							0.10157331079244614
+						],
+						"mean_before": [
+							0.1884516328573227,
+							0.20326654613018036,
+							0.10157331079244614
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0008361116051673889,
+							0.0006012357771396637,
+							0.0011281073093414307
+						],
+						"variance_before": [
+							0.0008361116051673889,
+							0.0006012357771396637,
+							0.0011281073093414307
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.19316069781780243,
+							0.20725931227207184,
+							0.10704219341278076
+						],
+						"mean_before": [
+							0.19316069781780243,
+							0.20725931227207184,
+							0.10704219341278076
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.002080332487821579,
+							0.00149613618850708,
+							0.0028076600283384323
+						],
+						"variance_before": [
+							0.002080332487821579,
+							0.00149613618850708,
+							0.0028076600283384323
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.19237492978572845,
+							0.2065943032503128,
+							0.10613025724887848
+						],
+						"mean_before": [
+							0.19237492978572845,
+							0.2065943032503128,
+							0.10613025724887848
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0018764100968837738,
+							0.0013489648699760437,
+							0.0025320490822196007
+						],
+						"variance_before": [
+							0.0018764100968837738,
+							0.0013489648699760437,
+							0.0025320490822196007
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.19265463948249817,
+							0.20683063566684723,
+							0.10645577311515808
+						],
+						"mean_before": [
+							0.19265463948249817,
+							0.20683063566684723,
+							0.10645577311515808
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0019493848085403442,
+							0.0014017745852470398,
+							0.00263032503426075
+						],
+						"variance_before": [
+							0.0019493848085403442,
+							0.0014017745852470398,
+							0.00263032503426075
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.1924407184123993,
+							0.20664918422698975,
+							0.10620569437742233
+						],
+						"mean_before": [
+							0.1924407184123993,
+							0.20664918422698975,
+							0.10620569437742233
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0018932335078716278,
+							0.0013612248003482819,
+							0.0025550611317157745
+						],
+						"variance_before": [
+							0.0018932335078716278,
+							0.0013612248003482819,
+							0.0025550611317157745
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.19048583507537842,
+							0.20499195158481598,
+							0.10393565148115158
+						],
+						"mean_before": [
+							0.19048583507537842,
+							0.20499195158481598,
+							0.10393565148115158
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0013792403042316437,
+							0.00099162757396698,
+							0.0018612686544656754
+						],
+						"variance_before": [
+							0.0013792403042316437,
+							0.00099162757396698,
+							0.0018612686544656754
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.19219282269477844,
+							0.20643797516822815,
+							0.10591798275709152
+						],
+						"mean_before": [
+							0.19219282269477844,
+							0.20643797516822815,
+							0.10591798275709152
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0018279068171977997,
+							0.0013152286410331726,
+							0.0024673156440258026
+						],
+						"variance_before": [
+							0.0018279068171977997,
+							0.0013152286410331726,
+							0.0024673156440258026
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.19249668717384338,
+							0.2066972851753235,
+							0.10627267509698868
+						],
+						"mean_before": [
+							0.19249668717384338,
+							0.2066972851753235,
+							0.10627267509698868
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0019086189568042755,
+							0.0013722553849220276,
+							0.0025750957429409027
+						],
+						"variance_before": [
+							0.0019086189568042755,
+							0.0013722553849220276,
+							0.0025750957429409027
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.1926908940076828,
+							0.20686133205890656,
+							0.10649780184030533
+						],
+						"mean_before": [
+							0.1926908940076828,
+							0.20686133205890656,
+							0.10649780184030533
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.001958761364221573,
+							0.0014085546135902405,
+							0.0026430441066622734
+						],
+						"variance_before": [
+							0.001958761364221573,
+							0.0014085546135902405,
+							0.0026430441066622734
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.19255676865577698,
+							0.20674820244312286,
+							0.10634127259254456
+						],
+						"mean_before": [
+							0.19255676865577698,
+							0.20674820244312286,
+							0.10634127259254456
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.001923825591802597,
+							0.0013829320669174194,
+							0.0025959284976124763
+						],
+						"variance_before": [
+							0.001923825591802597,
+							0.0013829320669174194,
+							0.0025959284976124763
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.1925567239522934,
+							0.20674823224544525,
+							0.10634128749370575
+						],
+						"mean_before": [
+							0.1925567239522934,
+							0.20674823224544525,
+							0.10634128749370575
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.001923922449350357,
+							0.0013830363750457764,
+							0.0025959843769669533
+						],
+						"variance_before": [
+							0.001923922449350357,
+							0.0013830363750457764,
+							0.0025959843769669533
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.1925567239522934,
+							0.20674823224544525,
+							0.10634130984544754
+						],
+						"mean_before": [
+							0.1925567239522934,
+							0.20674823224544525,
+							0.10634130984544754
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0019239038228988647,
+							0.0013829804956912994,
+							0.0025959573686122894
+						],
+						"variance_before": [
+							0.0019239038228988647,
+							0.0013829804956912994,
+							0.0025959573686122894
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.1925567388534546,
+							0.20674824714660645,
+							0.10634133219718933
+						],
+						"mean_before": [
+							0.1925567388534546,
+							0.20674824714660645,
+							0.10634133219718933
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0019239038228988647,
+							0.0013829618692398071,
+							0.0025959452614188194
+						],
+						"variance_before": [
+							0.0019239038228988647,
+							0.0013829618692398071,
+							0.0025959452614188194
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.2171149104833603,
+							0.22757139801979065,
+							0.13486947119235992
+						],
+						"mean_before": [
+							0.2171149104833603,
+							0.22757139801979065,
+							0.13486947119235992
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0077253952622413635,
+							0.0055550821125507355,
+							0.010425237938761711
+						],
+						"variance_before": [
+							0.0077253952622413635,
+							0.0055550821125507355,
+							0.010425237938761711
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.19058117270469666,
+							0.2050723135471344,
+							0.10404637455940247
+						],
+						"mean_before": [
+							0.19058117270469666,
+							0.2050723135471344,
+							0.10404637455940247
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.00140448659658432,
+							0.001010023057460785,
+							0.0018953913822770119
+						],
+						"variance_before": [
+							0.00140448659658432,
+							0.001010023057460785,
+							0.0018953913822770119
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.1924760341644287,
+							0.20668010413646698,
+							0.10624802857637405
+						],
+						"mean_before": [
+							0.1924760341644287,
+							0.20668010413646698,
+							0.10624802857637405
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0019028298556804657,
+							0.001367717981338501,
+							0.002567550167441368
+						],
+						"variance_before": [
+							0.0019028298556804657,
+							0.001367717981338501,
+							0.002567550167441368
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.1925705224275589,
+							0.2067597359418869,
+							0.1063574030995369
+						],
+						"mean_before": [
+							0.1925705224275589,
+							0.2067597359418869,
+							0.1063574030995369
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0019273050129413605,
+							0.001385655254125595,
+							0.0026008132845163345
+						],
+						"variance_before": [
+							0.0019273050129413605,
+							0.001385655254125595,
+							0.0026008132845163345
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.19253499805927277,
+							0.2067302167415619,
+							0.10631652176380157
+						],
+						"mean_before": [
+							0.19253499805927277,
+							0.2067302167415619,
+							0.10631652176380157
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0019183196127414703,
+							0.0013789758086204529,
+							0.00258842296898365
+						],
+						"variance_before": [
+							0.0019183196127414703,
+							0.0013789758086204529,
+							0.00258842296898365
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.19254069030284882,
+							0.2067352831363678,
+							0.10632326453924179
+						],
+						"mean_before": [
+							0.19254069030284882,
+							0.2067352831363678,
+							0.10632326453924179
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0019197911024093628,
+							0.0013799555599689484,
+							0.0025903433561325073
+						],
+						"variance_before": [
+							0.0019197911024093628,
+							0.0013799555599689484,
+							0.0025903433561325073
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.1925797462463379,
+							0.20676738023757935,
+							0.10636827349662781
+						],
+						"mean_before": [
+							0.1925797462463379,
+							0.20676738023757935,
+							0.10636827349662781
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.001929640769958496,
+							0.001387380063533783,
+							0.0026039239019155502
+						],
+						"variance_before": [
+							0.001929640769958496,
+							0.001387380063533783,
+							0.0026039239019155502
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.19249945878982544,
+							0.20669859647750854,
+							0.10627459734678268
+						],
+						"mean_before": [
+							0.19249945878982544,
+							0.20669859647750854,
+							0.10627459734678268
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0019086524844169617,
+							0.001372653990983963,
+							0.002575707621872425
+						],
+						"variance_before": [
+							0.0019086524844169617,
+							0.001372653990983963,
+							0.002575707621872425
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.18615706264972687,
+							0.20132119953632355,
+							0.09890785813331604
+						],
+						"mean_before": [
+							0.18615706264972687,
+							0.20132119953632355,
+							0.09890785813331604
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.00021392107009887695,
+							0.0001537799835205078,
+							0.00028841476887464523
+						],
+						"variance_before": [
+							0.00021392107009887695,
+							0.0001537799835205078,
+							0.00028841476887464523
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.21548417210578918,
+							0.22618943452835083,
+							0.13297541439533234
+						],
+						"mean_before": [
+							0.21548417210578918,
+							0.22618943452835083,
+							0.13297541439533234
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.007377389818429947,
+							0.0053043365478515625,
+							0.009955717250704765
+						],
+						"variance_before": [
+							0.007377389818429947,
+							0.0053043365478515625,
+							0.009955717250704765
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.19254101812839508,
+							0.20673519372940063,
+							0.10632368177175522
+						],
+						"mean_before": [
+							0.19254101812839508,
+							0.20673519372940063,
+							0.10632368177175522
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0019199065864086151,
+							0.0013801231980323792,
+							0.0025905659422278404
+						],
+						"variance_before": [
+							0.0019199065864086151,
+							0.0013801231980323792,
+							0.0025905659422278404
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.19416360557079315,
+							0.2081109583377838,
+							0.1082083061337471
+						],
+						"mean_before": [
+							0.19416360557079315,
+							0.2081109583377838,
+							0.1082083061337471
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0023401640355587006,
+							0.001682419329881668,
+							0.0031579770147800446
+						],
+						"variance_before": [
+							0.0023401640355587006,
+							0.001682419329881668,
+							0.0031579770147800446
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.19102729856967926,
+							0.2054511159658432,
+							0.10456449538469315
+						],
+						"mean_before": [
+							0.19102729856967926,
+							0.2054511159658432,
+							0.10456449538469315
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0015223659574985504,
+							0.0010944567620754242,
+							0.002054540440440178
+						],
+						"variance_before": [
+							0.0015223659574985504,
+							0.0010944567620754242,
+							0.002054540440440178
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.19205006957054138,
+							0.20631751418113708,
+							0.1057523712515831
+						],
+						"mean_before": [
+							0.19205006957054138,
+							0.20631751418113708,
+							0.1057523712515831
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.001791004091501236,
+							0.0012880563735961914,
+							0.0024170763790607452
+						],
+						"variance_before": [
+							0.001791004091501236,
+							0.0012880563735961914,
+							0.0024170763790607452
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.2173795998096466,
+							0.22779612243175507,
+							0.1351775825023651
+						],
+						"mean_before": [
+							0.2173795998096466,
+							0.22779612243175507,
+							0.1351775825023651
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.007781121879816055,
+							0.005595214664936066,
+							0.010500598698854446
+						],
+						"variance_before": [
+							0.007781121879816055,
+							0.005595214664936066,
+							0.010500598698854446
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.1884474754333496,
+							0.20326274633407593,
+							0.1015675961971283
+						],
+						"mean_before": [
+							0.1884474754333496,
+							0.20326274633407593,
+							0.1015675961971283
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0008348487317562103,
+							0.000600859522819519,
+							0.001126880757510662
+						],
+						"variance_before": [
+							0.0008348487317562103,
+							0.000600859522819519,
+							0.001126880757510662
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.1944676637649536,
+							0.20836785435676575,
+							0.1085611879825592
+						],
+						"mean_before": [
+							0.1944676637649536,
+							0.20836785435676575,
+							0.1085611879825592
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0024183467030525208,
+							0.0017389841377735138,
+							0.0032634465023875237
+						],
+						"variance_before": [
+							0.0024183467030525208,
+							0.0017389841377735138,
+							0.0032634465023875237
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.18824823200702667,
+							0.20309166610240936,
+							0.1013353019952774
+						],
+						"mean_before": [
+							0.18824823200702667,
+							0.20309166610240936,
+							0.1013353019952774
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0007809996604919434,
+							0.0005626417696475983,
+							0.0010543512180447578
+						],
+						"variance_before": [
+							0.0007809996604919434,
+							0.0005626417696475983,
+							0.0010543512180447578
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.19264082610607147,
+							0.20681771636009216,
+							0.10643867403268814
+						],
+						"mean_before": [
+							0.19264082610607147,
+							0.20681771636009216,
+							0.10643867403268814
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0019451417028903961,
+							0.0013990439474582672,
+							0.002625158056616783
+						],
+						"variance_before": [
+							0.0019451417028903961,
+							0.0013990439474582672,
+							0.002625158056616783
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.1924462914466858,
+							0.2066543698310852,
+							0.10621300339698792
+						],
+						"mean_before": [
+							0.1924462914466858,
+							0.2066543698310852,
+							0.10621300339698792
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0018949396908283234,
+							0.0013623759150505066,
+							0.0025571128353476524
+						],
+						"variance_before": [
+							0.0018949396908283234,
+							0.0013623759150505066,
+							0.0025571128353476524
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.20936687290668488,
+							0.22100204229354858,
+							0.1258689910173416
+						],
+						"mean_before": [
+							0.20936687290668488,
+							0.22100204229354858,
+							0.1258689910173416
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.006024666130542755,
+							0.004332050681114197,
+							0.008130721747875214
+						],
+						"variance_before": [
+							0.006024666130542755,
+							0.004332050681114197,
+							0.008130721747875214
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.18601945042610168,
+							0.20120461285114288,
+							0.09874770045280457
+						],
+						"mean_before": [
+							0.18601945042610168,
+							0.20120461285114288,
+							0.09874770045280457
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.00017610564827919006,
+							0.00012662261724472046,
+							0.00023751147091388702
+						],
+						"variance_before": [
+							0.00017610564827919006,
+							0.00012662261724472046,
+							0.00023751147091388702
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.24247688055038452,
+							0.2490786463022232,
+							0.16433221101760864
+						],
+						"mean_before": [
+							0.24247688055038452,
+							0.2490786463022232,
+							0.16433221101760864
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.01245066151022911,
+							0.008952446281909943,
+							0.016802161931991577
+						],
+						"variance_before": [
+							0.01245066151022911,
+							0.008952446281909943,
+							0.016802161931991577
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.18779194355010986,
+							0.20270612835884094,
+							0.10080576688051224
+						],
+						"mean_before": [
+							0.18779194355010986,
+							0.20270612835884094,
+							0.10080576688051224
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0006578303873538971,
+							0.0004737488925457001,
+							0.0008881008252501488
+						],
+						"variance_before": [
+							0.0006578303873538971,
+							0.0004737488925457001,
+							0.0008881008252501488
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.19321708381175995,
+							0.20730827748775482,
+							0.10711129009723663
+						],
+						"mean_before": [
+							0.19321708381175995,
+							0.20730827748775482,
+							0.10711129009723663
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.002098754048347473,
+							0.0015095025300979614,
+							0.002829032950103283
+						],
+						"variance_before": [
+							0.002098754048347473,
+							0.0015095025300979614,
+							0.002829032950103283
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.1903614103794098,
+							0.20488694310188293,
+							0.10378973186016083
+						],
+						"mean_before": [
+							0.1903614103794098,
+							0.20488694310188293,
+							0.10378973186016083
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0013456717133522034,
+							0.0009672306478023529,
+							0.0018164534121751785
+						],
+						"variance_before": [
+							0.0013456717133522034,
+							0.0009672306478023529,
+							0.0018164534121751785
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.19382606446743011,
+							0.20782378315925598,
+							0.10781531035900116
+						],
+						"mean_before": [
+							0.19382606446743011,
+							0.20782378315925598,
+							0.10781531035900116
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.002252575010061264,
+							0.001619737595319748,
+							0.003040301613509655
+						],
+						"variance_before": [
+							0.002252575010061264,
+							0.001619737595319748,
+							0.003040301613509655
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.19511613249778748,
+							0.20891864597797394,
+							0.10931483656167984
+						],
+						"mean_before": [
+							0.19511613249778748,
+							0.20891864597797394,
+							0.10931483656167984
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0025844797492027283,
+							0.0018579773604869843,
+							0.003487776964902878
+						],
+						"variance_before": [
+							0.0025844797492027283,
+							0.0018579773604869843,
+							0.003487776964902878
+						]
+					}
+				],
+				"holds": true
+			},
+			"measured": {
+				"cost": 5988,
+				"coverage_rel": -0.03649,
+				"floor": 0.00398,
+				"part_shift": {
+					"bark": 0.00508,
+					"leaf": -0.00508
+				},
+				"picture": 0.04648
+			},
+			"miss": {
+				"cost_of_ceiling": 0.5613048368953881,
+				"judge": "drawn",
+				"picture_over": 6.274800000000001,
+				"px_over": 368,
+				"route": "kit",
+				"tier": 3
+			},
+			"not_taken": [
+				"IMPOSTOR: not offered -- rung 2 requires KIT (`required_routes`)",
+				"CROWN: (d) foliage not told from wood: 9 placed element(s) hold both foliage and wood -- a commission defect of plant/birch-clump, not a rung to hand-build (decisions/D-derive-3)",
+				"CROWN: the spec declares form.kind crown, and the hero hands over no crown (d missing) -- a claim the build refuses, a commission defect of plant/birch-clump",
+				"KIT: none holds at 0.0074 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 368 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.72), one pixel 0.02200 m",
+				"KIT keep below 1: none holds from 1/2 to 0.0312; the nearest, keep 0.1176, cover 2.92: 13028 pixel(s) differ at the drawn size at {} seed 314 (worst 0.59)",
+				"KIT at 2 pixels: none holds at 0.0074 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 369 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.72), one pixel 0.02200 m",
+				"KIT at 2 pixels keep below 1: none holds from 1/2 to 0.0312; the nearest, keep 0.1176, cover 2.92: 13028 pixel(s) differ at the drawn size at {} seed 314 (worst 0.59)"
+			],
+			"peak_mb": 1781.0,
+			"required": "kit",
+			"route": "kit",
+			"search_s": 110.5,
+			"searched": "search",
+			"surfaces": 2,
+			"surfaces_ceiling": 1,
+			"tolerance": 0.007407407407407407,
+			"verdict": {
+				"code": "80821ab87119e5ef",
+				"configurations": 45,
+				"holds": false,
+				"judge": "drawn",
+				"over": 368,
+				"tolerance": 0.0,
+				"unit": "pixels over",
+				"worst": 368
+			}
+		},
+		"3": {
+			"above_tolerance": true,
+			"budget": 2667,
+			"candidates": [
+				{
+					"cost": 1080,
+					"holds": false,
+					"judge": "drawn",
+					"picture": 0.12939,
+					"px_over": 9,
+					"route": "kit",
+					"value": 1.0
+				}
+			],
+			"checked_at": 45,
+			"drawn": {
+				"excess": 0.7031000000000001,
+				"holds": false,
+				"judge": "drawn",
+				"over": 9,
+				"pixel_m": 0.08798299999999999
+			},
+			"error": 0.029629629629629627,
+			"fraction": 1.0,
+			"from_rung": 0,
+			"judged": "5b5de3be1e613395c0a8b5a28379b6c0362877244e36f325e78036cff0fa4f93",
+			"keep": {},
+			"material_transfer": {
+				"checked_at": 45,
+				"checks": [
+					{
+						"holds": true,
+						"mean_after": [
+							0.1895020753145218,
+							0.20415771007537842,
+							0.10279306024312973
+						],
+						"mean_before": [
+							0.1895020753145218,
+							0.20415771007537842,
+							0.10279306024312973
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.001117657870054245,
+							0.0008035749197006226,
+							0.0015082256868481636
+						],
+						"variance_before": [
+							0.001117657870054245,
+							0.0008035749197006226,
+							0.0015082256868481636
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.1858205795288086,
+							0.20103614032268524,
+							0.09851650893688202
+						],
+						"mean_before": [
+							0.1858205795288086,
+							0.20103614032268524,
+							0.09851650893688202
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0001216493546962738,
+							8.732452988624573e-05,
+							0.00016399938613176346
+						],
+						"variance_before": [
+							0.0001216493546962738,
+							8.732452988624573e-05,
+							0.00016399938613176346
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.19867880642414093,
+							0.21193909645080566,
+							0.11345329880714417
+						],
+						"mean_before": [
+							0.19867880642414093,
+							0.21193909645080566,
+							0.11345329880714417
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0034827403724193573,
+							0.0025042183697223663,
+							0.004699923098087311
+						],
+						"variance_before": [
+							0.0034827403724193573,
+							0.0025042183697223663,
+							0.004699923098087311
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.2008190155029297,
+							0.21375374495983124,
+							0.11593957990407944
+						],
+						"mean_before": [
+							0.2008190155029297,
+							0.21375374495983124,
+							0.11593957990407944
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.004010114818811417,
+							0.002883452922105789,
+							0.005411558784544468
+						],
+						"variance_before": [
+							0.004010114818811417,
+							0.002883452922105789,
+							0.005411558784544468
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.1871766895055771,
+							0.20218594372272491,
+							0.10009170323610306
+						],
+						"mean_before": [
+							0.1871766895055771,
+							0.20218594372272491,
+							0.10009170323610306
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0004916340112686157,
+							0.0003533102571964264,
+							0.0006633792072534561
+						],
+						"variance_before": [
+							0.0004916340112686157,
+							0.0003533102571964264,
+							0.0006633792072534561
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.19001348316669464,
+							0.20459111034870148,
+							0.10338707268238068
+						],
+						"mean_before": [
+							0.19001348316669464,
+							0.20459111034870148,
+							0.10338707268238068
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.001253817230463028,
+							0.0009015463292598724,
+							0.0016920408234000206
+						],
+						"variance_before": [
+							0.001253817230463028,
+							0.0009015463292598724,
+							0.0016920408234000206
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.18932414054870605,
+							0.20400677621364594,
+							0.10258632898330688
+						],
+						"mean_before": [
+							0.18932414054870605,
+							0.20400677621364594,
+							0.10258632898330688
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0010700784623622894,
+							0.0007693842053413391,
+							0.0014440445229411125
+						],
+						"variance_before": [
+							0.0010700784623622894,
+							0.0007693842053413391,
+							0.0014440445229411125
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.18958106637001038,
+							0.2042246162891388,
+							0.10288488864898682
+						],
+						"mean_before": [
+							0.18958106637001038,
+							0.2042246162891388,
+							0.10288488864898682
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0011387541890144348,
+							0.0008187927305698395,
+							0.001536685973405838
+						],
+						"variance_before": [
+							0.0011387541890144348,
+							0.0008187927305698395,
+							0.001536685973405838
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.18948747217655182,
+							0.2041454017162323,
+							0.10277615487575531
+						],
+						"mean_before": [
+							0.18948747217655182,
+							0.2041454017162323,
+							0.10277615487575531
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0011137910187244415,
+							0.0008007548749446869,
+							0.001502983272075653
+						],
+						"variance_before": [
+							0.0011137910187244415,
+							0.0008007548749446869,
+							0.001502983272075653
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.18820208311080933,
+							0.20305518805980682,
+							0.1012827605009079
+						],
+						"mean_before": [
+							0.18820208311080933,
+							0.20305518805980682,
+							0.1012827605009079
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0007689297199249268,
+							0.0005528777837753296,
+							0.0010376730933785439
+						],
+						"variance_before": [
+							0.0007689297199249268,
+							0.0005528777837753296,
+							0.0010376730933785439
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.18940730392932892,
+							0.20407676696777344,
+							0.10268265008926392
+						],
+						"mean_before": [
+							0.18940730392932892,
+							0.20407676696777344,
+							0.10268265008926392
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.001092229038476944,
+							0.0007854104042053223,
+							0.0014739558100700378
+						],
+						"variance_before": [
+							0.001092229038476944,
+							0.0007854104042053223,
+							0.0014739558100700378
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.1894197314977646,
+							0.20408795773983002,
+							0.1026974618434906
+						],
+						"mean_before": [
+							0.1894197314977646,
+							0.20408795773983002,
+							0.1026974618434906
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0010956674814224243,
+							0.0007877424359321594,
+							0.0014785472303628922
+						],
+						"variance_before": [
+							0.0010956674814224243,
+							0.0007877424359321594,
+							0.0014785472303628922
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.18956972658634186,
+							0.2042148858308792,
+							0.10287165641784668
+						],
+						"mean_before": [
+							0.18956972658634186,
+							0.2042148858308792,
+							0.10287165641784668
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0011356696486473083,
+							0.0008166208863258362,
+							0.0015325788408517838
+						],
+						"variance_before": [
+							0.0011356696486473083,
+							0.0008166208863258362,
+							0.0015325788408517838
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.1895020753145218,
+							0.2041577249765396,
+							0.10279305279254913
+						],
+						"mean_before": [
+							0.1895020753145218,
+							0.2041577249765396,
+							0.10279305279254913
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0011176243424415588,
+							0.0008035413920879364,
+							0.0015082089230418205
+						],
+						"variance_before": [
+							0.0011176243424415588,
+							0.0008035413920879364,
+							0.0015082089230418205
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.18950210511684418,
+							0.2041577249765396,
+							0.10279307514429092
+						],
+						"mean_before": [
+							0.18950210511684418,
+							0.2041577249765396,
+							0.10279307514429092
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0011176466941833496,
+							0.0008035711944103241,
+							0.0015082312747836113
+						],
+						"variance_before": [
+							0.0011176466941833496,
+							0.0008035711944103241,
+							0.0015082312747836113
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.1895020753145218,
+							0.20415768027305603,
+							0.10279304534196854
+						],
+						"mean_before": [
+							0.1895020753145218,
+							0.20415768027305603,
+							0.10279304534196854
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.001117657870054245,
+							0.0008035860955715179,
+							0.001508229412138462
+						],
+						"variance_before": [
+							0.001117657870054245,
+							0.0008035860955715179,
+							0.001508229412138462
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.1895020753145218,
+							0.20415771007537842,
+							0.10279306769371033
+						],
+						"mean_before": [
+							0.1895020753145218,
+							0.20415771007537842,
+							0.10279306769371033
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0011176541447639465,
+							0.0008035749197006226,
+							0.0015082256868481636
+						],
+						"variance_before": [
+							0.0011176541447639465,
+							0.0008035749197006226,
+							0.0015082256868481636
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.21417880058288574,
+							0.2250824272632599,
+							0.13145913183689117
+						],
+						"mean_before": [
+							0.21417880058288574,
+							0.2250824272632599,
+							0.13145913183689117
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0070950984954833984,
+							0.005101658403873444,
+							0.00957476906478405
+						],
+						"variance_before": [
+							0.0070950984954833984,
+							0.005101658403873444,
+							0.00957476906478405
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.1874302178621292,
+							0.20240071415901184,
+							0.10038591921329498
+						],
+						"mean_before": [
+							0.1874302178621292,
+							0.20240071415901184,
+							0.10038591921329498
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0005602464079856873,
+							0.0004028044641017914,
+							0.0007561016827821732
+						],
+						"variance_before": [
+							0.0005602464079856873,
+							0.0004028044641017914,
+							0.0007561016827821732
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.1898861527442932,
+							0.20448333024978638,
+							0.10323919355869293
+						],
+						"mean_before": [
+							0.1898861527442932,
+							0.20448333024978638,
+							0.10323919355869293
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0012199953198432922,
+							0.0008771829307079315,
+							0.0016463501378893852
+						],
+						"variance_before": [
+							0.0012199953198432922,
+							0.0008771829307079315,
+							0.0016463501378893852
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.18943773210048676,
+							0.20410314202308655,
+							0.10271838307380676
+						],
+						"mean_before": [
+							0.18943773210048676,
+							0.20410314202308655,
+							0.10271838307380676
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0011004433035850525,
+							0.0007912181317806244,
+							0.0014850255101919174
+						],
+						"variance_before": [
+							0.0011004433035850525,
+							0.0007912181317806244,
+							0.0014850255101919174
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.18944492936134338,
+							0.20410911738872528,
+							0.10272669047117233
+						],
+						"mean_before": [
+							0.18944492936134338,
+							0.20410911738872528,
+							0.10272669047117233
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.001102406531572342,
+							0.0007926486432552338,
+							0.0014876369386911392
+						],
+						"variance_before": [
+							0.001102406531572342,
+							0.0007926486432552338,
+							0.0014876369386911392
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.18970030546188354,
+							0.20432589948177338,
+							0.10302336513996124
+						],
+						"mean_before": [
+							0.18970030546188354,
+							0.20432589948177338,
+							0.10302336513996124
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0011705383658409119,
+							0.0008415728807449341,
+							0.0015795873478055
+						],
+						"variance_before": [
+							0.0011705383658409119,
+							0.0008415728807449341,
+							0.0015795873478055
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.18950915336608887,
+							0.20416370034217834,
+							0.10280124098062515
+						],
+						"mean_before": [
+							0.18950915336608887,
+							0.20416370034217834,
+							0.10280124098062515
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0011194944381713867,
+							0.0008048936724662781,
+							0.0015107505023479462
+						],
+						"variance_before": [
+							0.0011194944381713867,
+							0.0008048936724662781,
+							0.0015107505023479462
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.18943148851394653,
+							0.20409783720970154,
+							0.10271114856004715
+						],
+						"mean_before": [
+							0.18943148851394653,
+							0.20409783720970154,
+							0.10271114856004715
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0010988637804985046,
+							0.0007900446653366089,
+							0.001482812687754631
+						],
+						"variance_before": [
+							0.0010988637804985046,
+							0.0007900446653366089,
+							0.001482812687754631
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.18582312762737274,
+							0.20103804767131805,
+							0.09851925820112228
+						],
+						"mean_before": [
+							0.18582312762737274,
+							0.20103804767131805,
+							0.09851925820112228
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.00012211129069328308,
+							8.777901530265808e-05,
+							0.000164802186191082
+						],
+						"variance_before": [
+							0.00012211129069328308,
+							8.777901530265808e-05,
+							0.000164802186191082
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.20226217806339264,
+							0.21497786045074463,
+							0.11761624366044998
+						],
+						"mean_before": [
+							0.20226217806339264,
+							0.21497786045074463,
+							0.11761624366044998
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.004360660910606384,
+							0.003135375678539276,
+							0.0058845579624176025
+						],
+						"variance_before": [
+							0.004360660910606384,
+							0.003135375678539276,
+							0.0058845579624176025
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.189452663064003,
+							0.20411579310894012,
+							0.10273560136556625
+						],
+						"mean_before": [
+							0.189452663064003,
+							0.20411579310894012,
+							0.10273560136556625
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0011044219136238098,
+							0.0007940717041492462,
+							0.0014903973788022995
+						],
+						"variance_before": [
+							0.0011044219136238098,
+							0.0007940717041492462,
+							0.0014903973788022995
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.19046732783317566,
+							0.20497596263885498,
+							0.10391411930322647
+						],
+						"mean_before": [
+							0.19046732783317566,
+							0.20497596263885498,
+							0.10391411930322647
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0013742372393608093,
+							0.0009881667792797089,
+							0.001854587346315384
+						],
+						"variance_before": [
+							0.0013742372393608093,
+							0.0009881667792797089,
+							0.001854587346315384
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.18847908079624176,
+							0.2032902091741562,
+							0.10160467028617859
+						],
+						"mean_before": [
+							0.18847908079624176,
+							0.2032902091741562,
+							0.10160467028617859
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0008435547351837158,
+							0.0006065107882022858,
+							0.0011383378878235817
+						],
+						"variance_before": [
+							0.0008435547351837158,
+							0.0006065107882022858,
+							0.0011383378878235817
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.19079336524009705,
+							0.20525264739990234,
+							0.10429313778877258
+						],
+						"mean_before": [
+							0.19079336524009705,
+							0.20525264739990234,
+							0.10429313778877258
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0014606043696403503,
+							0.0010501742362976074,
+							0.001971052959561348
+						],
+						"variance_before": [
+							0.0014606043696403503,
+							0.0010501742362976074,
+							0.001971052959561348
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.21341198682785034,
+							0.22443215548992157,
+							0.13056844472885132
+						],
+						"mean_before": [
+							0.21341198682785034,
+							0.22443215548992157,
+							0.13056844472885132
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.006927669048309326,
+							0.004981290549039841,
+							0.009348804131150246
+						],
+						"variance_before": [
+							0.006927669048309326,
+							0.004981290549039841,
+							0.009348804131150246
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.18664805591106415,
+							0.20173729956150055,
+							0.09947743266820908
+						],
+						"mean_before": [
+							0.18664805591106415,
+							0.20173729956150055,
+							0.09947743266820908
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.00034765899181365967,
+							0.0002499297261238098,
+							0.00046915654093027115
+						],
+						"variance_before": [
+							0.00034765899181365967,
+							0.0002499297261238098,
+							0.00046915654093027115
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.19061213731765747,
+							0.20509889721870422,
+							0.10408265888690948
+						],
+						"mean_before": [
+							0.19061213731765747,
+							0.20509889721870422,
+							0.10408265888690948
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0014126971364021301,
+							0.0010157786309719086,
+							0.0019063940271735191
+						],
+						"variance_before": [
+							0.0014126971364021301,
+							0.0010157786309719086,
+							0.0019063940271735191
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.18678219616413116,
+							0.20185111463069916,
+							0.0996333584189415
+						],
+						"mean_before": [
+							0.18678219616413116,
+							0.20185111463069916,
+							0.0996333584189415
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.00038423389196395874,
+							0.0002762153744697571,
+							0.0005185035988688469
+						],
+						"variance_before": [
+							0.00038423389196395874,
+							0.0002762153744697571,
+							0.0005185035988688469
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.18955335021018982,
+							0.2042010873556137,
+							0.10285260528326035
+						],
+						"mean_before": [
+							0.18955335021018982,
+							0.2042010873556137,
+							0.10285260528326035
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0011312998831272125,
+							0.0008134469389915466,
+							0.0015266835689544678
+						],
+						"variance_before": [
+							0.0011312998831272125,
+							0.0008134469389915466,
+							0.0015266835689544678
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.18937449157238007,
+							0.20404942333698273,
+							0.10264470428228378
+						],
+						"mean_before": [
+							0.18937449157238007,
+							0.20404942333698273,
+							0.10264470428228378
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0010834895074367523,
+							0.0007790178060531616,
+							0.0014621755108237267
+						],
+						"variance_before": [
+							0.0010834895074367523,
+							0.0007790178060531616,
+							0.0014621755108237267
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.1994251012802124,
+							0.21257197856903076,
+							0.11432027816772461
+						],
+						"mean_before": [
+							0.1994251012802124,
+							0.21257197856903076,
+							0.11432027816772461
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0036677010357379913,
+							0.002637229859828949,
+							0.004949516616761684
+						],
+						"variance_before": [
+							0.0036677010357379913,
+							0.002637229859828949,
+							0.004949516616761684
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.18574270606040955,
+							0.20096905529499054,
+							0.09842544049024582
+						],
+						"mean_before": [
+							0.18574270606040955,
+							0.20096905529499054,
+							0.09842544049024582
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							9.973719716072083e-05,
+							7.20396637916565e-05,
+							0.00013482943177223206
+						],
+						"variance_before": [
+							9.973719716072083e-05,
+							7.20396637916565e-05,
+							0.00013482943177223206
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.22081676125526428,
+							0.23071110248565674,
+							0.1391703486442566
+						],
+						"mean_before": [
+							0.22081676125526428,
+							0.23071110248565674,
+							0.1391703486442566
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.008495118468999863,
+							0.006108373403549194,
+							0.011464102193713188
+						],
+						"variance_before": [
+							0.008495118468999863,
+							0.006108373403549194,
+							0.011464102193713188
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.18678218126296997,
+							0.20185112953186035,
+							0.0996333584189415
+						],
+						"mean_before": [
+							0.18678218126296997,
+							0.20185112953186035,
+							0.0996333584189415
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0003842450678348541,
+							0.00027619674801826477,
+							0.0005185045301914215
+						],
+						"variance_before": [
+							0.0003842450678348541,
+							0.00027619674801826477,
+							0.0005185045301914215
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.18988639116287231,
+							0.2044849395751953,
+							0.10323996096849442
+						],
+						"mean_before": [
+							0.18988639116287231,
+							0.2044849395751953,
+							0.10323996096849442
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.001220598816871643,
+							0.0008770562708377838,
+							0.0016467319801449776
+						],
+						"variance_before": [
+							0.001220598816871643,
+							0.0008770562708377838,
+							0.0016467319801449776
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.18823294341564178,
+							0.2030811458826065,
+							0.10131862759590149
+						],
+						"mean_before": [
+							0.18823294341564178,
+							0.2030811458826065,
+							0.10131862759590149
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0007772855460643768,
+							0.0005589164793491364,
+							0.001048920676112175
+						],
+						"variance_before": [
+							0.0007772855460643768,
+							0.0005589164793491364,
+							0.001048920676112175
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.19034908711910248,
+							0.2048759013414383,
+							0.10377716273069382
+						],
+						"mean_before": [
+							0.19034908711910248,
+							0.2048759013414383,
+							0.10377716273069382
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0013430751860141754,
+							0.000965651124715805,
+							0.0018123416230082512
+						],
+						"variance_before": [
+							0.0013430751860141754,
+							0.000965651124715805,
+							0.0018123416230082512
+						]
+					},
+					{
+						"holds": true,
+						"mean_after": [
+							0.19083423912525177,
+							0.20528706908226013,
+							0.10434043407440186
+						],
+						"mean_before": [
+							0.19083423912525177,
+							0.20528706908226013,
+							0.10434043407440186
+						],
+						"spatial_rms": 0.0,
+						"variance_after": [
+							0.0014713071286678314,
+							0.0010579675436019897,
+							0.001985585317015648
+						],
+						"variance_before": [
+							0.0014713071286678314,
+							0.0010579675436019897,
+							0.001985585317015648
+						]
+					}
+				],
+				"holds": true
+			},
+			"measured": {
+				"cost": 1080,
+				"coverage_rel": 0.13179000000000002,
+				"floor": 0.00398,
+				"part_shift": {
+					"bark": -0.07251,
+					"leaf": 0.07251
+				},
+				"picture": 0.12939
+			},
+			"miss": {
+				"cost_of_ceiling": 0.4049493813273341,
+				"judge": "drawn",
+				"picture_over": 4.366912500000001,
+				"px_over": 9,
+				"route": "kit",
+				"tier": 3
+			},
+			"not_taken": [
+				"IMPOSTOR: not offered -- rung 3 requires KIT (`required_routes`)",
+				"CROWN: (d) foliage not told from wood: 9 placed element(s) hold both foliage and wood -- a commission defect of plant/birch-clump, not a rung to hand-build (decisions/D-derive-3)",
+				"CROWN: the spec declares form.kind crown, and the hero hands over no crown (d missing) -- a claim the build refuses, a commission defect of plant/birch-clump",
+				"KIT: none holds at 0.0296 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 9 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.70), one pixel 0.08798 m; coverage changes +0.1318 against 0.1299 allowed (a one-pixel shrink all round)",
+				"KIT keep below 1: none holds from 1/2 to 0.0312; the nearest, keep 0.1681, cover 1.00: 159 pixel(s) differ at the drawn size at {} seed 314 (worst 0.53)",
+				"KIT at 4 pixels: none holds at 0.0296 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 9 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.70), one pixel 0.08798 m; coverage changes +0.1424 against 0.1299 allowed (a one-pixel shrink all round)",
+				"KIT at 4 pixels keep below 1: none holds from 1/2 to 0.0312; the nearest, keep 0.1681, cover 1.00: 159 pixel(s) differ at the drawn size at {} seed 314 (worst 0.53)"
+			],
+			"peak_mb": 1781.0,
+			"required": "kit",
+			"route": "kit",
+			"search_s": 44.5,
+			"searched": "search",
+			"surfaces": 2,
+			"surfaces_ceiling": 1,
+			"tolerance": 0.029629629629629627,
+			"verdict": {
+				"code": "80821ab87119e5ef",
+				"configurations": 45,
+				"holds": false,
+				"judge": "drawn",
+				"over": 9,
+				"tolerance": 0.0,
+				"unit": "pixels over",
+				"worst": 9
+			}
 		}
 	},
 	"source": {
-		"children": "4ef80061a1f373b1cf367a0988e11afb8ab64e09c99cb79912d435295ab1f839",
-		"deriver": "706e0ca8bad80244d739d2810c966111cb232688757bd427f64fa7c764c0537e",
-		"generator": "05cdf1d89ffebadcb9c0869de644e46c662f798f7b9ca534d913fdeb1c23fd94",
+		"children": "10cd799009f93678376c5ea79deb74a1eefc618c014149b224baeabf43b7a41f",
+		"deriver": "aa5858eb478146c660ed5f87659fc2c04d076c18099b1d533f7c64eb3f8f872b",
+		"generator": "6bd6a8c39a9ce08691329c77aca4409e89d62fb4a668e362f3b89093df48ab78",
 		"outside": [
 			{
 				"commit": "local",

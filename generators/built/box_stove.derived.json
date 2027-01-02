@@ -48,15 +48,15 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 17,
 				"trace": "built__box-stove#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 1,
+				"candidates": 39,
 				"trace": "built__box-stove#2.trace.jsonl"
 			},
 			"3": {
-				"candidates": 0,
+				"candidates": 26,
 				"trace": "built__box-stove#3.trace.jsonl"
 			}
 		}
@@ -68,7 +68,7 @@
 	"replay": {
 		"1": "1724ce5306a3752b324fc3db8920b867c28b286cf07d916aeec6e22c498f4bce",
 		"2": "731e4bf7a15fb09f11a8256fdabe550d7709faf1057bd48083cd94e8ed30e453",
-		"3": "04973aa39bfbed1e329c9a9116b24dac2a8dfa0f12ea18bc24d70756b756f3c9"
+		"3": "a5139a3e22081655908530b4bedc95e7030490d8827e990ace920c844deeda2e"
 	},
 	"rungs": {
 		"1": {
@@ -86,11 +86,11 @@
 					}
 				},
 				{
-					"cost": 5778.0,
+					"cost": 5778,
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00436,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.89888
 				}
@@ -112,7 +112,7 @@
 			"look_past": {
 				"beaten": false,
 				"first": "KIT (its own build at the rung's pixel, keeping fastener 0.031)",
-				"looked": 1.0,
+				"looked": 1,
 				"order": [
 					"kit",
 					"child",
@@ -134,15 +134,15 @@
 			},
 			"measured_of": 2,
 			"not_taken": [
-				"IMPOSTOR: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)",
+				"IMPOSTOR: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)",
 				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel, keeping fastener 0.031)) is 1 route(s), and the one looked at did not improve on it",
 				"REDUCE each group to its own cap, 0.25x the band's at the finest (0.899 kept) held at 5778, dearer than the 2666 taken"
 			],
-			"peak_mb": 353.0,
+			"peak_mb": 629.0,
 			"route": "kit",
-			"search_s": 18.5,
-			"searched": "recheck",
+			"search_s": 88.5,
+			"searched": "search",
 			"surfaces": 8,
 			"surfaces_ceiling": 8,
 			"verdict": {
@@ -163,11 +163,11 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 1972.0,
+					"cost": 1972,
 					"holds": false,
 					"judge": "drawn",
-					"picture": 0.0046,
-					"px_over": 2.0,
+					"picture": 0.004600000000000001,
+					"px_over": 2,
 					"route": "kit",
 					"value": 1.0
 				},
@@ -182,9 +182,9 @@
 				}
 			],
 			"chain_beaten": {
-				"cap": 0.00046296296296296,
+				"cap": 0.00046296296296296287,
 				"chain": "error",
-				"cost": 5772.0
+				"cost": 5772
 			},
 			"chains": {
 				"error": "lost",
@@ -206,7 +206,7 @@
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE to 0.700",
-				"looked": 0.0,
+				"looked": 0,
 				"order": [
 					"kit",
 					"child",
@@ -372,13 +372,13 @@
 				"REDUCE from rung 1, the derived band above: none holds at 0.0074 -- the finest tried (0.700) fails at {\"pipe_length_m\":2.6} seed 314: the picture changes at the drawn size: 3 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.92), one pixel 0.02474 m; the error ladder: none holds at 0.0074",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 2 across 3 record(s), never held (tools/derive-prior.py --form solid --band 2)"
 			],
-			"peak_mb": 321.0,
+			"peak_mb": 474.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 71.0
+				"reduce": 71
 			},
-			"search_s": 17.5,
-			"searched": "recheck",
+			"search_s": 82.0,
+			"searched": "search",
 			"surfaces": 5,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -386,7 +386,7 @@
 				"configurations": 5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.125
@@ -407,11 +407,11 @@
 					}
 				},
 				{
-					"cost": 4424.0,
+					"cost": 4424,
 					"holds": true,
 					"judge": "drawn",
-					"picture": 0.00862,
-					"px_over": 0.0,
+					"picture": 0.008620000000000001,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.7
 				}
@@ -433,7 +433,7 @@
 			"look_past": {
 				"beaten": false,
 				"first": "KIT (its own build at the rung's pixel, keeping fastener 0.031)",
-				"looked": 1.0,
+				"looked": 1,
 				"order": [
 					"kit",
 					"child",
@@ -569,6 +569,7 @@
 				],
 				"holds": true
 			},
+			"materials": "merged",
 			"measured": {
 				"cost": 1206,
 				"coverage_rel": -0.02942,
@@ -586,10 +587,10 @@
 				"REDUCE to 0.700 held at 4424, dearer than the 1206 taken",
 				"REDUCE to 0.700, carried from rung 2 held at 4424, dearer than the 1206 taken"
 			],
-			"peak_mb": 313.0,
+			"peak_mb": 474.0,
 			"route": "kit",
-			"search_s": 10.3,
-			"searched": "recheck",
+			"search_s": 69.60000000000001,
+			"searched": "search",
 			"surfaces": 5,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -606,7 +607,7 @@
 	},
 	"source": {
 		"deriver": "18a336b0f84e5b286f4d3252c5d60c7e87cb9712326e75094d18f6eb3f6948c1",
-		"generator": "32cf8025a7ea77db4e932afadbe8d6f9dd8109a3e42fc004234539382a1e57c5",
+		"generator": "d85984fb4bf91e5fec36fd002541b29e963ed00cc9de7147c65f74e3efe1ce17",
 		"outside": [
 			{
 				"commit": "local",

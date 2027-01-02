@@ -93,7 +93,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 19,
 				"trace": "built__mooring-ring#1.trace.jsonl"
 			}
 		}
@@ -114,16 +114,16 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.004030000000000001,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "kit",
 					"value": {}
 				},
 				{
-					"cost": 1486.0,
+					"cost": 1486,
 					"holds": true,
 					"judge": "drawn",
-					"picture": 0.0056,
-					"px_over": 0.0,
+					"picture": 0.005600000000000001,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.24009999999999992
 				}
@@ -133,8 +133,8 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
-				"pixel_m": 0.001297
+				"over": 0,
+				"pixel_m": 0.0013109999999999999
 			},
 			"error": 0.005201286112976888,
 			"fraction": 1.0,
@@ -144,7 +144,7 @@
 			"look_past": {
 				"beaten": false,
 				"first": "KIT (its own build at the rung's pixel)",
-				"looked": 1.0,
+				"looked": 1,
 				"order": [
 					"kit",
 					"child",
@@ -161,7 +161,11 @@
 				"cost": 1480,
 				"coverage_rel": -0.006620000000000001,
 				"floor": 0.004030000000000001,
-				"part_shift": {},
+				"part_shift": {
+					"iron": -0.0032300000000000002,
+					"setting": -0.00474,
+					"wear": 0.00685
+				},
 				"picture": 0.004030000000000001
 			},
 			"measured_of": 2,
@@ -170,10 +174,10 @@
 				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel)) is 1 route(s), and the one looked at did not improve on it",
 				"REDUCE to 0.240 held at 1486, dearer than the 1480 taken"
 			],
-			"peak_mb": 321.0,
+			"peak_mb": 372.0,
 			"route": "kit",
-			"search_s": 27.900000000000002,
-			"searched": "recheck",
+			"search_s": 90.30000000000001,
+			"searched": "search",
 			"surfaces": 3,
 			"surfaces_ceiling": 3,
 			"verdict": {
@@ -181,7 +185,7 @@
 				"configurations": 12,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.5
@@ -190,7 +194,7 @@
 	},
 	"source": {
 		"deriver": "18a336b0f84e5b286f4d3252c5d60c7e87cb9712326e75094d18f6eb3f6948c1",
-		"generator": "7bb6cedc84e1b6f998f4c0fcb8c0088be7acca0ca74c798f353cbd099361c783",
+		"generator": "e96131c8a8d3907c42285647bb337826655875aded0fdd2ff02562d318eda542",
 		"outside": [
 			{
 				"commit": "local",
