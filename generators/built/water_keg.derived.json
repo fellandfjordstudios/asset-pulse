@@ -51,7 +51,7 @@
 	],
 	"effort": "full",
 	"id": "built/water-keg",
-	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
+	"judge": "2cf9ed4eed4fae7de40ef0cb3169887947b8f30e1d68561dcb41f9753e691cc0",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -72,11 +72,11 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 1,
 				"trace": "built__water-keg#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 0,
+				"candidates": 8,
 				"trace": "built__water-keg#2.trace.jsonl"
 			}
 		}
@@ -110,7 +110,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.0045000000000000005,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.608982
 				}
@@ -126,7 +126,7 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.0012799999999999999
 			},
 			"error": 0.0033680016267903304,
@@ -141,7 +141,7 @@
 				"200:3": 0.00336800162679033,
 				"220:4": 0.00336800162679033
 			},
-			"judged": "6427c7566c8911910e1121dba91fbaee74e700a9dd7c4008623df81d1e853719",
+			"judged": "5e411d173931bd5c06b5329644e8bb1b22212ef91a97317b17394ce12bf8acf7",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE (every piece) each group to its own cap, 0.125x the band's at the finest (0.609 kept)",
@@ -160,18 +160,18 @@
 			},
 			"measured": {
 				"cost": 14048,
-				"coverage_rel": -0.00182,
-				"floor": 0.0045,
+				"coverage_rel": -0.0018200000000000002,
+				"floor": 0.0045000000000000005,
 				"part_shift": {
 					"binding": -0.0001,
 					"bung": -0.00054,
 					"eye": 2e-05,
-					"head": 0.00061,
+					"head": 0.0006100000000000001,
 					"hoop": -0.00093,
 					"rope": -0.00055,
 					"stave": 0.00118
 				},
-				"picture": 0.0045
+				"picture": 0.0045000000000000005
 			},
 			"measured_of": 1,
 			"not_taken": [
@@ -181,13 +181,13 @@
 				"REDUCE from rung 0 at {} seed 314: element 0's part 'stave' is 22 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 2 more groups)",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 311.0,
+			"peak_mb": 431.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 57.0
 			},
-			"search_s": 16.400000000000002,
-			"searched": "replay",
+			"search_s": 65.7,
+			"searched": "recheck",
 			"surfaces": 7,
 			"surfaces_ceiling": 7,
 			"verdict": {
@@ -202,7 +202,7 @@
 			}
 		},
 		"2": {
-			"atlas_bytes": 16777216.0,
+			"atlas_bytes": 16777216,
 			"atlas_profiles": {
 				"native-desktop": {
 					"budget_mb": 2048.0,
@@ -232,11 +232,11 @@
 					"picture": -1.0,
 					"px_over": null,
 					"route": "impostor",
-					"value": 16.0
+					"value": 16
 				}
 			],
 			"checked_at": 9,
-			"draw_calls": 1.0,
+			"draw_calls": 1,
 			"drawn": {
 				"excess": 0.4998,
 				"judge": "drawn",
@@ -245,7 +245,7 @@
 			"error": 0.013472006507161322,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "2d170e88e2a4919e49dfcb4e4f0dd1d503d482097a2f24dbd0357a51d2c0a5de",
+			"judged": "7e69805d36bbb5dff3eadbd18fb63ecb46483a0e4e6e52657bc7f13adc42b7ed",
 			"measured": {
 				"cost": 2,
 				"coverage_rel": 0.0,
@@ -257,14 +257,14 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 2, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 309.0,
+			"peak_mb": 438.0,
 			"route": "impostor",
-			"search_s": 5.7,
-			"searched": "replay",
+			"search_s": 22.6,
+			"searched": "recheck",
 			"source_pixel_scale": 4.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
-			"tiles": 16.0,
+			"tiles": 16,
 			"verdict": {
 				"code": "80821ab87119e5ef",
 				"configurations": 9,
@@ -278,7 +278,7 @@
 		}
 	},
 	"source": {
-		"deriver": "8203a33771738234184e254dcd4caa2de2fa5139c2f8a25fa6dbbeaa1590ef60",
+		"deriver": "18a336b0f84e5b286f4d3252c5d60c7e87cb9712326e75094d18f6eb3f6948c1",
 		"generator": "938778e7a56d1887172adaa836e8df763bb8c1b8095895adcafbae0993a97466",
 		"outside": [
 			{

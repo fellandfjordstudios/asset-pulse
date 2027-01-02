@@ -49,7 +49,7 @@
 	],
 	"effort": "full",
 	"id": "built/alcove",
-	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
+	"judge": "2cf9ed4eed4fae7de40ef0cb3169887947b8f30e1d68561dcb41f9753e691cc0",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -69,15 +69,15 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 1,
 				"trace": "built__alcove#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 0,
+				"candidates": 1,
 				"trace": "built__alcove#2.trace.jsonl"
 			},
 			"3": {
-				"candidates": 0,
+				"candidates": 4,
 				"trace": "built__alcove#3.trace.jsonl"
 			}
 		}
@@ -103,7 +103,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.0043100000000000005,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.16806999999999994
 				}
@@ -121,13 +121,13 @@
 				"excess": 0.25,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.0022589999999999997
 			},
 			"error": 0.001851851851851852,
 			"fraction": 0.16806999999999994,
 			"from_rung": 0,
-			"judged": "1ee4141b5a8cbfeec008e24a84a41606f5ca8f3e51cc808bf6b97dc1ffe30331",
+			"judged": "6f572fbc6e661b12d720392c00eceb1c72ec7fde95dc8eb4af5b84ef15528cab",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE to 0.168",
@@ -149,19 +149,19 @@
 				"coverage_rel": -0.00239,
 				"floor": 0.00932,
 				"part_shift": {},
-				"picture": 0.00431
+				"picture": 0.0043100000000000005
 			},
 			"measured_of": 1,
 			"not_taken": [
 				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 270.0,
+			"peak_mb": 558.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 5.0
 			},
-			"search_s": 0.8,
-			"searched": "replay",
+			"search_s": 23.3,
+			"searched": "recheck",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -186,7 +186,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.0054800000000000005,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.791111
 				}
@@ -201,13 +201,13 @@
 				"excess": 0.0625,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.009037
 			},
 			"error": 0.007407407407407408,
 			"fraction": 0.791111,
 			"from_rung": 1,
-			"judged": "4425e7421b97b4813617846911b63257f5196712c748a61bec9e1ffaefff1096",
+			"judged": "6e33b7a445189064a14ec30112770009d49fc2ed8d031c7272d2a7c0a022b4db",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE to its error cap 0.5x the band's (0.791 kept)",
@@ -229,20 +229,20 @@
 				"coverage_rel": -0.006,
 				"floor": 0.00932,
 				"part_shift": {},
-				"picture": 0.00548
+				"picture": 0.0054800000000000005
 			},
 			"measured_of": 1,
 			"not_taken": [
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 2 across 3 record(s), never held (tools/derive-prior.py --form solid --band 2)",
 				"CARRIED from rung 1, REDUCE to 0.168, carried from rung 1: none holds at 0.0074 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 1 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.58), one pixel 0.00904 m"
 			],
-			"peak_mb": 269.0,
+			"peak_mb": 552.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 5.0
 			},
-			"search_s": 0.8,
-			"searched": "replay",
+			"search_s": 10.4,
+			"searched": "recheck",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -257,7 +257,7 @@
 			}
 		},
 		"3": {
-			"atlas_bytes": 2359296.0,
+			"atlas_bytes": 2359296,
 			"atlas_profiles": {
 				"native-desktop": {
 					"budget_mb": 2048.0,
@@ -287,11 +287,11 @@
 					"picture": -1.0,
 					"px_over": null,
 					"route": "impostor",
-					"value": 16.0
+					"value": 16
 				}
 			],
 			"checked_at": 8,
-			"draw_calls": 1.0,
+			"draw_calls": 1,
 			"drawn": {
 				"excess": 0.28190000000000004,
 				"judge": "drawn",
@@ -300,7 +300,7 @@
 			"error": 0.02962962962962963,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "605f6d24250837eb94af8271d7b20cd0fbb354c34173a662552ec4c83c7792a3",
+			"judged": "34504a5636a438b186dc1c8350c01fcbd5c1834feb9c4709fa07cdc69a5bcdad",
 			"measured": {
 				"cost": 2,
 				"coverage_rel": 0.0,
@@ -312,13 +312,13 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 3, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 269.0,
+			"peak_mb": 552.0,
 			"route": "impostor",
-			"search_s": 0.4,
-			"searched": "replay",
+			"search_s": 3.4000000000000004,
+			"searched": "recheck",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
-			"tiles": 16.0,
+			"tiles": 16,
 			"verdict": {
 				"code": "80821ab87119e5ef",
 				"configurations": 8,
@@ -332,7 +332,7 @@
 		}
 	},
 	"source": {
-		"deriver": "8203a33771738234184e254dcd4caa2de2fa5139c2f8a25fa6dbbeaa1590ef60",
+		"deriver": "18a336b0f84e5b286f4d3252c5d60c7e87cb9712326e75094d18f6eb3f6948c1",
 		"generator": "9e75607d5fe3eeade24c23d6bc5a647f80940710ff7153e516701b1dad9a49f9"
 	}
 }

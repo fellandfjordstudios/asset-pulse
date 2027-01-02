@@ -55,7 +55,7 @@
 	],
 	"effort": "full",
 	"id": "built/painter",
-	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
+	"judge": "2cf9ed4eed4fae7de40ef0cb3169887947b8f30e1d68561dcb41f9753e691cc0",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -84,7 +84,7 @@
 				"trace": "built__painter#2.trace.jsonl"
 			},
 			"3": {
-				"candidates": 0,
+				"candidates": 16,
 				"trace": "built__painter#3.trace.jsonl"
 			}
 		}
@@ -134,24 +134,25 @@
 			"error": -1.0,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "a60b3ad4fa6094b29296c54511912029b31d1ea8e9df646e60f58c2981db671e",
+			"judged": "6dbe534a4d63abe84f8c410a0faf827d418f6b845cdc6e5c274cfd33293ea4db",
 			"measured": {
 				"cost": 52628,
 				"coverage_rel": 0.0,
-				"floor": 0.0,
+				"floor": 0.004,
 				"part_shift": {},
 				"picture": 0.0
 			},
+			"measured_of": 1,
 			"not_taken": [
 				"KIT: none holds at 0.0019 -- the finest tried (1.000) fails at {} seed 314: coverage changes -0.0192 against 0.0117 a derivation may change (its error read as a change of size)",
 				"REDUCE from rung 0: none holds at 0.0019 -- the finest tried (0.700) fails at {\"length_m\":6.0} seed 314: the picture changes at the drawn size: 1 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.52), one pixel 0.00190 m; the error ladder: none holds at 0.0019",
 				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)",
 				"THIN: built/painter does not declare `reads_density`"
 			],
-			"peak_mb": 434.0,
+			"peak_mb": 431.0,
 			"route": "rung0",
-			"search_s": 22.200000000000003,
-			"searched": "replay",
+			"search_s": 53.800000000000004,
+			"searched": "recheck",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"tolerance": 0.0018518518518518517,
@@ -199,7 +200,7 @@
 			"error": 0.007407407407407407,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "45bfc8411fe9a9a25585adc6e978e9110fc8c5b939da4477379f35acb06c0150",
+			"judged": "d0a0664c597f0241ad3046c1af7064263a962442a3891b63d4b82962b4e123f8",
 			"keep": {},
 			"look_past": {
 				"beaten": false,
@@ -219,7 +220,7 @@
 			},
 			"measured": {
 				"cost": 1802,
-				"coverage_rel": 0.0208,
+				"coverage_rel": 0.020800000000000003,
 				"floor": 0.004,
 				"part_shift": {},
 				"picture": 0.01195
@@ -231,11 +232,11 @@
 				"MERGED: not searched -- the look past the first that held (KIT (its own build at 2 of the band's pixels)) is 1 route(s), and the one looked at did not improve on it",
 				"REDUCE to 0.490 held at 25786, dearer than the 1802 taken"
 			],
-			"peak_mb": 435.0,
+			"peak_mb": 449.0,
 			"pixel_scale": 2.0,
 			"route": "kit",
-			"search_s": 8.4,
-			"searched": "replay",
+			"search_s": 25.200000000000003,
+			"searched": "recheck",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -250,7 +251,7 @@
 			}
 		},
 		"3": {
-			"atlas_bytes": 37748736.0,
+			"atlas_bytes": 37748736,
 			"atlas_profiles": {
 				"native-desktop": {
 					"budget_mb": 2048.0,
@@ -280,20 +281,20 @@
 					"picture": -1.0,
 					"px_over": null,
 					"route": "impostor",
-					"value": 32.0
+					"value": 32
 				}
 			],
 			"checked_at": 9,
-			"draw_calls": 1.0,
+			"draw_calls": 1,
 			"drawn": {
-				"excess": 0.3787,
+				"excess": 0.37870000000000004,
 				"judge": "drawn",
 				"why": "an impostor is judged at the drawn size, its frames blended"
 			},
 			"error": 0.029629629629629627,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "42aa2a8b560a846dd888c1886c7009a784bcc7e2eabfe864196d104ff9b108be",
+			"judged": "70bde43319b4930186530ecc590d4c6463b08037d0f69b25ce281d86957a693f",
 			"measured": {
 				"cost": 2,
 				"coverage_rel": 0.0,
@@ -305,14 +306,14 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 3, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 435.0,
+			"peak_mb": 457.0,
 			"route": "impostor",
-			"search_s": 8.200000000000001,
-			"searched": "replay",
+			"search_s": 71.9,
+			"searched": "recheck",
 			"source_pixel_scale": 32.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
-			"tiles": 32.0,
+			"tiles": 32,
 			"verdict": {
 				"code": "80821ab87119e5ef",
 				"configurations": 9,
@@ -326,7 +327,7 @@
 		}
 	},
 	"source": {
-		"deriver": "8203a33771738234184e254dcd4caa2de2fa5139c2f8a25fa6dbbeaa1590ef60",
+		"deriver": "18a336b0f84e5b286f4d3252c5d60c7e87cb9712326e75094d18f6eb3f6948c1",
 		"generator": "d5da764f7a7deab8c09ad3ecd8e0149281d84a0c7107aaf45b739ac162da079f",
 		"outside": [
 			{

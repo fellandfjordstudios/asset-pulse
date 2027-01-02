@@ -63,7 +63,7 @@
 	],
 	"effort": "full",
 	"id": "built/railed-footbridge",
-	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
+	"judge": "2cf9ed4eed4fae7de40ef0cb3169887947b8f30e1d68561dcb41f9753e691cc0",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -94,7 +94,7 @@
 				"trace": "built__railed-footbridge#2.trace.jsonl"
 			},
 			"3": {
-				"candidates": 0,
+				"candidates": 4,
 				"trace": "built__railed-footbridge#3.trace.jsonl"
 			}
 		}
@@ -134,7 +134,7 @@
 			"error": 0.001851851851851852,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "903fa2788c27dc396f2425aaccb3eb209fe2747d1423fe71389b4b6846843664",
+			"judged": "2232469f854920e94c8f04716f25961d91b551cbb2c2bfbcb9fa91733fa8b9e9",
 			"keep": {
 				"bolt": 0.03125
 			},
@@ -157,9 +157,9 @@
 			"measured": {
 				"cost": 2940,
 				"coverage_rel": 0.00385,
-				"floor": 0.0055,
+				"floor": 0.0055000000000000005,
 				"part_shift": {},
-				"picture": 0.0055
+				"picture": 0.0055000000000000005
 			},
 			"measured_of": 1,
 			"not_taken": [
@@ -168,10 +168,10 @@
 				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)",
 				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel, keeping bolt 0.031)) is 1 route(s), and the one looked at did not improve on it"
 			],
-			"peak_mb": 305.0,
+			"peak_mb": 398.0,
 			"route": "kit",
-			"search_s": 46.900000000000006,
-			"searched": "replay",
+			"search_s": 138.6,
+			"searched": "recheck",
 			"surfaces": 3,
 			"surfaces_ceiling": 3,
 			"verdict": {
@@ -210,7 +210,7 @@
 			"error": 0.007407407407407408,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "8081c85fb2bcfd4bda54e5a0cf9054b11ad6ef4611b23757f2ff4d97c4f5d29a",
+			"judged": "9325afa9234fa43f44a9fb872f60f6eba3f5acbc6fff772b9e0f63ce7c66476e",
 			"keep": {
 				"bolt": 0.03125
 			},
@@ -230,19 +230,19 @@
 			"measured": {
 				"cost": 1992,
 				"coverage_rel": 0.00385,
-				"floor": 0.0055,
+				"floor": 0.0055000000000000005,
 				"part_shift": {},
-				"picture": 0.0055
+				"picture": 0.0055000000000000005
 			},
 			"measured_of": 2,
 			"not_taken": [
 				"IMPOSTOR: not offered -- rung 2 requires KIT (`required_routes`)",
 				"KIT (its own build at 2 of the band's pixels, keeping bolt 0.031) held at 1992, the same cost as the route taken, found first"
 			],
-			"peak_mb": 305.0,
+			"peak_mb": 353.0,
 			"route": "kit",
-			"search_s": 48.7,
-			"searched": "replay",
+			"search_s": 106.4,
+			"searched": "recheck",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -257,7 +257,7 @@
 			}
 		},
 		"3": {
-			"atlas_bytes": 12845056.0,
+			"atlas_bytes": 12845056,
 			"atlas_profiles": {
 				"native-desktop": {
 					"budget_mb": 2048.0,
@@ -287,20 +287,20 @@
 					"picture": -1.0,
 					"px_over": null,
 					"route": "impostor",
-					"value": 16.0
+					"value": 16
 				}
 			],
 			"checked_at": 11,
-			"draw_calls": 1.0,
+			"draw_calls": 1,
 			"drawn": {
-				"excess": 0.4855,
+				"excess": 0.48550000000000004,
 				"judge": "drawn",
 				"why": "an impostor is judged at the drawn size, its frames blended"
 			},
 			"error": 0.02962962962962963,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "1b476dd666702952bebbe7f756d7c8993cf5805692b06d43d10415fa30cb934a",
+			"judged": "3cdf6a8d087b9e49ee2559ab39ae58038b51a08a3337d20a8c403358bc08530f",
 			"measured": {
 				"cost": 2,
 				"coverage_rel": 0.0,
@@ -312,14 +312,14 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 3, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 305.0,
+			"peak_mb": 399.0,
 			"route": "impostor",
-			"search_s": 32.9,
-			"searched": "replay",
+			"search_s": 89.7,
+			"searched": "recheck",
 			"source_pixel_scale": 32.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
-			"tiles": 16.0,
+			"tiles": 16,
 			"verdict": {
 				"code": "80821ab87119e5ef",
 				"configurations": 11,
@@ -334,7 +334,7 @@
 	},
 	"source": {
 		"children": "02cce3b2cec48673122a5e9406fa446ff7a72060ce0aa6a0e62bef3498455410",
-		"deriver": "8203a33771738234184e254dcd4caa2de2fa5139c2f8a25fa6dbbeaa1590ef60",
+		"deriver": "18a336b0f84e5b286f4d3252c5d60c7e87cb9712326e75094d18f6eb3f6948c1",
 		"generator": "1f49f86ece8f6f967afee3a840f2894aa8293db52a02ac725a9c50f44d3d34d2",
 		"outside": [
 			{

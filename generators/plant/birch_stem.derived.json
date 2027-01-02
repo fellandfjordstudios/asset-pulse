@@ -12,6 +12,42 @@
 		},
 		{
 			"params": {
+				"crook": 0.0
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"crook": 1.0
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"flare": 0.0
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"flare": 1.0
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"knots": 0.0
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"knots": 5.0
+			},
+			"seed": 314
+		},
+		{
+			"params": {
 				"length_m": 0.05
 			},
 			"seed": 314
@@ -69,7 +105,7 @@
 	],
 	"effort": "full",
 	"id": "plant/birch-stem",
-	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
+	"judge": "2cf9ed4eed4fae7de40ef0cb3169887947b8f30e1d68561dcb41f9753e691cc0",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -82,18 +118,24 @@
 			"structural",
 			"structural",
 			"structural",
+			"structural",
+			"structural",
+			"structural",
+			"structural",
+			"structural",
+			"structural",
 			"seed",
 			"seed"
 		],
-		"old_key_sets": 12,
-		"sampled": 12,
-		"sets": 12
+		"old_key_sets": 18,
+		"sampled": 18,
+		"sets": 18
 	},
 	"made_by": {
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 7,
 				"trace": "plant__birch-stem#1.trace.jsonl"
 			}
 		}
@@ -103,48 +145,48 @@
 		"seed": 314
 	},
 	"replay": {
-		"1": "2357d7766dd6e3102057926d626f9ca22478129b85f4f16a7f4265450e91651b"
+		"1": "c9e5671f01ddc51e06e2eb3c69ec6cc6120e2da9c5910c479b3495e298dcd29f"
 	},
 	"rungs": {
 		"1": {
 			"budget": 21336,
 			"candidates": [
 				{
-					"cost": 150,
+					"cost": 554,
 					"holds": true,
 					"judge": "drawn",
-					"picture": 0.0039900000000000005,
-					"px_over": 0.0,
+					"picture": 0.006810000000000001,
+					"px_over": 0,
 					"route": "kit",
 					"value": {}
 				},
 				{
-					"cost": 146.0,
-					"holds": false,
+					"cost": 896,
+					"holds": true,
 					"judge": "drawn",
-					"picture": 0.15162,
-					"px_over": 0.0,
+					"picture": 0.05092000000000001,
+					"px_over": 0,
 					"route": "reduce",
-					"value": 0.7
+					"value": 0.976035
 				}
 			],
-			"checked_at": 12,
+			"checked_at": 18,
 			"drawn": {
-				"excess": 0.0625,
+				"excess": 0.25,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
-				"pixel_m": 0.007378
+				"over": 0,
+				"pixel_m": 0.00739
 			},
 			"error": 0.001851851851851852,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "b120a8788e9783ac3c46d609afb01af09303f6ba6a12187e332bfe8c969694dd",
+			"judged": "4f250ef7bb8b4b60bfc3e575189665b38ee676e237e146e7b27ae40fa224a0dc",
 			"keep": {},
 			"look_past": {
 				"beaten": false,
 				"first": "KIT (its own build at the rung's pixel)",
-				"looked": 1.0,
+				"looked": 1,
 				"order": [
 					"kit",
 					"child",
@@ -158,39 +200,40 @@
 				]
 			},
 			"measured": {
-				"cost": 150,
-				"coverage_rel": 0.00703,
-				"floor": 0.00399,
+				"cost": 554,
+				"coverage_rel": -0.00738,
+				"floor": 0.0039900000000000005,
 				"part_shift": {},
-				"picture": 0.00399
+				"picture": 0.006810000000000001
 			},
-			"measured_of": 1,
+			"measured_of": 2,
 			"not_taken": [
-				"REDUCE from rung 0: none holds at 0.0019 -- the finest tried (0.700) fails at {\"basal_diameter_m\":0.002} seed 314: coverage changes -0.0442 against 0.0232 allowed (a one-pixel shrink all round); the error ladder: none holds at 0.0019",
+				"REDUCE from rung 0 at {\"knots\":5.0} seed 314: element 0's part 'body' is 13 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)",
-				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel)) is 1 route(s), and the one looked at did not improve on it"
+				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel)) is 1 route(s), and the one looked at did not improve on it",
+				"REDUCE (every piece) to its error cap 0.0625x the band's (0.976 kept) held at 896, dearer than the 554 taken"
 			],
-			"peak_mb": 285.0,
+			"peak_mb": 717.0,
 			"route": "kit",
-			"search_s": 0.30000000000000004,
-			"searched": "replay",
+			"search_s": 108.5,
+			"searched": "search",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
 				"code": "80821ab87119e5ef",
-				"configurations": 12,
+				"configurations": 18,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
-				"worst": 0.0625
+				"worst": 0.25
 			}
 		}
 	},
 	"source": {
-		"deriver": "8203a33771738234184e254dcd4caa2de2fa5139c2f8a25fa6dbbeaa1590ef60",
-		"generator": "74abf37a9f1bd7bcabf61b72723a8c8d7d1d21550ef68b6c0b5865e0d3f52cb5",
+		"deriver": "18a336b0f84e5b286f4d3252c5d60c7e87cb9712326e75094d18f6eb3f6948c1",
+		"generator": "aa31a25faab6fbebfe853aa46151a132a0b30003587aa7a9a6ee80715fa65bce",
 		"outside": [
 			{
 				"commit": "local",

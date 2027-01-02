@@ -7,7 +7,7 @@
 	],
 	"effort": "full",
 	"id": "built/serving-board",
-	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
+	"judge": "2cf9ed4eed4fae7de40ef0cb3169887947b8f30e1d68561dcb41f9753e691cc0",
 	"keyed_on": {
 		"moves": [
 			"probe"
@@ -20,7 +20,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 10,
 				"trace": "built__serving-board#1.trace.jsonl"
 			}
 		}
@@ -40,11 +40,11 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 256.0,
+					"cost": 256,
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00406,
-					"px_over": null,
+					"px_over": 0,
 					"route": "kit",
 					"value": {}
 				},
@@ -53,15 +53,15 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00406,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.48999999999999994
 				}
 			],
 			"chain_beaten": {
-				"cap": 0.00405212695723211,
+				"cap": 0.004052126957232116,
 				"chain": "error",
-				"cost": 202.0
+				"cost": 202
 			},
 			"chains": {
 				"error": "lost"
@@ -71,17 +71,17 @@
 				"excess": 0.0,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.001297
 			},
 			"error": 0.004052126957232116,
 			"fraction": 0.48999999999999994,
 			"from_rung": 0,
-			"judged": "3faa598792cc623b3e4a11bbf868e45c54272c6183d551a733369ee9aaf28c2d",
+			"judged": "8042d71348154e721334ab44d6bcc161bca7d59a221d88077afc916cab177a52",
 			"look_past": {
 				"beaten": true,
 				"first": "KIT (its own build at the rung's pixel)",
-				"looked": 1.0,
+				"looked": 1,
 				"order": [
 					"kit",
 					"child",
@@ -99,24 +99,24 @@
 				"coverage_rel": -0.00725,
 				"floor": 0.00406,
 				"part_shift": {
-					"board": -0.00035,
-					"end_grain": 0.00035
+					"board": -0.00035000000000000005,
+					"end_grain": 0.00035000000000000005
 				},
 				"picture": 0.00406
 			},
 			"measured_of": 2,
 			"not_taken": [
-				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)",
+				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)",
 				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel)) is 1 route(s)",
 				"KIT (its own build at the rung's pixel) held at 256, dearer than the 202 taken"
 			],
-			"peak_mb": 286.0,
+			"peak_mb": 303.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 2.0
+				"reduce": 2
 			},
-			"search_s": 0.2,
-			"searched": "replay",
+			"search_s": 13.4,
+			"searched": "search",
 			"surfaces": 2,
 			"surfaces_ceiling": 2,
 			"verdict": {
@@ -124,7 +124,7 @@
 				"configurations": 1,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.0
@@ -132,8 +132,8 @@
 		}
 	},
 	"source": {
-		"deriver": "8203a33771738234184e254dcd4caa2de2fa5139c2f8a25fa6dbbeaa1590ef60",
-		"generator": "856128cd78f28defbc10b92bbb3b2787727383e2e4acb4bf9d3f86cb5c04fb8d",
+		"deriver": "18a336b0f84e5b286f4d3252c5d60c7e87cb9712326e75094d18f6eb3f6948c1",
+		"generator": "baab1e1296bb4f50dd6a6c146564457de2b1142cc350b71f4f8b08f5659f1341",
 		"outside": [
 			{
 				"commit": "local",

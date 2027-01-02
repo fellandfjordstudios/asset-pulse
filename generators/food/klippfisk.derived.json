@@ -33,7 +33,7 @@
 	],
 	"effort": "full",
 	"id": "food/klippfisk",
-	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
+	"judge": "2cf9ed4eed4fae7de40ef0cb3169887947b8f30e1d68561dcb41f9753e691cc0",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -51,11 +51,11 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 1,
 				"trace": "food__klippfisk#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 0,
+				"candidates": 16,
 				"trace": "food__klippfisk#2.trace.jsonl"
 			}
 		}
@@ -89,7 +89,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.004070000000000001,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.281368
 				}
@@ -104,14 +104,14 @@
 				"excess": 0.25,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.001297
 			},
 			"error": 0.0025933612526285546,
 			"every_piece": true,
 			"fraction": 0.281368,
 			"from_rung": 0,
-			"judged": "586917c834d655c64cbdd0b86e8c9618510d0d160d31f3f6c8d1add38c6feb0c",
+			"judged": "a4fff0b9c8b174ffae00b00d36da428547c4094d36502e5603833c910f7b59e6",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE (every piece) to its error cap 0.25x the band's (0.281 kept)",
@@ -131,14 +131,14 @@
 			"measured": {
 				"cost": 15002,
 				"coverage_rel": -0.00022,
-				"floor": 0.00435,
+				"floor": 0.004350000000000001,
 				"part_shift": {
 					"flesh": 0.00427,
-					"salt": -0.00065,
-					"skin": -0.00407,
-					"tail": 0.00028
+					"salt": -0.0006500000000000001,
+					"skin": -0.004070000000000001,
+					"tail": 0.00028000000000000003
 				},
-				"picture": 0.00407
+				"picture": 0.004070000000000001
 			},
 			"measured_of": 1,
 			"not_taken": [
@@ -148,13 +148,13 @@
 				"REDUCE from rung 0 at {} seed 314: element 0's part 'flesh' is 46 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 1 more groups)",
 				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 349.0,
+			"peak_mb": 443.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 173.0
 			},
-			"search_s": 56.7,
-			"searched": "replay",
+			"search_s": 135.5,
+			"searched": "recheck",
 			"surfaces": 4,
 			"surfaces_ceiling": 4,
 			"verdict": {
@@ -169,7 +169,7 @@
 			}
 		},
 		"2": {
-			"atlas_bytes": 67108864.0,
+			"atlas_bytes": 67108864,
 			"atlas_profiles": {
 				"native-desktop": {
 					"budget_mb": 2048.0,
@@ -199,11 +199,11 @@
 					"picture": -1.0,
 					"px_over": null,
 					"route": "impostor",
-					"value": 32.0
+					"value": 32
 				}
 			],
 			"checked_at": 6,
-			"draw_calls": 1.0,
+			"draw_calls": 1,
 			"drawn": {
 				"excess": 0.4309,
 				"judge": "drawn",
@@ -212,7 +212,7 @@
 			"error": 0.010373445010514218,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "0c43a9703bc4158a04435ac35f8e11749a78a98c507ec69d63aba06741b215ad",
+			"judged": "4aacfe8d918434602e92c6467a886899b91e6a332a32ed38a8ad33c2ac65b278",
 			"measured": {
 				"cost": 2,
 				"coverage_rel": 0.0,
@@ -224,14 +224,14 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 2, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 346.0,
+			"peak_mb": 445.0,
 			"route": "impostor",
-			"search_s": 13.3,
-			"searched": "replay",
+			"search_s": 66.4,
+			"searched": "recheck",
 			"source_pixel_scale": 8.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
-			"tiles": 32.0,
+			"tiles": 32,
 			"verdict": {
 				"code": "80821ab87119e5ef",
 				"configurations": 6,
@@ -245,7 +245,7 @@
 		}
 	},
 	"source": {
-		"deriver": "8203a33771738234184e254dcd4caa2de2fa5139c2f8a25fa6dbbeaa1590ef60",
+		"deriver": "18a336b0f84e5b286f4d3252c5d60c7e87cb9712326e75094d18f6eb3f6948c1",
 		"generator": "43c3414b9ee5b35195f54a6f881df12dee9fc565f6f3514fc9968072651ea186",
 		"outside": [
 			{

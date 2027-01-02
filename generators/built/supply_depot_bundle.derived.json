@@ -25,7 +25,7 @@
 	],
 	"effort": "full",
 	"id": "built/supply-depot-bundle",
-	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
+	"judge": "2cf9ed4eed4fae7de40ef0cb3169887947b8f30e1d68561dcb41f9753e691cc0",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -41,11 +41,11 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 1,
 				"trace": "built__supply-depot-bundle#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 0,
+				"candidates": 1,
 				"trace": "built__supply-depot-bundle#2.trace.jsonl"
 			},
 			"3": {
@@ -61,7 +61,7 @@
 	"replay": {
 		"1": "71360ce8906edb0fabce0c7c70b8cb745e0ec730aba339746849a10c4f88956e",
 		"2": "ee9023027d8ddb73e1000f583fe7d83501666dbb8fb9a12cec7c63f9647cd138",
-		"3": "abb018f145dddd6288594fa78ef9051366b39839680387d81ff6bc1067af5ee5"
+		"3": "5fb5a225e1207416f2f9bf87a473e3abc75e988a614c2b1367b175435b83ebb3"
 	},
 	"rungs": {
 		"1": {
@@ -84,7 +84,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.0044,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.123233
 				}
@@ -104,14 +104,14 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.001297
 			},
 			"error": 0.0019125083737223606,
 			"every_piece": true,
 			"fraction": 0.123233,
 			"from_rung": 0,
-			"judged": "054e06064255e62755a584c4466ded87d0d38c92a12a3d5cc573afa9cdfa1fa3",
+			"judged": "57e120218e80c3430c76b994536d932dd15a1a01824628087c45423fedfdbdd2",
 			"look_past": {
 				"beaten": true,
 				"first": "KIT (its own build at the rung's pixel)",
@@ -130,7 +130,7 @@
 			},
 			"measured": {
 				"cost": 3836,
-				"coverage_rel": -0.00073,
+				"coverage_rel": -0.0007300000000000001,
 				"floor": 0.0044,
 				"part_shift": {
 					"bundle": -3.0000000000000004e-05,
@@ -146,13 +146,13 @@
 				"MERGED: not searched -- the look past the first that held (KIT (its own build at the rung's pixel)) is 1 route(s)",
 				"KIT (its own build at the rung's pixel) held at 24258, dearer than the 3836 taken"
 			],
-			"peak_mb": 324.0,
+			"peak_mb": 456.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 3.0
 			},
-			"search_s": 13.5,
-			"searched": "replay",
+			"search_s": 45.6,
+			"searched": "recheck",
 			"surfaces": 3,
 			"surfaces_ceiling": 3,
 			"verdict": {
@@ -186,7 +186,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.0044,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.3429999999999999
 				}
@@ -204,14 +204,14 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.005187
 			},
 			"error": 0.0076500334948894425,
 			"every_piece": true,
 			"fraction": 0.3429999999999999,
 			"from_rung": 1,
-			"judged": "2318331a2da1a9ac805ec52c7cdbda767e8e85ec017ff177567f05d4cfe17b6a",
+			"judged": "71053a87fa8ec26f5ba408b4ec32b70a8717291c3f236d972ac5f3ec0e551bcc",
 			"look_past": {
 				"beaten": true,
 				"first": "KIT (its own build at 2 of the band's pixels)",
@@ -229,30 +229,30 @@
 				]
 			},
 			"material_transfer": {
-				"checked_at": 4.0,
+				"checked_at": 4,
 				"checks": [
 					{
 						"holds": true,
 						"mean_after": [
-							0.1403900980949402,
+							0.14039009809494019,
 							0.1177721619606018,
 							0.07287539541721344
 						],
 						"mean_before": [
-							0.1403900980949402,
+							0.14039009809494019,
 							0.1177721619606018,
 							0.07287539541721344
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.00146444141864776,
-							0.00121334288269281,
-							0.00065345223993062
+							0.0014644414186477661,
+							0.0012133428826928139,
+							0.0006534522399306297
 						],
 						"variance_before": [
-							0.00146444141864776,
-							0.00121334288269281,
-							0.00065345223993062
+							0.0014644414186477661,
+							0.0012133428826928139,
+							0.0006534522399306297
 						]
 					},
 					{
@@ -269,38 +269,38 @@
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.00138243474066257,
-							0.00114271417260169,
-							0.00061111943796277
+							0.0013824347406625748,
+							0.0011427141726016998,
+							0.0006111194379627705
 						],
 						"variance_before": [
-							0.00138243474066257,
-							0.00114271417260169,
-							0.00061111943796277
+							0.0013824347406625748,
+							0.0011427141726016998,
+							0.0006111194379627705
 						]
 					},
 					{
 						"holds": true,
 						"mean_after": [
 							0.14054246246814728,
-							0.11785562336444856,
+							0.11785562336444855,
 							0.07283946871757507
 						],
 						"mean_before": [
 							0.14054246246814728,
-							0.11785562336444856,
+							0.11785562336444855,
 							0.07283946871757507
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.00140909850597381,
-							0.00116601213812828,
-							0.00062552839517593
+							0.001409098505973816,
+							0.0011660121381282806,
+							0.0006255283951759338
 						],
 						"variance_before": [
-							0.00140909850597381,
-							0.00116601213812828,
-							0.00062552839517593
+							0.001409098505973816,
+							0.0011660121381282806,
+							0.0006255283951759338
 						]
 					},
 					{
@@ -317,14 +317,14 @@
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.00145465321838855,
-							0.00120798777788877,
-							0.00065207388252019
+							0.0014546532183885574,
+							0.0012079877778887749,
+							0.0006520738825201988
 						],
 						"variance_before": [
-							0.00145465321838855,
-							0.00120798777788877,
-							0.00065207388252019
+							0.0014546532183885574,
+							0.0012079877778887749,
+							0.0006520738825201988
 						]
 					}
 				],
@@ -336,9 +336,9 @@
 				"coverage_rel": -0.00406,
 				"floor": 0.0044,
 				"part_shift": {
-					"bundle": 0.00745,
+					"bundle": 0.007450000000000001,
 					"bundle_ink": 6.000000000000001e-05,
-					"bundle_seam": -0.00749
+					"bundle_seam": -0.007490000000000001
 				},
 				"picture": 0.0044
 			},
@@ -352,13 +352,13 @@
 				"KIT (its own build at 2 of the band's pixels) held at 6408, dearer than the 1374 taken",
 				"REDUCE (every piece) to its error cap 0.125x the band's (0.123 kept), carried from rung 1 held at 3836, dearer than the 1374 taken"
 			],
-			"peak_mb": 322.0,
+			"peak_mb": 457.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 3.0
 			},
-			"search_s": 13.600000000000001,
-			"searched": "replay",
+			"search_s": 54.6,
+			"searched": "recheck",
 			"surfaces": 2,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -403,7 +403,7 @@
 			"error": 0.03060013397955777,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "b6b9816f606568e50341338ec9db5962e38cdfbeab98d92ae8a0d6b8005a9298",
+			"judged": "f787a48a05172df89f7ef6a8fb960e8bd0cefa5bd67981beb50e9be4a7dcd4df",
 			"keep": {},
 			"look_past": {
 				"beaten": false,
@@ -520,7 +520,6 @@
 				],
 				"holds": true
 			},
-			"materials": "merged",
 			"measured": {
 				"cost": 168,
 				"coverage_rel": -0.06411,
@@ -537,10 +536,10 @@
 				"KIT (its own build at the rung's pixel), carried from rung 1 held at 24258, dearer than the 168 taken",
 				"KIT (its own build at the rung's pixel), carried from rung 2 held at 9546, dearer than the 168 taken"
 			],
-			"peak_mb": 322.0,
+			"peak_mb": 457.0,
 			"pixel_scale": 4.0,
 			"route": "kit",
-			"search_s": 31.8,
+			"search_s": 28.700000000000003,
 			"searched": "recheck",
 			"surfaces": 2,
 			"surfaces_ceiling": 1,
@@ -557,7 +556,7 @@
 		}
 	},
 	"source": {
-		"deriver": "8203a33771738234184e254dcd4caa2de2fa5139c2f8a25fa6dbbeaa1590ef60",
+		"deriver": "18a336b0f84e5b286f4d3252c5d60c7e87cb9712326e75094d18f6eb3f6948c1",
 		"generator": "a8fbdece5c32905afe7a8dbccbf31b3299a96155d20c621688fd7b1bca857a57",
 		"outside": [
 			{

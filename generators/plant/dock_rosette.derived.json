@@ -195,7 +195,7 @@
 	],
 	"effort": "full",
 	"id": "plant/dock-rosette",
-	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
+	"judge": "2cf9ed4eed4fae7de40ef0cb3169887947b8f30e1d68561dcb41f9753e691cc0",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -240,7 +240,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 1,
 				"trace": "plant__dock-rosette#1.trace.jsonl"
 			}
 		}
@@ -264,7 +264,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.004710000000000001,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.992268
 				}
@@ -280,7 +280,7 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.000985
 			},
 			"error": 0.001851851851851852,
@@ -290,7 +290,7 @@
 			"group_caps": {
 				"19:2": 0.00092592592592592
 			},
-			"judged": "a6a80989ee021ad8689ec00f44936fb67079ef837f0d6cd1e2382b819b8e67fc",
+			"judged": "12d423660a09c3953c352c2a048b01f5251943b979e1c6b84e989db3447df28c",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE (every piece) each group to its own cap, 0.25x the band's at the finest (0.992 kept)",
@@ -309,14 +309,14 @@
 			},
 			"measured": {
 				"cost": 10776,
-				"coverage_rel": -0.00348,
+				"coverage_rel": -0.0034800000000000005,
 				"floor": 0.00487,
 				"part_shift": {
 					"leaf": 0.00283,
 					"midrib": -0.00051,
 					"stalk": -0.00237
 				},
-				"picture": 0.00471
+				"picture": 0.004710000000000001
 			},
 			"measured_of": 1,
 			"not_taken": [
@@ -324,14 +324,14 @@
 				"REDUCE from rung 0 at {} seed 314: element 16's part 'stalk' is 89 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 5 more groups)",
 				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 325.0,
+			"peak_mb": 1348.0,
 			"route": "reduce",
 			"routes": {
 				"carry": 16.0,
 				"reduce": 22.0
 			},
-			"search_s": 21.900000000000002,
-			"searched": "replay",
+			"search_s": 154.8,
+			"searched": "recheck",
 			"surfaces": 3,
 			"surfaces_ceiling": 3,
 			"verdict": {
@@ -347,7 +347,7 @@
 		}
 	},
 	"source": {
-		"deriver": "8203a33771738234184e254dcd4caa2de2fa5139c2f8a25fa6dbbeaa1590ef60",
+		"deriver": "18a336b0f84e5b286f4d3252c5d60c7e87cb9712326e75094d18f6eb3f6948c1",
 		"generator": "c848830cfaac058230531288621bbd7c0d1007c909aefe2ba69190c154130853"
 	}
 }

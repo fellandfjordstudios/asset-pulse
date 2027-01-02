@@ -34,7 +34,7 @@
 	],
 	"effort": "full",
 	"id": "built/marker-buoy",
-	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
+	"judge": "2cf9ed4eed4fae7de40ef0cb3169887947b8f30e1d68561dcb41f9753e691cc0",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -51,11 +51,11 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 1,
 				"trace": "built__marker-buoy#1.trace.jsonl"
 			},
 			"3": {
-				"candidates": 0,
+				"candidates": 7,
 				"trace": "built__marker-buoy#3.trace.jsonl"
 			}
 		}
@@ -91,7 +91,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00398,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.67199
 				}
@@ -107,7 +107,7 @@
 				"excess": 0.4375,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.003263
 			},
 			"error": 0.0018518518518518517,
@@ -119,7 +119,7 @@
 				"6:6": 0.00046296296296296,
 				"7:8": 0.00046296296296296
 			},
-			"judged": "330b9905e2d6cd9ddc897d961f5db7076980a07bb910392ce198fb325e441366",
+			"judged": "faa3a9835d9bdc9304274aecd6aa8e0c768bdadaa65e5f84c8c573f8ddaf34d9",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE (every piece) each group to its own cap, 0.125x the band's at the finest (0.672 kept)",
@@ -161,13 +161,13 @@
 				"REDUCE from rung 0 at {\"extent_m\":1.8} seed 314: element 3's part 'iron' is 121 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 1 more groups)",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 316.0,
+			"peak_mb": 445.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 88.0
 			},
-			"search_s": 16.6,
-			"searched": "replay",
+			"search_s": 53.800000000000004,
+			"searched": "recheck",
 			"surfaces": 9,
 			"surfaces_ceiling": 9,
 			"verdict": {
@@ -182,7 +182,7 @@
 			}
 		},
 		"3": {
-			"atlas_bytes": 9437184.0,
+			"atlas_bytes": 9437184,
 			"atlas_profiles": {
 				"native-desktop": {
 					"budget_mb": 2048.0,
@@ -212,20 +212,20 @@
 					"picture": -1.0,
 					"px_over": null,
 					"route": "impostor",
-					"value": 12.0
+					"value": 12
 				}
 			],
 			"checked_at": 5,
-			"draw_calls": 1.0,
+			"draw_calls": 1,
 			"drawn": {
-				"excess": 0.479,
+				"excess": 0.47900000000000004,
 				"judge": "drawn",
 				"why": "an impostor is judged at the drawn size, its frames blended"
 			},
 			"error": 0.029629629629629627,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "690eb606b99dd2b23749e233349d8673f291c9318826579a5f9284fa1d79ed21",
+			"judged": "ed2816b64dbfde32498dc8fbee00c2490ab81f321bcc379a443838ca1356ad79",
 			"measured": {
 				"cost": 2,
 				"coverage_rel": 0.0,
@@ -237,14 +237,14 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 3, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 313.0,
+			"peak_mb": 445.0,
 			"route": "impostor",
-			"search_s": 6.0,
-			"searched": "replay",
+			"search_s": 21.900000000000002,
+			"searched": "recheck",
 			"source_pixel_scale": 8.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
-			"tiles": 12.0,
+			"tiles": 12,
 			"verdict": {
 				"code": "80821ab87119e5ef",
 				"configurations": 5,
@@ -258,7 +258,7 @@
 		}
 	},
 	"source": {
-		"deriver": "8203a33771738234184e254dcd4caa2de2fa5139c2f8a25fa6dbbeaa1590ef60",
+		"deriver": "18a336b0f84e5b286f4d3252c5d60c7e87cb9712326e75094d18f6eb3f6948c1",
 		"generator": "df45929ded6d51d451d95596c6c81e82c6082f1eb654ef14db9db34b25abced1",
 		"outside": [
 			{

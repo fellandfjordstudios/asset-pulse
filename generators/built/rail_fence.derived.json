@@ -39,7 +39,7 @@
 	],
 	"effort": "full",
 	"id": "built/rail-fence",
-	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
+	"judge": "2cf9ed4eed4fae7de40ef0cb3169887947b8f30e1d68561dcb41f9753e691cc0",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -58,15 +58,15 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 1,
 				"trace": "built__rail-fence#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 0,
+				"candidates": 1,
 				"trace": "built__rail-fence#2.trace.jsonl"
 			},
 			"3": {
-				"candidates": 0,
+				"candidates": 4,
 				"trace": "built__rail-fence#3.trace.jsonl"
 			}
 		}
@@ -101,7 +101,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00457,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.374204
 				}
@@ -122,7 +122,7 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.0036079999999999997
 			},
 			"error": 0.0018518518518518521,
@@ -132,7 +132,7 @@
 				"2:1": 0.0037037037037037,
 				"3:1": 0.0037037037037037
 			},
-			"judged": "fbf0a11ad0026b1da453d332ecdc485fed083f6bc11ee6f5a5bbbb0b3f7305e9",
+			"judged": "9ab7d043f67661095a2e4a9195fc90a3dd4e453f8704a9b1544ebe493c057bbb",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE each group to its own cap, 1.0x the band's at the finest (0.374 kept)",
@@ -154,9 +154,9 @@
 				"coverage_rel": -0.00525,
 				"floor": 0.00457,
 				"part_shift": {
-					"cut": 0.00066,
+					"cut": 0.0006600000000000001,
 					"post": 0.00368,
-					"rail": -0.00122,
+					"rail": -0.0012200000000000002,
 					"snow": 0.00425,
 					"split": -0.00945
 				},
@@ -168,13 +168,13 @@
 				"KIT: none holds at 0.0019 -- the finest tried (1.000) fails at {} seed 314: the picture changes at the drawn size: 23 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.55), one pixel 0.00361 m",
 				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 287.0,
+			"peak_mb": 487.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 14.0
 			},
-			"search_s": 1.4000000000000001,
-			"searched": "replay",
+			"search_s": 21.1,
+			"searched": "recheck",
 			"surfaces": 5,
 			"surfaces_ceiling": 5,
 			"verdict": {
@@ -217,7 +217,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.007850000000000001,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.24009999999999992
 				}
@@ -236,13 +236,13 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.01443
 			},
 			"error": 0.0074074074074074086,
 			"fraction": 0.24009999999999992,
 			"from_rung": 1,
-			"judged": "5ba2d5ceb71d2c4b78a7a2e00e941eba31066d3c3ff88c31e2d6b68651abb45a",
+			"judged": "aebcd41ef8423cf8489b9b4e01a242d62ff201c13e587823eaf4906c72211cef",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE to 0.240",
@@ -260,7 +260,7 @@
 				]
 			},
 			"material_transfer": {
-				"checked_at": 7.0,
+				"checked_at": 7,
 				"checks": [
 					{
 						"holds": true,
@@ -348,14 +348,14 @@
 						],
 						"spatial_rms": 0.0,
 						"variance_after": [
-							0.00133184157311916,
-							0.0003878497518599,
-							9.742064867168664e-05
+							0.0013318415731191635,
+							0.00038784975185990334,
+							9.742064867168665e-05
 						],
 						"variance_before": [
-							0.00133184157311916,
-							0.0003878497518599,
-							9.742064867168664e-05
+							0.0013318415731191635,
+							0.00038784975185990334,
+							9.742064867168665e-05
 						]
 					},
 					{
@@ -440,12 +440,12 @@
 				"floor": 0.00457,
 				"part_shift": {
 					"cut": 0.00215,
-					"post": 0.011,
-					"rail": 0.0073,
+					"post": 0.011000000000000001,
+					"rail": 0.007300000000000001,
 					"snow": -0.00783,
 					"split": -0.01904
 				},
-				"picture": 0.00785
+				"picture": 0.007850000000000001
 			},
 			"measured_of": 2,
 			"not_taken": [
@@ -472,13 +472,13 @@
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 2 across 3 record(s), never held (tools/derive-prior.py --form solid --band 2)",
 				"REDUCE each group to its own cap, 0.25x the band's at the finest (0.374 kept), carried from rung 1 held at 940, dearer than the 570 taken"
 			],
-			"peak_mb": 286.0,
+			"peak_mb": 492.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 14.0
 			},
-			"search_s": 2.3000000000000003,
-			"searched": "replay",
+			"search_s": 14.8,
+			"searched": "recheck",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -493,7 +493,7 @@
 			}
 		},
 		"3": {
-			"atlas_bytes": 4194304.0,
+			"atlas_bytes": 4194304,
 			"atlas_profiles": {
 				"native-desktop": {
 					"budget_mb": 2048.0,
@@ -523,11 +523,11 @@
 					"picture": -1.0,
 					"px_over": null,
 					"route": "impostor",
-					"value": 16.0
+					"value": 16
 				}
 			],
 			"checked_at": 7,
-			"draw_calls": 1.0,
+			"draw_calls": 1,
 			"drawn": {
 				"excess": 0.34140000000000004,
 				"judge": "drawn",
@@ -536,7 +536,7 @@
 			"error": 0.029629629629629634,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "d86cf5a86bbdd2dfeb23c685b6e82d991dd23d680fdef8c71b2b3d7ca8cfc992",
+			"judged": "0bc6365404bcb33a1c74e726cda29df4c95231677d3e4c71b81d6235e4ca2026",
 			"measured": {
 				"cost": 2,
 				"coverage_rel": 0.0,
@@ -548,14 +548,14 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 3, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 286.0,
+			"peak_mb": 492.0,
 			"route": "impostor",
-			"search_s": 0.5,
-			"searched": "replay",
+			"search_s": 2.1,
+			"searched": "recheck",
 			"source_pixel_scale": 32.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
-			"tiles": 16.0,
+			"tiles": 16,
 			"verdict": {
 				"code": "80821ab87119e5ef",
 				"configurations": 7,
@@ -569,7 +569,7 @@
 		}
 	},
 	"source": {
-		"deriver": "8203a33771738234184e254dcd4caa2de2fa5139c2f8a25fa6dbbeaa1590ef60",
+		"deriver": "18a336b0f84e5b286f4d3252c5d60c7e87cb9712326e75094d18f6eb3f6948c1",
 		"generator": "85499751b0104d5543b452c7e602b2f268ca06b8828d3ac18dc7f5995d4cae35",
 		"outside": [
 			{

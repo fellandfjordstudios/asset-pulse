@@ -1,0 +1,150 @@
+{
+	"checked_at": [
+		{
+			"params": {},
+			"seed": 314
+		},
+		{
+			"params": {
+				"diameter_m": 0.022
+			},
+			"seed": 314
+		},
+		{
+			"params": {
+				"diameter_m": 0.03
+			},
+			"seed": 314
+		}
+	],
+	"effort": "full",
+	"id": "animal/painted-land-snail",
+	"judge": "2cf9ed4eed4fae7de40ef0cb3169887947b8f30e1d68561dcb41f9753e691cc0",
+	"keyed_on": {
+		"moves": [
+			"probe",
+			"structural",
+			"structural"
+		],
+		"old_key_sets": 3,
+		"sampled": 3,
+		"sets": 3
+	},
+	"made_by": {
+		"tool": "tools/derive.sh",
+		"traces": {
+			"1": {
+				"candidates": 13,
+				"trace": "animal__painted-land-snail#1.trace.jsonl"
+			}
+		}
+	},
+	"probe": {
+		"params": {},
+		"seed": 314
+	},
+	"replay": {
+		"1": "edddbecd8e021af618917afff8e82ab2a9a0e8ca8a686572a7bc47e95af75af9"
+	},
+	"rungs": {
+		"1": {
+			"budget": 286,
+			"cancel_across": true,
+			"cancel_near": true,
+			"cancel_opposed": true,
+			"candidates": [
+				{
+					"cost": 3534,
+					"holds": true,
+					"judge": "drawn",
+					"picture": 0.00398,
+					"px_over": 0,
+					"route": "kit",
+					"value": {}
+				},
+				{
+					"cost": 1670,
+					"holds": true,
+					"judge": "drawn",
+					"picture": 0.011410000000000002,
+					"px_over": 0,
+					"route": "reduce",
+					"value": 0.16806999999999994
+				}
+			],
+			"chain_beaten": {
+				"cap": 0.004052126957232116,
+				"chain": "error",
+				"cost": 1834
+			},
+			"chains": {
+				"error": "lost",
+				"group": "kept"
+			},
+			"checked_at": 3,
+			"drawn": {
+				"excess": 0.5,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0,
+				"pixel_m": 0.000789
+			},
+			"error": 0.016208507828928465,
+			"fraction": 0.16806999999999994,
+			"from_rung": 0,
+			"judged": "5135cfe22f468ec9ff70bac6dfd3d99db953de4e189edf05ba85b2fb8bf9418d",
+			"measured": {
+				"cost": 1670,
+				"coverage_rel": -0.02773,
+				"floor": 0.00398,
+				"part_shift": {
+					"ember": 0.00101,
+					"eyes": -0.00058,
+					"feelers": -0.0018100000000000002,
+					"foot": -0.0037900000000000004,
+					"gold": 0.0032300000000000002,
+					"ink": 0.0012100000000000001,
+					"ivory": 0.0013700000000000001,
+					"mantle": 0.001
+				},
+				"picture": 0.011410000000000002
+			},
+			"measured_of": 2,
+			"not_taken": [
+				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)",
+				"KIT (its own build at the rung's pixel) held at 3534, dearer than the 1670 taken"
+			],
+			"peak_mb": 305.0,
+			"route": "reduce",
+			"routes": {
+				"reduce": 13
+			},
+			"search_s": 42.6,
+			"searched": "search",
+			"surfaces": 8,
+			"surfaces_ceiling": 8,
+			"verdict": {
+				"code": "80821ab87119e5ef",
+				"configurations": 3,
+				"holds": true,
+				"judge": "drawn",
+				"over": 0,
+				"tolerance": 0.5,
+				"unit": "a pixel's coverage",
+				"worst": 0.5
+			}
+		}
+	},
+	"source": {
+		"deriver": "18a336b0f84e5b286f4d3252c5d60c7e87cb9712326e75094d18f6eb3f6948c1",
+		"generator": "828d04d8f1db49b97821bbbf07901aa81723bf2fac8242878fb389a032c48cd1",
+		"outside": [
+			{
+				"commit": "local",
+				"hash": "f2796b70ed5a927c33b25a9d07e01d8484a88c760ac8b99aa71892e1af17ec27",
+				"id": "shape-kit",
+				"kind": "kit"
+			}
+		]
+	}
+}

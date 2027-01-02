@@ -27,7 +27,7 @@
 	],
 	"effort": "full",
 	"id": "plant/nurse-log",
-	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
+	"judge": "2cf9ed4eed4fae7de40ef0cb3169887947b8f30e1d68561dcb41f9753e691cc0",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -44,11 +44,11 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 19,
+				"candidates": 1,
 				"trace": "plant__nurse-log#1.trace.jsonl"
 			},
 			"2": {
-				"candidates": 36,
+				"candidates": 1,
 				"trace": "plant__nurse-log#2.trace.jsonl"
 			},
 			"3": {
@@ -74,11 +74,11 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 25674,
+					"cost": 25674.0,
 					"holds": false,
 					"judge": "drawn",
 					"picture": 0.00799,
-					"px_over": 9,
+					"px_over": 9.0,
 					"route": "kit",
 					"value": 1.0
 				},
@@ -92,11 +92,11 @@
 					"value": 0.474914
 				}
 			],
-			"cap": 0.000462962962962963,
+			"cap": 0.00046296296296296,
 			"chain": "group",
 			"chain_beaten": {
 				"chain": "fraction",
-				"cost": 44612,
+				"cost": 44612.0,
 				"fraction": 0.7
 			},
 			"chains": {
@@ -116,15 +116,15 @@
 			"fraction": 0.474914,
 			"from_rung": 0,
 			"group_caps": {
-				"0:0": 0.001851851851851852,
-				"0:1": 0.001851851851851852,
-				"0:2": 0.000925925925925926
+				"0:0": 0.00185185185185185,
+				"0:1": 0.00185185185185185,
+				"0:2": 0.00092592592592592
 			},
-			"judged": "096bb907298da447d95259e1fde76a25da1eaf85807dccba812fc89fa6261bda",
+			"judged": "1dab6ce493ec497a34d60949a393708c7252def29ea908d9fc70baa5df2011f4",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE (every piece) each group to its own cap, 0.25x the band's at the finest (0.475 kept)",
-				"looked": 0,
+				"looked": 0.0,
 				"order": [
 					"kit",
 					"child",
@@ -158,13 +158,13 @@
 				"REDUCE from rung 0 at {} seed 314: element 0's part 'bark' is 28 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 22 more groups)",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 467.0,
+			"peak_mb": 453.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 31
+				"reduce": 31.0
 			},
-			"search_s": 230.70000000000002,
-			"searched": "search",
+			"search_s": 61.400000000000006,
+			"searched": "recheck",
 			"surfaces": 6,
 			"surfaces_ceiling": 6,
 			"verdict": {
@@ -172,7 +172,7 @@
 				"configurations": 5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.5
@@ -185,20 +185,20 @@
 			"cancel_opposed": true,
 			"candidates": [
 				{
-					"cost": 2,
+					"cost": 2.0,
 					"holds": false,
 					"judge": "impostor",
 					"picture": -1.0,
-					"px_over": 14,
+					"px_over": 14.0,
 					"route": "impostor",
-					"value": 32
+					"value": 32.0
 				},
 				{
-					"cost": 7596,
+					"cost": 7596.0,
 					"holds": false,
 					"judge": "drawn",
-					"picture": 0.010650000000000001,
-					"px_over": 9,
+					"picture": 0.01065,
+					"px_over": 9.0,
 					"route": "kit",
 					"value": 1.0
 				},
@@ -212,11 +212,11 @@
 					"value": 0.687978
 				}
 			],
-			"cap": 0.007407407407407408,
+			"cap": 0.0074074074074074,
 			"chain": "group",
 			"chain_beaten": {
 				"chain": "fraction",
-				"cost": 19098,
+				"cost": 19098.0,
 				"fraction": 0.05764800999999997
 			},
 			"chains": {
@@ -236,9 +236,9 @@
 			"fraction": 0.687978,
 			"from_rung": 1,
 			"group_caps": {
-				"0:1": 0.014814814814814815
+				"0:1": 0.01481481481481481
 			},
-			"judged": "1946bc08d04bafd4c31047da39d696da7f1dd82a557b114b6c808233f2c598cb",
+			"judged": "53e4fe0971a50fba3c1c611087a980407a778a41e1b3638bdc70bb6a48b4f346",
 			"material_transfer": {
 				"checked_at": 5,
 				"checks": [
@@ -407,13 +407,13 @@
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 2 across 3 record(s), never held (tools/derive-prior.py --form solid --band 2)",
 				"REDUCE (every piece) each group to its own cap, 0.0625x the band's at the finest (0.475 kept), carried from rung 1 held at 27716, dearer than the 19068 taken"
 			],
-			"peak_mb": 470.0,
+			"peak_mb": 459.0,
 			"route": "reduce",
 			"routes": {
-				"reduce": 31
+				"reduce": 31.0
 			},
-			"search_s": 204.5,
-			"searched": "search",
+			"search_s": 85.60000000000001,
+			"searched": "recheck",
 			"surfaces": 2,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -421,7 +421,7 @@
 				"configurations": 5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0,
+				"over": 0.0,
 				"tolerance": 0.5,
 				"unit": "a pixel's coverage",
 				"worst": 0.5
@@ -453,10 +453,10 @@
 			"candidates": [
 				{
 					"cost": 2,
-					"holds": false,
+					"holds": true,
 					"judge": "impostor",
 					"picture": -1.0,
-					"px_over": 1,
+					"px_over": null,
 					"route": "impostor",
 					"value": 12
 				}
@@ -471,7 +471,7 @@
 			"error": 0.02962962962962963,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "81f21903e068868b8df3b3d1514dbc5aa3f3709b8a4821ce2d5cd3140e26e6ac",
+			"judged": "4499d43f2405b9f8e389118dd7a7b5181c76ed835cabb2c284fbe590dc97abf6",
 			"measured": {
 				"cost": 2,
 				"coverage_rel": 0.0,
@@ -483,10 +483,10 @@
 			"not_taken": [
 				"every mesh route: an impostor holds at band 3, and nothing draws cheaper than its one quad"
 			],
-			"peak_mb": 470.0,
+			"peak_mb": 458.0,
 			"route": "impostor",
-			"search_s": 15.8,
-			"searched": "search",
+			"search_s": 20.6,
+			"searched": "recheck",
 			"source_pixel_scale": 8.0,
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
@@ -504,7 +504,7 @@
 		}
 	},
 	"source": {
-		"deriver": "8203a33771738234184e254dcd4caa2de2fa5139c2f8a25fa6dbbeaa1590ef60",
+		"deriver": "18a336b0f84e5b286f4d3252c5d60c7e87cb9712326e75094d18f6eb3f6948c1",
 		"generator": "cbcb342989ac5f06e0a583265c02774cb07d5eeceea6fdbf91b2db83fe83ad8a",
 		"outside": [
 			{

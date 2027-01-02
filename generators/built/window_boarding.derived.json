@@ -123,7 +123,7 @@
 	],
 	"effort": "full",
 	"id": "built/window-boarding",
-	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
+	"judge": "2cf9ed4eed4fae7de40ef0cb3169887947b8f30e1d68561dcb41f9753e691cc0",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -156,7 +156,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 1,
 				"trace": "built__window-boarding#1.trace.jsonl"
 			},
 			"2": {
@@ -194,7 +194,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.00502,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.48999999999999994
 				}
@@ -207,14 +207,14 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.002484
 			},
 			"error": 0.0018518518518518517,
 			"every_piece": true,
 			"fraction": 0.48999999999999994,
 			"from_rung": 0,
-			"judged": "3ba177cf0a2cd4e572a5af03f6fbf6c7c8b5a27d6d50c626f2080294d32d25f7",
+			"judged": "b5ae735f12498695097c4eb1ec5eb6f668052c7289de58a9e938b41a134b67a0",
 			"look_past": {
 				"beaten": false,
 				"first": "REDUCE (every piece) to 0.490",
@@ -233,11 +233,11 @@
 			},
 			"measured": {
 				"cost": 586,
-				"coverage_rel": 0.00015,
+				"coverage_rel": 0.00015000000000000001,
 				"floor": 0.00502,
 				"part_shift": {
 					"board": 0.0004,
-					"nail": -0.00041,
+					"nail": -0.00041000000000000005,
 					"rust": 0.0
 				},
 				"picture": 0.00502
@@ -249,13 +249,13 @@
 				"REDUCE from rung 0 at {} seed 314: element 0's part 'board' is 11 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's (and 2 more groups)",
 				"THIN: skipped by the prior -- judged 4 times for solid subjects at band 1 across 4 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 287.0,
+			"peak_mb": 954.0,
 			"route": "reduce",
 			"routes": {
 				"reduce": 3.0
 			},
-			"search_s": 1.7000000000000002,
-			"searched": "replay",
+			"search_s": 59.800000000000004,
+			"searched": "recheck",
 			"surfaces": 3,
 			"surfaces_ceiling": 3,
 			"verdict": {
@@ -302,7 +302,7 @@
 			"error": 0.007407407407407407,
 			"fraction": 1.0,
 			"from_rung": 0,
-			"judged": "b8b367affa577c885eab3a1dfaace9e42d8945fbdb91c68d894091287f3d9e87",
+			"judged": "2469a1c59c1e9762ba6afbfe241a678c982e378910aac7985a41cfbfded3701f",
 			"keep": {},
 			"look_past": {
 				"beaten": false,
@@ -322,13 +322,9 @@
 			},
 			"measured": {
 				"cost": 100,
-				"coverage_rel": 0.00115,
+				"coverage_rel": 0.0011500000000000002,
 				"floor": 0.00502,
-				"part_shift": {
-					"board": 0.01211,
-					"nail": -0.00168,
-					"rust": -0.01087
-				},
+				"part_shift": {},
 				"picture": 0.01195
 			},
 			"measured_of": 3,
@@ -341,11 +337,11 @@
 				"KIT (its own build at the rung's pixel) held at 574, dearer than the 100 taken",
 				"REDUCE (every piece) each group to its own cap, 0.125x the band's at the finest (0.761 kept) held at 446, dearer than the 100 taken"
 			],
-			"peak_mb": 286.0,
+			"peak_mb": 954.0,
 			"pixel_scale": 2.0,
 			"route": "kit",
-			"search_s": 0.4,
-			"searched": "replay",
+			"search_s": 23.6,
+			"searched": "recheck",
 			"surfaces": 1,
 			"surfaces_ceiling": 1,
 			"verdict": {
@@ -361,7 +357,7 @@
 		}
 	},
 	"source": {
-		"deriver": "8203a33771738234184e254dcd4caa2de2fa5139c2f8a25fa6dbbeaa1590ef60",
+		"deriver": "18a336b0f84e5b286f4d3252c5d60c7e87cb9712326e75094d18f6eb3f6948c1",
 		"generator": "e861d6826e77e883b6bd9093fd0723ccf0b09c284a31390b0659b3543edca238",
 		"outside": [
 			{

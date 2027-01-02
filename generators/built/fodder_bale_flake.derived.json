@@ -57,7 +57,7 @@
 	],
 	"effort": "full",
 	"id": "built/fodder-bale-flake",
-	"judge": "e4f3614cba21d88ce4b59fe03bbbbaed12110703c98620d1c13ddada62db8e5b",
+	"judge": "2cf9ed4eed4fae7de40ef0cb3169887947b8f30e1d68561dcb41f9753e691cc0",
 	"keyed_on": {
 		"moves": [
 			"probe",
@@ -79,7 +79,7 @@
 		"tool": "tools/derive.sh",
 		"traces": {
 			"1": {
-				"candidates": 0,
+				"candidates": 1,
 				"trace": "built__fodder-bale-flake#1.trace.jsonl"
 			},
 			"2": {
@@ -117,7 +117,7 @@
 					"holds": true,
 					"judge": "drawn",
 					"picture": 0.0041800000000000006,
-					"px_over": 0.0,
+					"px_over": 0,
 					"route": "reduce",
 					"value": 0.24009999999999992
 				}
@@ -135,24 +135,24 @@
 				"excess": 0.5,
 				"holds": true,
 				"judge": "drawn",
-				"over": 0.0,
+				"over": 0,
 				"pixel_m": 0.001297
 			},
 			"error": 0.0035283826566374892,
 			"every_piece": true,
 			"fraction": 0.24009999999999992,
 			"from_rung": 0,
-			"judged": "10819e081b43b7bd6d78c8bf04302c3aacafce145f6169be264c61275641f1f8",
+			"judged": "f6af1107f93e5cf8a65b03dabedd3955be090dac33ad98e8dbd311f79b6e2e61",
 			"measured": {
 				"cost": 16504,
-				"coverage_rel": -0.00711,
-				"floor": 0.00418,
+				"coverage_rel": -0.007110000000000001,
+				"floor": 0.0041800000000000006,
 				"part_shift": {
 					"fodder": -0.00335,
 					"stalk_dark": 0.00119,
-					"stalk_pale": 0.00209
+					"stalk_pale": 0.0020900000000000003
 				},
-				"picture": 0.00418
+				"picture": 0.0041800000000000006
 			},
 			"measured_of": 1,
 			"not_taken": [
@@ -161,14 +161,14 @@
 				"REDUCE from rung 0 at {} seed 314: element 0's part 'fodder' is 27 separate pieces: an aggregate, THIN's to derive (`plans/027` step 3), not REDUCE's",
 				"THIN: skipped by the prior -- judged 3 times for solid subjects at band 1 across 3 record(s), never held (tools/derive-prior.py --form solid --band 1)"
 			],
-			"peak_mb": 321.0,
+			"peak_mb": 389.0,
 			"route": "reduce",
 			"routes": {
 				"carry": 2.0,
 				"reduce": 1.0
 			},
-			"search_s": 10.3,
-			"searched": "replay",
+			"search_s": 46.300000000000004,
+			"searched": "recheck",
 			"surfaces": 3,
 			"surfaces_ceiling": 3,
 			"verdict": {
@@ -229,7 +229,7 @@
 			"every_piece": true,
 			"fraction": 0.9156289999999999,
 			"from_rung": 1,
-			"judged": "c6a212412ae2e305bc2ca5bc906255992ece9191c51670f40741065a5037457e",
+			"judged": "f42e7a201bc6fe2fdc603c90c3448a768c5878d68a5551250c7a95499722b25f",
 			"material_transfer": {
 				"checked_at": 10,
 				"checks": [
@@ -497,13 +497,13 @@
 				"CARRIED from rung 1, REDUCE (every piece) to 0.240, carried from rung 1: none holds at 0.0141 -- the finest tried (1.000) fails at {\"thickness_m\":0.12} seed 314: the picture changes at the drawn size: 70 pixel(s) differ by more than 0.50 of a pixel's coverage (worst 0.58), one pixel 0.00520 m; coverage changes -0.1366 against 0.0718 allowed (a one-pixel shrink all round); part 'fodder' changes its share of the picture by -0.0752 against 0.0718 allowed (its colour's share of the subject)",
 				"KIT (its own build at the rung's pixel) held at 15996, dearer than the 15718 taken"
 			],
-			"peak_mb": 356.0,
+			"peak_mb": 406.0,
 			"route": "reduce",
 			"routes": {
 				"carry": 2,
 				"reduce": 1
 			},
-			"search_s": 220.9,
+			"search_s": 206.3,
 			"searched": "search",
 			"surfaces": 3,
 			"surfaces_ceiling": 1,
@@ -520,7 +520,7 @@
 		}
 	},
 	"source": {
-		"deriver": "8203a33771738234184e254dcd4caa2de2fa5139c2f8a25fa6dbbeaa1590ef60",
+		"deriver": "18a336b0f84e5b286f4d3252c5d60c7e87cb9712326e75094d18f6eb3f6948c1",
 		"generator": "172b6bcc5225ce15f985a7279130b65ec54d6763aa660cef49c65fc31dff9dbb",
 		"outside": [
 			{
